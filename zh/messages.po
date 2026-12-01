@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-28 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 23:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -3522,6 +3522,9 @@ msgstr "封面图片过大 (最大 5MB)。"
 #, python-brace-format
 msgid "Audio file is too large (max {size}MB)."
 msgstr "音频文件过大 (最大 {size}MB)。"
+
+msgid "Invalid cover image file."
+msgstr ""
 
 msgid "Upload failed due to an internal error."
 msgstr "由于内部错误，上传失败。"

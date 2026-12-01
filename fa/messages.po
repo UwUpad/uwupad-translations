@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-28 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 23:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -3529,6 +3529,9 @@ msgstr "تصویر کاور خیلی بزرگ است (حداکثر ۵ مگابا
 #, python-brace-format
 msgid "Audio file is too large (max {size}MB)."
 msgstr "فایل صوتی خیلی بزرگ است (حداکثر {size} مگابایت)."
+
+msgid "Invalid cover image file."
+msgstr ""
 
 msgid "Upload failed due to an internal error."
 msgstr "آپلود به دلیل خطای داخلی ناموفق بود."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-28 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 23:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3520,6 +3520,9 @@ msgstr ""
 
 #, python-brace-format
 msgid "Audio file is too large (max {size}MB)."
+msgstr ""
+
+msgid "Invalid cover image file."
 msgstr ""
 
 msgid "Upload failed due to an internal error."
