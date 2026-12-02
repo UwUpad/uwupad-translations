@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-01 23:00+0000\n"
+"POT-Creation-Date: 2026-12-02 16:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -1249,14 +1249,17 @@ msgstr "لیست پخش"
 msgid "Edit"
 msgstr "ویرایش"
 
-msgid "Download Playlists"
-msgstr "دانلود پلی‌لیست‌ها"
+msgid "Download Playlist in 1 Click (.ZIP)"
+msgstr ""
 
-msgid "Downloading entire playlists as a .zip archive is a VIP feature. Upgrade now for instant access!"
-msgstr "دانلود کل لیست‌های پخش به صورت آرشیو .zip، فقط برای VIP. همین الان ارتقا بده تا به‌طور فوری دسترسی پیدا کنی!"
+msgid "Download the entire playlist as a single .ZIP archive in 1 click! Available with VIP from 75★."
+msgstr ""
 
-msgid "Download Playlist (VIP only)"
-msgstr "دانلود پلی‌لیست (فقط VIP)"
+msgid "Download Playlist .ZIP (VIP)"
+msgstr ""
+
+msgid "Download .ZIP"
+msgstr ""
 
 msgid "Delete"
 msgstr "حذف"
@@ -1763,8 +1766,23 @@ msgstr "شرایط استفاده از پلتفرم UwUpad را بخوانید."
 msgid "Home"
 msgstr "خانه"
 
+msgid "VIP: Unlimited TikTok & URL imports"
+msgstr ""
+
+msgid "Free: 2 TikTok/URL imports per day •"
+msgstr ""
+
+msgid "Unlimited with VIP (from 75★)"
+msgstr ""
+
 msgid "Import"
 msgstr "وارد کردن"
+
+msgid "VIP Feature"
+msgstr ""
+
+msgid "Get VIP — from 75★"
+msgstr ""
 
 msgid "Drop file here"
 msgstr "فایل را اینجا رها کنید"
@@ -1967,6 +1985,12 @@ msgstr "خطای شبکه یا مشکل در سرور:"
 msgid "Please enter a URL."
 msgstr "لطفاً یک URL وارد کنید."
 
+msgid "Daily TikTok / URL Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
+msgstr ""
+
 msgid "Import error ("
 msgstr "خطای ایمپورت ("
 
@@ -1978,6 +2002,9 @@ msgstr "در حال ایمپورت:"
 
 msgid "Import failed:"
 msgstr "ایمپورت ناموفق بود:"
+
+msgid "Upgrade to VIP (from 75★) to unlock this feature."
+msgstr ""
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API پشتیبانی نمی‌شود. نمی‌توان از ابزارهای صوتی استفاده کرد."
@@ -2117,8 +2144,8 @@ msgstr "وضعیت الیت شما فعاله. بدون هیچ محدودیتی 
 msgid "STOP BEING A DEFAULT BOT IN CHAT"
 msgstr "تو چت مثل یه بات پیش‌فرض نباش!"
 
-msgid "Get full voice privilege. No watermarks, no ear-bleeding file compression, and unlimited earthshaking bass boost."
-msgstr "امتیاز کامل ویس رو بگیر. بدون واترمارک، بدون فشرده‌سازی رو اعصاب و بیس بوست بی‌نهایت که زمین رو می‌لرزونه."
+msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
+msgstr ""
 
 msgid "Active Dominator Mode"
 msgstr "حالت فرمانروای فعال"
@@ -2126,47 +2153,47 @@ msgstr "حالت فرمانروای فعال"
 msgid "Next tribute date:"
 msgstr "تاریخ خراج بعدی:"
 
+msgid "Extend 7 days"
+msgstr ""
+
+msgid "Extend 30 days"
+msgstr ""
+
+msgid "Upgrade Lifetime"
+msgstr ""
+
 msgid "You unlocked lifetime dominance."
 msgstr "فرمانروایی مادام‌العمر رو باز کردی."
 
-msgid "Extend for 1 day"
-msgstr "تمدید برای ۱ روز"
+msgid "No KYC • Instant"
+msgstr ""
 
-msgid "Extend for 1 month"
-msgstr "تمدید برای ۱ ماه"
+msgid "Pay in 2 clicks with"
+msgstr ""
 
-msgid "Fast payment"
-msgstr "پرداخت سریع"
+msgid "or"
+msgstr "یا"
 
-msgid "No card? No problem! We accept"
-msgstr "کارت نداری؟ مشکلی نیست! ما قبول می‌کنیم:"
+msgid "7 Days"
+msgstr ""
 
-msgid "instantly from your phone/inventory."
-msgstr "سریع از توی گوشی/اینونتوری‌ت."
+msgid "Weekly"
+msgstr "هفتگی"
 
-msgid "Tonights Raid"
-msgstr "رید امشب"
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr ""
 
-msgid "One Evening Pass"
-msgstr "بلیط تک‌شب"
+msgid "7 days full access"
+msgstr ""
 
-msgid "Perfect cheap drop before a heavy Friday lobby match with friends."
-msgstr "یه دراپ ارزون و عالی قبل از یه بازی سنگین لابی جمعه با رفقا."
+msgid "Get 7 Days"
+msgstr ""
 
-msgid "24 hours full access"
-msgstr "۲۴ ساعت دسترسی کامل"
+msgid "Monthly"
+msgstr "ماهانه"
 
-msgid "Get Evening Pass"
-msgstr "دریافت بلیط شبانه"
-
-msgid "Trolls Choice"
-msgstr "انتخاب ترول‌ها"
-
-msgid "Alpha Month"
-msgstr "ماه آلفا"
-
-msgid "Establish permanent voice command. Ideal for serious server raiders."
-msgstr "فرمانروایی دائم روی ویس رو برقرار کن. مخصوص ریدرهای جدی سرور."
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr ""
 
 msgid "30 days of power"
 msgstr "۳۰ روز قدرت خالص"
@@ -2174,25 +2201,25 @@ msgstr "۳۰ روز قدرت خالص"
 msgid "Unlock Month"
 msgstr "باز کردن ماه"
 
-msgid "Save 20%"
-msgstr "۲۰٪ تخفیف"
+msgid "Forever"
+msgstr ""
 
-msgid "Dominator Year"
-msgstr "سال فرمانروایی"
+msgid "Lifetime"
+msgstr ""
 
-msgid "Maximum investment in personal dominance. Secure 2 free premium months."
-msgstr "بیشترین سرمایه‌گذاری روی فرمانروایی شخصی. ۲ ماه پرمیوم رایگان به جیب بزن."
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr ""
 
-msgid "365 days of elite status"
-msgstr "۳۶۵ روز وضعیت الیت"
+msgid "Lifetime VIP access"
+msgstr ""
 
-msgid "Claim Year Access"
-msgstr "دریافت دسترسی سالانه"
+msgid "Claim Lifetime"
+msgstr ""
 
 msgid "Have a VIP Promo Code?"
 msgstr ""
 
-msgid "If you purchased a VIP code on Plati.market, enter it below to activate your premium status instantly."
+msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
 msgstr ""
 
 msgid "Activate"
@@ -2201,95 +2228,86 @@ msgstr ""
 msgid "Compare the reality"
 msgstr "واقعیت رو مقایسه کن"
 
-msgid "Core Painpoint"
-msgstr "دردسر اصلی"
+msgid "Feature"
+msgstr ""
 
-msgid "Bot (Free)"
-msgstr "بات (رایگان)"
+msgid "Free"
+msgstr ""
 
 msgid "Dominator (VIP)"
 msgstr "فرمانروا (VIP)"
 
-msgid "Audio Quality"
-msgstr "کیفیت صدا"
+msgid "1-Click Playlist .ZIP Download"
+msgstr ""
 
-msgid "How hard your audio cuts through voice chats"
-msgstr "صدات چقدر با قدرت توی ویس‌چت‌ها نفوذ می‌کنه"
+msgid "Download whole soundboards & playlists as one archive"
+msgstr ""
 
-msgid "Compressed 64kbps garbage"
-msgstr "آشغال فشرده‌شده ۶۴ کیلوبیت"
+msgid "1 by 1 only"
+msgstr ""
 
-msgid "Crystal 320kbps Stereo"
-msgstr "استریو شفاف ۳۲۰ کیلوبیت"
+msgid "Full playlist .ZIP in 1 click"
+msgstr ""
 
-msgid "Sound Watermarks"
-msgstr "واترمارک‌های صوتی"
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr ""
 
-msgid "That embarrassing \"uwupad.ru\" stamp at the end of every file"
-msgstr "اون مهر خجالت‌آور \"uwupad.ru\" آخر هر فایل"
+msgid "Preview is free for all; export modified WAVs"
+msgstr ""
 
-msgid "No watermarks"
-msgstr "بدون واترمارک"
+msgid "Free preview / 50 PAW per export"
+msgstr ""
 
-msgid "Bass Boost"
-msgstr "بیس بوست"
+msgid "Unlimited free exports"
+msgstr ""
 
-msgid "Ability to instantly blow out your lobbys headphones"
-msgstr "توانایی ترکوندن آنی هدفون کل لابی"
+msgid "TikTok & URL Sound Import"
+msgstr ""
 
-msgid "Paid per click / limited"
-msgstr "پرداخت به‌ازای هر کلیک / محدود"
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr ""
 
-msgid "Unlimited Ear-Rape Bass"
-msgstr "بیس گوش‌خراش (Ear-Rape) بی‌نهایت"
+msgid "2 imports per day"
+msgstr ""
 
-msgid "Playlists for Spam"
-msgstr "پلی‌لیست برای اسپم"
+msgid "Unlimited imports + Audio Trimmer"
+msgstr ""
+
+msgid "Playlists & Sound Capacity"
+msgstr ""
 
 msgid "Keep your tactical audio arsenal organized"
 msgstr "آرشیو صوتی تاکتیکی خودت رو مرتب نگه‌دار"
 
-msgid "Playlists (peasant limit)"
-msgstr "پلی‌لیست (محدودیت رعیت)"
+msgid "2 playlists (20 sounds max)"
+msgstr ""
 
-msgid "Unlimited space"
-msgstr "فضای بی‌نهایت"
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr ""
 
-msgid "Lobby Status / Nickname"
-msgstr "وضعیت لابی / نام مستعار"
+msgid "Single Sound Downloads"
+msgstr ""
 
-msgid "Appearance in local comments, ratings and lobby lists"
-msgstr "نمایش در نظرات محلی، امتیازدهی‌ها و لیست‌های لابی"
+msgid "Individual sound downloads for Soundpad"
+msgstr ""
 
-msgid "Boring default bot text"
-msgstr "متن بی‌مزه بات پیش‌فرض"
+msgid "Unlimited original quality"
+msgstr ""
 
-msgid "Glowing Alpha Styling"
-msgstr "استایل درخشان آلفا"
+msgid "Unlimited original quality + No Ads"
+msgstr ""
 
-msgid "Visual Flex"
-msgstr "فخر فروشی بصری (Flex)"
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr ""
 
-msgid "Personal sound covers and profiles customization"
-msgstr "کاورهای صوتی شخصی‌سازی شده و تغییر استایل پروفایل"
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr ""
 
-msgid "Static low-res only"
-msgstr "فقط تصویر ثابت بی‌کیفیت"
+msgid "Static avatar & default nick"
+msgstr ""
 
-msgid "GIF avatars & custom covers"
-msgstr "آواتارهای GIF و کاورهای دلخواه"
-
-msgid "Frontpage Sound Boosts"
-msgstr "بوست صدا در صفحه اصلی"
-
-msgid "Bring your uploaded meme tracks directly to the top"
-msgstr "آهنگ‌های میم آپلود شده‌ат رو مستقیم بیار بالا"
-
-msgid "Pay real cash for every boost"
-msgstr "برای هر بوست پول واقعی بده"
-
-msgid "1 Free Top Boost daily"
-msgstr "روزانه ۱ بوست رایگان به بالا"
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr ""
 
 msgid "Claim Dominance Status"
 msgstr "دریافت وضعیت فرمانروایی"
@@ -2297,8 +2315,8 @@ msgstr "دریافت وضعیت فرمانروایی"
 msgid "Extend Dominance Access"
 msgstr "تمدید دسترسی فرمانروایی"
 
-msgid "Select skin depot, telegram stars, or fast cards checkout"
-msgstr "انبار اسکین، ستاره‌های تلگرام یا پرداخت سریع با کارت رو انتخاب کن"
+msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
+msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "قفل VIP فعال شد. اشتراکت تموم شده."
@@ -2462,6 +2480,9 @@ msgstr "فید این (آغاز نرم)"
 msgid "Fade Out"
 msgstr "فید اوت (پایان نرم)"
 
+msgid "Bass Boost"
+msgstr "بیس بوست"
+
 msgid "Echo Feedback"
 msgstr "بازخورد اکو"
 
@@ -2470,6 +2491,9 @@ msgstr "خفه‌کن (Lowpass)"
 
 msgid "Loop Preview"
 msgstr "پیش‌نمایش تکرار شونده"
+
+msgid "Preview free • Export free with VIP"
+msgstr ""
 
 msgid "Reset all parameters to default"
 msgstr "تنظیم مجدد همه پارامترها به پیش‌فرض"
@@ -2549,12 +2573,6 @@ msgstr "نمایش هشدار صدای بلند"
 msgid "Save & Apply"
 msgstr "ذخیره و اعمال"
 
-msgid "Donate small amount to get 3 days VIP"
-msgstr "برای دریافت ۳ روز VIP، مبلغ کوچکی اهدا کنید."
-
-msgid "Say Thanks"
-msgstr "تشکر کن"
-
 msgid "VIP Activated"
 msgstr "VIP فعال شد"
 
@@ -2576,6 +2594,9 @@ msgstr "ورود"
 msgid "New"
 msgstr "جدید"
 
+msgid "PAW Balance"
+msgstr ""
+
 msgid "Feedback"
 msgstr ""
 
@@ -2587,12 +2608,6 @@ msgstr "کالکشن‌های آماده استفاده برای Soundpad را �
 
 msgid "Daily"
 msgstr "روزانه"
-
-msgid "Weekly"
-msgstr "هفتگی"
-
-msgid "Monthly"
-msgstr "ماهانه"
 
 msgid "Download Top 50 Sounds"
 msgstr "دانلود ۵۰ صدای برتر"
@@ -2638,9 +2653,6 @@ msgstr "در گوشه بالای سمت راست مرورگر، روی آیکو�
 
 msgid "Find in the list"
 msgstr "در فهرست پیدا کن"
-
-msgid "or"
-msgstr "یا"
 
 msgid "Click on the extension and press"
 msgstr "روی افزونه کلیک کن و گزینه را فشار بده"
@@ -3196,6 +3208,9 @@ msgstr "شناسه سفارش شما:"
 msgid "Empty URL"
 msgstr "URL خالی است"
 
+msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
+msgstr ""
+
 msgid "Invalid response from processing service."
 msgstr "پاسخ نامعتبر از سرویس پردازش."
 
@@ -3553,6 +3568,12 @@ msgstr "در نبردهای تانکی حماسی شرکت کنید. هم‌اک
 
 msgid "Play Now"
 msgstr "اکنون بازی کن"
+
+msgid "Donate small amount to get 3 days VIP"
+msgstr "برای دریافت ۳ روز VIP، مبلغ کوچکی اهدا کنید."
+
+msgid "Say Thanks"
+msgstr "تشکر کن"
 
 msgid "Style is too long."
 msgstr "سبک خیلی طولانی است."

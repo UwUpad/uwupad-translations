@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-01 23:00+0000\n"
+"POT-Creation-Date: 2026-12-02 16:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: fr <LL@li.org>\n"
@@ -1242,14 +1242,17 @@ msgstr "Playlist"
 msgid "Edit"
 msgstr "Modifier"
 
-msgid "Download Playlists"
-msgstr "Télécharger les playlists"
+msgid "Download Playlist in 1 Click (.ZIP)"
+msgstr ""
 
-msgid "Downloading entire playlists as a .zip archive is a VIP feature. Upgrade now for instant access!"
-msgstr "Le téléchargement de playlists entières en .zip est réservé aux VIP. Passez au VIP pour un accès immédiat !"
+msgid "Download the entire playlist as a single .ZIP archive in 1 click! Available with VIP from 75★."
+msgstr ""
 
-msgid "Download Playlist (VIP only)"
-msgstr "Télécharger la playlist (VIP uniquement)"
+msgid "Download Playlist .ZIP (VIP)"
+msgstr ""
+
+msgid "Download .ZIP"
+msgstr ""
 
 msgid "Delete"
 msgstr "Supprimer"
@@ -1756,8 +1759,23 @@ msgstr "Lisez les Conditions d'utilisation de UwUpad."
 msgid "Home"
 msgstr "Accueil"
 
+msgid "VIP: Unlimited TikTok & URL imports"
+msgstr ""
+
+msgid "Free: 2 TikTok/URL imports per day •"
+msgstr ""
+
+msgid "Unlimited with VIP (from 75★)"
+msgstr ""
+
 msgid "Import"
 msgstr "Importer"
+
+msgid "VIP Feature"
+msgstr ""
+
+msgid "Get VIP — from 75★"
+msgstr ""
 
 msgid "Drop file here"
 msgstr "Déposez le fichier ici"
@@ -1960,6 +1978,12 @@ msgstr "Erreur réseau ou serveur :"
 msgid "Please enter a URL."
 msgstr "Veuillez entrer une URL."
 
+msgid "Daily TikTok / URL Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
+msgstr ""
+
 msgid "Import error ("
 msgstr "Erreur d'importation ("
 
@@ -1971,6 +1995,9 @@ msgstr "Importation :"
 
 msgid "Import failed:"
 msgstr "Échec de l'import :"
+
+msgid "Upgrade to VIP (from 75★) to unlock this feature."
+msgstr ""
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API non supportée."
@@ -2110,8 +2137,8 @@ msgstr "Ton statut d'élite est actif. Continue de spammer tes sons sans aucune 
 msgid "STOP BEING A DEFAULT BOT IN CHAT"
 msgstr "ARRÊTE D'ÊTRE UN BOT DE BASE DANS LE CHAT"
 
-msgid "Get full voice privilege. No watermarks, no ear-bleeding file compression, and unlimited earthshaking bass boost."
-msgstr "Profite de tous les privilèges vocaux. Pas de filigrane, pas de compression dégueulasse qui détruit les oreilles, et un bass boost illimité à faire trembler le sol."
+msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
+msgstr ""
 
 msgid "Active Dominator Mode"
 msgstr "Mode Dominateur actif"
@@ -2119,47 +2146,47 @@ msgstr "Mode Dominateur actif"
 msgid "Next tribute date:"
 msgstr "Prochaine date de tribut :"
 
+msgid "Extend 7 days"
+msgstr ""
+
+msgid "Extend 30 days"
+msgstr ""
+
+msgid "Upgrade Lifetime"
+msgstr ""
+
 msgid "You unlocked lifetime dominance."
 msgstr "Tu as débloqué la domination à vie."
 
-msgid "Extend for 1 day"
-msgstr "Prolonger d'un jour"
+msgid "No KYC • Instant"
+msgstr ""
 
-msgid "Extend for 1 month"
-msgstr "Prolonger d'un mois"
+msgid "Pay in 2 clicks with"
+msgstr ""
 
-msgid "Fast payment"
-msgstr "Paiement rapide"
+msgid "or"
+msgstr "ou"
 
-msgid "No card? No problem! We accept"
-msgstr "Pas de carte ? Pas de souci ! Nous acceptons"
+msgid "7 Days"
+msgstr ""
 
-msgid "instantly from your phone/inventory."
-msgstr "instantanément depuis ton téléphone/inventaire."
+msgid "Weekly"
+msgstr "Hebdomadaire"
 
-msgid "Tonights Raid"
-msgstr "Raid de ce soir"
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr ""
 
-msgid "One Evening Pass"
-msgstr "Pass d'une soirée"
+msgid "7 days full access"
+msgstr ""
 
-msgid "Perfect cheap drop before a heavy Friday lobby match with friends."
-msgstr "Le petit drop pas cher parfait avant une grosse session de matchmaking le vendredi soir entre potes."
+msgid "Get 7 Days"
+msgstr ""
 
-msgid "24 hours full access"
-msgstr "Accès total pendant 24 heures"
+msgid "Monthly"
+msgstr "Mensuel"
 
-msgid "Get Evening Pass"
-msgstr "Choper le Pass Soirée"
-
-msgid "Trolls Choice"
-msgstr "Le choix des trolls"
-
-msgid "Alpha Month"
-msgstr "Mois Alpha"
-
-msgid "Establish permanent voice command. Ideal for serious server raiders."
-msgstr "Installe un contrôle vocal permanent. Idéal pour les pilleurs de serveurs sérieux."
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr ""
 
 msgid "30 days of power"
 msgstr "30 jours de puissance"
@@ -2167,25 +2194,25 @@ msgstr "30 jours de puissance"
 msgid "Unlock Month"
 msgstr "Débloquer le mois"
 
-msgid "Save 20%"
-msgstr "Économiser 20 %"
+msgid "Forever"
+msgstr ""
 
-msgid "Dominator Year"
-msgstr "Année Dominateur"
+msgid "Lifetime"
+msgstr ""
 
-msgid "Maximum investment in personal dominance. Secure 2 free premium months."
-msgstr "L'investissement ultime pour dominer. Profite de 2 mois premium gratuits."
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr ""
 
-msgid "365 days of elite status"
-msgstr "365 jours de statut élite"
+msgid "Lifetime VIP access"
+msgstr ""
 
-msgid "Claim Year Access"
-msgstr "Réclamer l'accès annuel"
+msgid "Claim Lifetime"
+msgstr ""
 
 msgid "Have a VIP Promo Code?"
 msgstr ""
 
-msgid "If you purchased a VIP code on Plati.market, enter it below to activate your premium status instantly."
+msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
 msgstr ""
 
 msgid "Activate"
@@ -2194,95 +2221,86 @@ msgstr ""
 msgid "Compare the reality"
 msgstr "Compare la réalité"
 
-msgid "Core Painpoint"
-msgstr "Gros point noir"
+msgid "Feature"
+msgstr ""
 
-msgid "Bot (Free)"
-msgstr "Bot (Gratuit)"
+msgid "Free"
+msgstr ""
 
 msgid "Dominator (VIP)"
 msgstr "Dominateur (VIP)"
 
-msgid "Audio Quality"
-msgstr "Qualité audio"
+msgid "1-Click Playlist .ZIP Download"
+msgstr ""
 
-msgid "How hard your audio cuts through voice chats"
-msgstr "À quel point ton son défonce les chats vocaux"
+msgid "Download whole soundboards & playlists as one archive"
+msgstr ""
 
-msgid "Compressed 64kbps garbage"
-msgstr "Déchet compressé en 64kbps"
+msgid "1 by 1 only"
+msgstr ""
 
-msgid "Crystal 320kbps Stereo"
-msgstr "Stéréo cristalline à 320kbps"
+msgid "Full playlist .ZIP in 1 click"
+msgstr ""
 
-msgid "Sound Watermarks"
-msgstr "Filigranes sonores"
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr ""
 
-msgid "That embarrassing \"uwupad.ru\" stamp at the end of every file"
-msgstr "Cette signature embarrassante \"uwupad.ru\" à la fin de chaque fichier"
+msgid "Preview is free for all; export modified WAVs"
+msgstr ""
 
-msgid "No watermarks"
-msgstr "Sans filigrane"
+msgid "Free preview / 50 PAW per export"
+msgstr ""
 
-msgid "Bass Boost"
-msgstr "Bass Boost"
+msgid "Unlimited free exports"
+msgstr ""
 
-msgid "Ability to instantly blow out your lobbys headphones"
-msgstr "La capacité de détruire instantanément les casques de tout ton lobby"
+msgid "TikTok & URL Sound Import"
+msgstr ""
 
-msgid "Paid per click / limited"
-msgstr "Payant par clic / limité"
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr ""
 
-msgid "Unlimited Ear-Rape Bass"
-msgstr "Basses ear-rape illimitées"
+msgid "2 imports per day"
+msgstr ""
 
-msgid "Playlists for Spam"
-msgstr "Playlists de spam"
+msgid "Unlimited imports + Audio Trimmer"
+msgstr ""
+
+msgid "Playlists & Sound Capacity"
+msgstr ""
 
 msgid "Keep your tactical audio arsenal organized"
 msgstr "Garde ton arsenal audio tactique bien organisé"
 
-msgid "Playlists (peasant limit)"
-msgstr "Playlists (limite de prolo)"
+msgid "2 playlists (20 sounds max)"
+msgstr ""
 
-msgid "Unlimited space"
-msgstr "Espace illimité"
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr ""
 
-msgid "Lobby Status / Nickname"
-msgstr "Statut de Lobby / Pseudo"
+msgid "Single Sound Downloads"
+msgstr ""
 
-msgid "Appearance in local comments, ratings and lobby lists"
-msgstr "Apparence dans les commentaires locaux, les classements et les listes de lobby"
+msgid "Individual sound downloads for Soundpad"
+msgstr ""
 
-msgid "Boring default bot text"
-msgstr "Texte de bot par défaut ultra chiant"
+msgid "Unlimited original quality"
+msgstr ""
 
-msgid "Glowing Alpha Styling"
-msgstr "Style Alpha brillant"
+msgid "Unlimited original quality + No Ads"
+msgstr ""
 
-msgid "Visual Flex"
-msgstr "Flex visuel"
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr ""
 
-msgid "Personal sound covers and profiles customization"
-msgstr "Jaquettes sonores personnalisées et customisation du profil"
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr ""
 
-msgid "Static low-res only"
-msgstr "Basse résolution statique uniquement"
+msgid "Static avatar & default nick"
+msgstr ""
 
-msgid "GIF avatars & custom covers"
-msgstr "Avatars GIF & jaquettes personnalisées"
-
-msgid "Frontpage Sound Boosts"
-msgstr "Boosts de son sur la page d'accueil"
-
-msgid "Bring your uploaded meme tracks directly to the top"
-msgstr "Propulse tes tracks de memes directement tout en haut"
-
-msgid "Pay real cash for every boost"
-msgstr "Paye en cash pour chaque boost"
-
-msgid "1 Free Top Boost daily"
-msgstr "1 boost au top gratuit par jour"
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr ""
 
 msgid "Claim Dominance Status"
 msgstr "Réclamer le statut de Dominateur"
@@ -2290,8 +2308,8 @@ msgstr "Réclamer le statut de Dominateur"
 msgid "Extend Dominance Access"
 msgstr "Prolonger l'accès Dominateur"
 
-msgid "Select skin depot, telegram stars, or fast cards checkout"
-msgstr "Choisis dépôt de skins, Telegram Stars ou paiement rapide par carte"
+msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
+msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "Verrouillage VIP activé. Ton abonnement a expiré."
@@ -2455,6 +2473,9 @@ msgstr "Fondu d'entrée"
 msgid "Fade Out"
 msgstr "Fondu de sortie"
 
+msgid "Bass Boost"
+msgstr "Bass Boost"
+
 msgid "Echo Feedback"
 msgstr "Retour d'écho"
 
@@ -2463,6 +2484,9 @@ msgstr "Étouffeur (Passe-bas)"
 
 msgid "Loop Preview"
 msgstr "Aperçu en boucle"
+
+msgid "Preview free • Export free with VIP"
+msgstr ""
 
 msgid "Reset all parameters to default"
 msgstr "Réinitialiser tous les paramètres par défaut"
@@ -2542,12 +2566,6 @@ msgstr "Afficher l'alerte de volume fort"
 msgid "Save & Apply"
 msgstr "Sauvegarder & Appliquer"
 
-msgid "Donate small amount to get 3 days VIP"
-msgstr "Petit don pour 3 jours de VIP"
-
-msgid "Say Thanks"
-msgstr "Remercier"
-
 msgid "VIP Activated"
 msgstr "VIP activé"
 
@@ -2569,6 +2587,9 @@ msgstr "Connexion"
 msgid "New"
 msgstr "Nouveau"
 
+msgid "PAW Balance"
+msgstr ""
+
 msgid "Feedback"
 msgstr ""
 
@@ -2580,12 +2601,6 @@ msgstr "Télécharge des collections prêtes à l'emploi pour Soundpad"
 
 msgid "Daily"
 msgstr "Journalier"
-
-msgid "Weekly"
-msgstr "Hebdomadaire"
-
-msgid "Monthly"
-msgstr "Mensuel"
 
 msgid "Download Top 50 Sounds"
 msgstr "Télécharger le Top 50"
@@ -2631,9 +2646,6 @@ msgstr "Cliquez sur l'icône extension (puzzle) en haut à droite."
 
 msgid "Find in the list"
 msgstr "Trouvez dans la liste"
-
-msgid "or"
-msgstr "ou"
 
 msgid "Click on the extension and press"
 msgstr "Cliquez sur l'extension et appuyez sur"
@@ -3189,6 +3201,9 @@ msgstr "Votre ID de commande :"
 msgid "Empty URL"
 msgstr "URL vide"
 
+msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
+msgstr ""
+
 msgid "Invalid response from processing service."
 msgstr "Réponse du service invalide."
 
@@ -3546,6 +3561,12 @@ msgstr "Des batailles de tanks épiques t'attendent. Télécharge maintenant et 
 
 msgid "Play Now"
 msgstr "Joue maintenant"
+
+msgid "Donate small amount to get 3 days VIP"
+msgstr "Petit don pour 3 jours de VIP"
+
+msgid "Say Thanks"
+msgstr "Remercier"
 
 msgid "Style is too long."
 msgstr "Style trop long."
