@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: be <LL@li.org>\n"
@@ -1763,6 +1763,9 @@ msgstr "Прачытайце Умовы выкарыстання платфор�
 msgid "Home"
 msgstr "Галоўная"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3170,6 +3173,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "На галоўную"
 
@@ -3244,23 +3268,8 @@ msgstr "Пусты URL"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "Несапраўдны адказ ад службы апрацоўкі."
-
-msgid "Error from processing service:"
-msgstr "Памылка ад службы апрацоўкі:"
-
 msgid "Failed to communicate with the media processing service."
 msgstr "Не атрымалася звязацца са службай апрацоўкі медыя."
-
-msgid "Processing service returned success but no sound link."
-msgstr "Служба апрацоўкі вярнула поспех, але без спасылкі на гук."
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "Знойдзена некалькі элементаў, але служба апрацоўкі не дала прамой спасылкі на аўдыё."
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "Служба апрацоўкі вярнула лакальную апрацоўку, але не дала спасылкі на гук."
 
 msgid "Authentication required"
 msgstr "Патрабуецца аўтэнтыфікацыя"
@@ -3414,16 +3423,6 @@ msgstr "Файл абкладкі павінен быць малюнкам."
 msgid "Failed to upload cover to CDN."
 msgstr "Не атрымалася загрузіць абкладку ў CDN."
 
-msgid "Invalid URL format"
-msgstr "Несапраўдны фармат URL"
-
-msgid "Cannot access URL"
-msgstr "Немагчыма атрымаць доступ да URL"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "Не атрымалася спампаваць файл: {}"
-
 msgid "File too large"
 msgstr "Файл занадта вялікі"
 
@@ -3569,6 +3568,9 @@ msgid "Not an admin."
 msgstr "Не адміністратар."
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -1766,6 +1766,9 @@ msgstr "UwUpad プラットフォームの利用規約をお読みください�
 msgid "Home"
 msgstr "ホーム"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3173,6 +3176,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "ホームへ"
 
@@ -3247,23 +3271,8 @@ msgstr "URLが空です"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "処理サービスからの返答が無効です。"
-
-msgid "Error from processing service:"
-msgstr "処理サービスのエラー:"
-
 msgid "Failed to communicate with the media processing service."
 msgstr "メディア処理サービスと通信できなかったよ。"
-
-msgid "Processing service returned success but no sound link."
-msgstr "処理サービスは成功を返したが、サウンドリンクがありませんでした。"
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "複数のアイテムが見つかったが、処理サービスから直接のサウンドリンクが提供されていません。"
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "処理サービスはローカル処理を返しましたが、サウンドリンクはありませんでした。"
 
 msgid "Authentication required"
 msgstr "認証が必要だよ。"
@@ -3417,16 +3426,6 @@ msgstr "カバーは画像ファイルでなければならないよ。"
 msgid "Failed to upload cover to CDN."
 msgstr "CDNへカバーをアップロードできなかったよ。"
 
-msgid "Invalid URL format"
-msgstr "URLの形式が正しくありません。"
-
-msgid "Cannot access URL"
-msgstr "URLにアクセスできません。"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "ファイルのダウンロードに失敗しました: {}"
-
 msgid "File too large"
 msgstr "ファイルが大きすぎます。"
 
@@ -3572,6 +3571,9 @@ msgid "Not an admin."
 msgstr "管理者ではありません。"
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

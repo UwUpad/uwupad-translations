@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -1759,6 +1759,9 @@ msgstr "阅读使用 UwUpad 平台的服务条款。"
 msgid "Home"
 msgstr "首页"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3166,6 +3169,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "回到主页"
 
@@ -3240,23 +3264,8 @@ msgstr "空 URL"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "来自处理服务的响应无效。"
-
-msgid "Error from processing service:"
-msgstr "来自处理服务的错误："
-
 msgid "Failed to communicate with the media processing service."
 msgstr "无法与媒体处理服务通信。"
-
-msgid "Processing service returned success but no sound link."
-msgstr "处理服务返回成功，但没有提供声音链接。"
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "找到多个项目，但处理服务未提供直接音频链接。"
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "处理服务返回了本地处理，但没有提供声音链接。"
 
 msgid "Authentication required"
 msgstr "需要认证"
@@ -3410,16 +3419,6 @@ msgstr "封面文件必须是图片。"
 msgid "Failed to upload cover to CDN."
 msgstr "上传封面到 CDN 失败。"
 
-msgid "Invalid URL format"
-msgstr "无效的 URL 格式"
-
-msgid "Cannot access URL"
-msgstr "无法访问 URL"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "下载文件失败：{}"
-
 msgid "File too large"
 msgstr "文件过大"
 
@@ -3565,6 +3564,9 @@ msgid "Not an admin."
 msgstr "非管理员。"
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

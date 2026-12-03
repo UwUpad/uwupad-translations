@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -1763,6 +1763,9 @@ msgstr "UwUpad платформасын пайдалану шарттарын о
 msgid "Home"
 msgstr "Басты бет"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3170,6 +3173,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "Үйге оралу"
 
@@ -3244,23 +3268,8 @@ msgstr "Бос URL"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "Өңдеу қызметінен жарамсыз жауап."
-
-msgid "Error from processing service:"
-msgstr "Өңдеу қызметінен қате:"
-
 msgid "Failed to communicate with the media processing service."
 msgstr "Медиа өңдеу қызметімен байланыс орнату мүмкін болмады."
-
-msgid "Processing service returned success but no sound link."
-msgstr "Өңдеу қызметі сәтті аяқталғанын хабарлады, бірақ дыбыс сілтемесі жоқ."
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "Бірнеше элемент табылды, бірақ өңдеу қызметі тікелей аудио сілтемесін бермеді."
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "Өңдеу қызметі жергілікті өңдеуді хабарлады, бірақ дыбыс сілтемесі жоқ."
 
 msgid "Authentication required"
 msgstr "Аутентификация қажет"
@@ -3414,16 +3423,6 @@ msgstr "Cover файлы тек сурет болуы керек."
 msgid "Failed to upload cover to CDN."
 msgstr "CDN-ге Cover-ді жүктеу сәтсіз аяқталды."
 
-msgid "Invalid URL format"
-msgstr "Жарамсыз URL пішімі"
-
-msgid "Cannot access URL"
-msgstr "URL мекенжайына кіру мүмкін емес"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "Файлды жүктеу мүмкін болмады: {}"
-
 msgid "File too large"
 msgstr "Файл тым үлкен"
 
@@ -3569,6 +3568,9 @@ msgid "Not an admin."
 msgstr "Әкімші емес."
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

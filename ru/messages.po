@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: ru <LL@li.org>\n"
@@ -1759,6 +1759,9 @@ msgstr "Прочтите Условия использования платфо�
 msgid "Home"
 msgstr "Главная"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3166,6 +3169,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "На главную"
 
@@ -3240,23 +3264,8 @@ msgstr "Пустой URL"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "Неверный ответ от сервиса обработки."
-
-msgid "Error from processing service:"
-msgstr "Ошибка от сервиса обработки:"
-
 msgid "Failed to communicate with the media processing service."
 msgstr "Не удалось установить связь с сервисом обработки медиа."
-
-msgid "Processing service returned success but no sound link."
-msgstr "Сервис обработки вернул успех, но не предоставил ссылку на звук."
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "Найдено несколько элементов, но сервис обработки не предоставил прямую ссылку на аудио."
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "Сервис обработки вернул локальную обработку, но не предоставил ссылку на звук."
 
 msgid "Authentication required"
 msgstr "Требуется аутентификация"
@@ -3410,16 +3419,6 @@ msgstr "Файл обложки должен быть изображением."
 msgid "Failed to upload cover to CDN."
 msgstr "Не удалось загрузить обложку на CDN."
 
-msgid "Invalid URL format"
-msgstr "Неверный формат URL"
-
-msgid "Cannot access URL"
-msgstr "Не удается получить доступ к URL"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "Не удалось загрузить файл: {}"
-
 msgid "File too large"
 msgstr "Файл слишком большой"
 
@@ -3565,6 +3564,9 @@ msgid "Not an admin."
 msgstr "Не администратор."
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

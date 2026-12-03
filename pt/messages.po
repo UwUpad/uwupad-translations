@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: pt <LL@li.org>\n"
@@ -1759,6 +1759,9 @@ msgstr "Leia os Termos de Serviço para usar a plataforma UwUpad."
 msgid "Home"
 msgstr "Início"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3166,6 +3169,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "Para o Início"
 
@@ -3240,23 +3264,8 @@ msgstr "URL vazia"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "Resposta inválida do serviço de processamento."
-
-msgid "Error from processing service:"
-msgstr "Erro do serviço de processamento:"
-
 msgid "Failed to communicate with the media processing service."
 msgstr "Falha ao comunicar com o serviço de processamento de mídia."
-
-msgid "Processing service returned success but no sound link."
-msgstr "Serviço de processamento retornou sucesso mas nenhum link de som."
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "Múltiplos itens encontrados, mas nenhum link direto de áudio fornecido pelo serviço de processamento."
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "Serviço de processamento retornou processamento local mas nenhum link de som."
 
 msgid "Authentication required"
 msgstr "Autenticação obrigatória"
@@ -3410,16 +3419,6 @@ msgstr "O arquivo de capa deve ser uma imagem."
 msgid "Failed to upload cover to CDN."
 msgstr "Falha ao enviar a capa para o CDN."
 
-msgid "Invalid URL format"
-msgstr "Formato de URL inválido"
-
-msgid "Cannot access URL"
-msgstr "Não foi possível acessar a URL"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "Falha ao baixar arquivo: {}"
-
 msgid "File too large"
 msgstr "Arquivo muito grande"
 
@@ -3565,6 +3564,9 @@ msgid "Not an admin."
 msgstr "Não é um admin."
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

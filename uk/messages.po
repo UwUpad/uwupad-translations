@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: uk <LL@li.org>\n"
@@ -1759,6 +1759,9 @@ msgstr "Ознайомтеся з умовами використання пла
 msgid "Home"
 msgstr "Головна"
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3166,6 +3169,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr "На головну"
 
@@ -3240,23 +3264,8 @@ msgstr "Порожній URL"
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr "Некоректна відповідь від сервісу обробки."
-
-msgid "Error from processing service:"
-msgstr "Помилка сервісу обробки:"
-
 msgid "Failed to communicate with the media processing service."
 msgstr "Не вдалося зв'язатися з сервісом обробки медіа."
-
-msgid "Processing service returned success but no sound link."
-msgstr "Сервіс повернув успіх, але не надав посилання на звук."
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr "Знайдено кілька елементів, але прямого посилання на звук немає."
-
-msgid "Processing service returned local processing but no sound link."
-msgstr "Сервіс повернув локальну обробку, але посилання на звук відсутнє."
 
 msgid "Authentication required"
 msgstr "Потрібна авторизація"
@@ -3410,16 +3419,6 @@ msgstr "Файл обкладинки має бути зображенням."
 msgid "Failed to upload cover to CDN."
 msgstr "Не вдалося завантажити обкладинку на CDN."
 
-msgid "Invalid URL format"
-msgstr "Невірний формат URL"
-
-msgid "Cannot access URL"
-msgstr "Немає доступу до URL"
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr "Не вдалося завантажити файл: {}"
-
 msgid "File too large"
 msgstr "Файл занадто великий"
 
@@ -3565,6 +3564,9 @@ msgid "Not an admin."
 msgstr "Ви не адмін."
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."

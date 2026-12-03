@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 18:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1758,6 +1758,9 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
+msgid "URL (TikTok / Music / Direct Audio)"
+msgstr ""
+
 msgid "VIP: Unlimited TikTok & URL imports"
 msgstr ""
 
@@ -3165,6 +3168,27 @@ msgstr ""
 msgid "Log in to upload your tracks to UwUpad Music."
 msgstr ""
 
+msgid "or import from link"
+msgstr ""
+
+msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
+msgstr ""
+
+msgid "Importing..."
+msgstr ""
+
+msgid "Imported from link"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Daily Import Limit Reached"
+msgstr ""
+
+msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
 msgid "To Home"
 msgstr ""
 
@@ -3239,22 +3263,7 @@ msgstr ""
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
 msgstr ""
 
-msgid "Invalid response from processing service."
-msgstr ""
-
-msgid "Error from processing service:"
-msgstr ""
-
 msgid "Failed to communicate with the media processing service."
-msgstr ""
-
-msgid "Processing service returned success but no sound link."
-msgstr ""
-
-msgid "Multiple items found, but no direct audio link provided by processing service."
-msgstr ""
-
-msgid "Processing service returned local processing but no sound link."
 msgstr ""
 
 msgid "Authentication required"
@@ -3409,16 +3418,6 @@ msgstr ""
 msgid "Failed to upload cover to CDN."
 msgstr ""
 
-msgid "Invalid URL format"
-msgstr ""
-
-msgid "Cannot access URL"
-msgstr ""
-
-#, python-brace-format
-msgid "Failed to download file: {}"
-msgstr ""
-
 msgid "File too large"
 msgstr ""
 
@@ -3564,6 +3563,9 @@ msgid "Not an admin."
 msgstr ""
 
 msgid "Artist not found"
+msgstr ""
+
+msgid "Audio tracks in Music must be at least 30 seconds long."
 msgstr ""
 
 msgid "Cover image is too large (max 5MB)."
