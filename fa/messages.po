@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-02 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 16:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -2903,6 +2903,18 @@ msgstr ""
 msgid "Create Playlist"
 msgstr "ایجاد فهرست پخش"
 
+msgid "Create your first playlist"
+msgstr ""
+
+msgid "Log in to save tracks and build playlists."
+msgstr ""
+
+msgid "No ads, FX export & ZIP"
+msgstr ""
+
+msgid "75★"
+msgstr ""
+
 msgid "Sounds / Memes"
 msgstr "صداها / میمز"
 
@@ -2912,6 +2924,9 @@ msgstr ""
 msgid "What do you want to listen to?"
 msgstr "می‌خوای به چه چیزی گوش بدی؟"
 
+msgid "Get VIP"
+msgstr ""
+
 msgid "My Music Profile"
 msgstr ""
 
@@ -2920,6 +2935,9 @@ msgstr "در حال پخش"
 
 msgid "Select a track"
 msgstr "یک آهنگ انتخاب کنید"
+
+msgid "Убрать рекламу с VIP →"
+msgstr ""
 
 msgid "Next in Queue"
 msgstr "بعدی در صف"
@@ -2938,6 +2956,24 @@ msgstr "آهنگ بعدی"
 
 msgid "Repeat"
 msgstr "تکرار"
+
+msgid "Audio Effects (Slowed / Nightcore / Bass)"
+msgstr ""
+
+msgid "Audio FX (Free Preview)"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Slowed + Reverb"
+msgstr ""
+
+msgid "Nightcore / Speed Up"
+msgstr ""
+
+msgid "Export with FX"
+msgstr ""
 
 msgid "Show Track Details"
 msgstr "نمایش جزئیات آهنگ"
@@ -3550,6 +3586,34 @@ msgstr ""
 
 msgid "Upload failed due to an internal error."
 msgstr "آپلود به دلیل خطای داخلی ناموفق بود."
+
+msgid "Invalid promotion tier."
+msgstr ""
+
+msgid "Invalid payment method."
+msgstr ""
+
+msgid "Track not found."
+msgstr ""
+
+msgid "You can only promote your own tracks."
+msgstr ""
+
+msgid "This track is already promoted."
+msgstr ""
+
+#, python-format
+msgid "Insufficient PAW. You need %(cost)s PAW to promote."
+msgstr ""
+
+msgid "Social links must start with https:// or http://"
+msgstr ""
+
+msgid "Pinned track must be your own music track."
+msgstr ""
+
+msgid "Invalid FX preset."
+msgstr ""
 
 msgid "I disabled it, Refresh"
 msgstr "غیرفعالش کردم، دوباره بارگذاری کن"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-02 16:00+0000\n"
+"POT-Creation-Date: 2026-12-03 16:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2895,6 +2895,18 @@ msgstr ""
 msgid "Create Playlist"
 msgstr ""
 
+msgid "Create your first playlist"
+msgstr ""
+
+msgid "Log in to save tracks and build playlists."
+msgstr ""
+
+msgid "No ads, FX export & ZIP"
+msgstr ""
+
+msgid "75★"
+msgstr ""
+
 msgid "Sounds / Memes"
 msgstr ""
 
@@ -2904,6 +2916,9 @@ msgstr ""
 msgid "What do you want to listen to?"
 msgstr ""
 
+msgid "Get VIP"
+msgstr ""
+
 msgid "My Music Profile"
 msgstr ""
 
@@ -2911,6 +2926,9 @@ msgid "Now Playing"
 msgstr ""
 
 msgid "Select a track"
+msgstr ""
+
+msgid "Убрать рекламу с VIP →"
 msgstr ""
 
 msgid "Next in Queue"
@@ -2929,6 +2947,24 @@ msgid "Next Track"
 msgstr ""
 
 msgid "Repeat"
+msgstr ""
+
+msgid "Audio Effects (Slowed / Nightcore / Bass)"
+msgstr ""
+
+msgid "Audio FX (Free Preview)"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Slowed + Reverb"
+msgstr ""
+
+msgid "Nightcore / Speed Up"
+msgstr ""
+
+msgid "Export with FX"
 msgstr ""
 
 msgid "Show Track Details"
@@ -3541,6 +3577,34 @@ msgid "Invalid cover image file."
 msgstr ""
 
 msgid "Upload failed due to an internal error."
+msgstr ""
+
+msgid "Invalid promotion tier."
+msgstr ""
+
+msgid "Invalid payment method."
+msgstr ""
+
+msgid "Track not found."
+msgstr ""
+
+msgid "You can only promote your own tracks."
+msgstr ""
+
+msgid "This track is already promoted."
+msgstr ""
+
+#, python-format
+msgid "Insufficient PAW. You need %(cost)s PAW to promote."
+msgstr ""
+
+msgid "Social links must start with https:// or http://"
+msgstr ""
+
+msgid "Pinned track must be your own music track."
+msgstr ""
+
+msgid "Invalid FX preset."
 msgstr ""
 
 msgid "I disabled it, Refresh"
