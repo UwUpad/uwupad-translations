@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 18:00+0000\n"
+"POT-Creation-Date: 2026-12-13 22:36+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -567,7 +567,7 @@ msgid "Please state your request in English or Russian only. We cannot process r
 msgstr "请仅使用英语或俄语提交你的请求。我们无法处理其他语言的请求。"
 
 msgid "Please wait 10 minutes before sending feedback again."
-msgstr ""
+msgstr "请在再次发送反馈前等待 10 分钟。"
 
 msgid "Preparing download for"
 msgstr "正在准备下载："
@@ -1243,16 +1243,16 @@ msgid "Edit"
 msgstr "编辑"
 
 msgid "Download Playlist in 1 Click (.ZIP)"
-msgstr ""
+msgstr "1键下载播放列表 (.ZIP)"
 
 msgid "Download the entire playlist as a single .ZIP archive in 1 click! Available with VIP from 75★."
-msgstr ""
+msgstr "下载整个播放列表为单一 .ZIP 存档！VIP 75★ 即可使用！"
 
 msgid "Download Playlist .ZIP (VIP)"
-msgstr ""
+msgstr "下载播放列表 .ZIP (VIP)"
 
 msgid "Download .ZIP"
-msgstr ""
+msgstr "下载 .ZIP"
 
 msgid "Delete"
 msgstr "删除"
@@ -1300,7 +1300,7 @@ msgid "Sort by"
 msgstr "排序方式"
 
 msgid "Sort: Trending"
-msgstr ""
+msgstr "排序: 热门"
 
 msgid "Sort: Newest"
 msgstr "排序：最新"
@@ -1671,7 +1671,7 @@ msgid "Failed to delete comment."
 msgstr "删除评论失败。"
 
 msgid "Failed to load audio file. Please try again later."
-msgstr ""
+msgstr "加载音频文件失败。请稍后再试。"
 
 msgid "Failed to post comment."
 msgstr "发布评论失败。"
@@ -1760,25 +1760,25 @@ msgid "Home"
 msgstr "首页"
 
 msgid "URL (TikTok / Music / Direct Audio)"
-msgstr ""
+msgstr "URL (TikTok / 音乐 / 直接音频)"
 
 msgid "VIP: Unlimited TikTok & URL imports"
-msgstr ""
+msgstr "VIP: 无限 TikTok & URL 导入"
 
 msgid "Free: 2 TikTok/URL imports per day •"
-msgstr ""
+msgstr "免费: 每日 2 次 TikTok/URL 导入 •"
 
 msgid "Unlimited with VIP (from 75★)"
-msgstr ""
+msgstr "VIP 无限 (从 75★)"
 
 msgid "Import"
 msgstr "导入"
 
 msgid "VIP Feature"
-msgstr ""
+msgstr "VIP 功能"
 
 msgid "Get VIP — from 75★"
-msgstr ""
+msgstr "获取 VIP — 从 75★"
 
 msgid "Drop file here"
 msgstr "拖放文件到此处"
@@ -1829,10 +1829,10 @@ msgid "sounds"
 msgstr "声音"
 
 msgid "Upload or Import Sound First"
-msgstr ""
+msgstr "先上传或导入音频"
 
 msgid "Drag and drop audio file here or click to select"
-msgstr ""
+msgstr "这里拖放音频文件或点击选择"
 
 msgid "Import from URL"
 msgstr "从 URL 导入"
@@ -1844,19 +1844,19 @@ msgid "Max file size:"
 msgstr "最大文件限制："
 
 msgid "Sound Quality Analysis"
-msgstr ""
+msgstr "音质分析"
 
 msgid "Overall Quality Score:"
-msgstr ""
+msgstr "整体质量评分:"
 
 msgid "Loudness:"
-msgstr ""
+msgstr "音量:"
 
 msgid "Silence at Start:"
-msgstr ""
+msgstr "开头静音:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
-msgstr ""
+msgstr "示例: \"Come on, Misha, let's do it again\" (避免 \"meme_funny_123\")"
 
 msgid "rust, loud, funny"
 msgstr "rust, 高能, 搞笑"
@@ -1898,10 +1898,10 @@ msgid "Add a background to your sound card (max 2MB)."
 msgstr "为你的声音卡片添加背景图 (最大 2MB)。"
 
 msgid "Я лично убедился, что в начале и конце звука нет долгой тишины и вздохов"
-msgstr ""
+msgstr "我亲自核实，音频开头和结尾无长久静音和叹息。"
 
 msgid "Этот звук/мем реально качественный и смешной, а не очередной ИИ-мусор за 5 секунд"
-msgstr ""
+msgstr "这个声音/梗真的很优质好笑，不是那种 5 秒的 AI 垃圾。"
 
 msgid "I agree to the"
 msgstr "我同意"
@@ -1982,10 +1982,10 @@ msgid "Please enter a URL."
 msgstr "请输入 URL。"
 
 msgid "Daily TikTok / URL Import Limit Reached"
-msgstr ""
+msgstr "每日 TikTok / URL 导入次数已达上限"
 
 msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr ""
+msgstr "您今日已使用 2 次免费 TikTok/URL 导入。升级 VIP (从 75★) 即可无限导入！"
 
 msgid "Import error ("
 msgstr "导入错误 ("
@@ -2000,7 +2000,7 @@ msgid "Import failed:"
 msgstr "导入失败："
 
 msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr ""
+msgstr "升级 VIP (从 75★) 即可解锁此功能。"
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "不支持 Web Audio API。无法使用音频工具。"
@@ -2137,12 +2137,6 @@ msgstr "欢迎，大厅统治者！"
 msgid "Your elite status is active. Keep sound-spamming without absolute limits."
 msgstr "你的精英状态已激活。继续无限制地刷音效吧。"
 
-msgid "STOP BEING A DEFAULT BOT IN CHAT"
-msgstr "别再当聊天室里的白板人机了"
-
-msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
-msgstr ""
-
 msgid "Active Dominator Mode"
 msgstr "已激活统治者模式"
 
@@ -2150,46 +2144,40 @@ msgid "Next tribute date:"
 msgstr "下次上贡日期："
 
 msgid "Extend 7 days"
-msgstr ""
+msgstr "延长 7 天"
 
 msgid "Extend 30 days"
-msgstr ""
+msgstr "延长 30 天"
 
 msgid "Upgrade Lifetime"
-msgstr ""
+msgstr "终身升级"
 
 msgid "You unlocked lifetime dominance."
 msgstr "你解锁了终身统治权。"
 
 msgid "No KYC • Instant"
-msgstr ""
-
-msgid "Pay in 2 clicks with"
-msgstr ""
-
-msgid "or"
-msgstr "或"
+msgstr "无需 KYC • 即时"
 
 msgid "7 Days"
-msgstr ""
+msgstr "7 天"
 
 msgid "Weekly"
 msgstr "每周"
 
 msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
-msgstr ""
+msgstr "全 VIP 权限，畅享一周袭击、Discord 语房和 TikTok 导入。"
 
 msgid "7 days full access"
-msgstr ""
+msgstr "7 天全访问权限"
 
 msgid "Get 7 Days"
-msgstr ""
+msgstr "获取 7 天"
 
 msgid "Monthly"
 msgstr "按月订阅"
 
 msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
-msgstr ""
+msgstr "每日最佳性价比。无限 FX 导出、.ZIP 播放列表和 TikTok 导入。"
 
 msgid "30 days of power"
 msgstr "30天神力加持"
@@ -2198,121 +2186,103 @@ msgid "Unlock Month"
 msgstr "解锁本月"
 
 msgid "Forever"
-msgstr ""
+msgstr "永久"
 
 msgid "Lifetime"
-msgstr ""
+msgstr "终身"
 
 msgid "Pay once, dominate forever. No recurring payments, never expires."
-msgstr ""
+msgstr "一次支付，永久称霸。无需周期性支付，永不过期。"
 
 msgid "Lifetime VIP access"
-msgstr ""
+msgstr "终身 VIP 权限"
 
 msgid "Claim Lifetime"
-msgstr ""
+msgstr "领取终身"
 
 msgid "Have a VIP Promo Code?"
-msgstr ""
-
-msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
-msgstr ""
+msgstr "有 VIP 促销码吗？"
 
 msgid "Activate"
-msgstr ""
+msgstr "激活"
 
 msgid "Compare the reality"
 msgstr "对比现实"
 
 msgid "Feature"
-msgstr ""
+msgstr "功能"
 
 msgid "Free"
-msgstr ""
+msgstr "免费"
 
 msgid "Dominator (VIP)"
 msgstr "统治者 (VIP)"
 
 msgid "1-Click Playlist .ZIP Download"
-msgstr ""
+msgstr "1键播放列表 .ZIP 下载"
 
 msgid "Download whole soundboards & playlists as one archive"
-msgstr ""
+msgstr "下载整体音效板与播放列表为一个归档"
 
 msgid "1 by 1 only"
-msgstr ""
+msgstr "仅支持1条"
 
 msgid "Full playlist .ZIP in 1 click"
-msgstr ""
+msgstr "完整播放列表 .ZIP，1 点击即可"
 
 msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
-msgstr ""
+msgstr "音频 FX 导出 (低音增强 / Ear-Rape / 加速)"
 
 msgid "Preview is free for all; export modified WAVs"
-msgstr ""
+msgstr "预览对所有用户免费；导出修改后的 WAV"
 
 msgid "Free preview / 50 PAW per export"
-msgstr ""
+msgstr "免费预览 / 每次导出 50 PAW"
 
 msgid "Unlimited free exports"
-msgstr ""
+msgstr "无限次免费导出"
 
 msgid "TikTok & URL Sound Import"
-msgstr ""
+msgstr "TikTok & URL 音导入"
 
 msgid "Extract & upload sounds from TikTok or direct URLs"
-msgstr ""
+msgstr "从 TikTok 或直接 URL 提取 & 上传音"
 
 msgid "2 imports per day"
-msgstr ""
+msgstr "每天 2 次导入"
 
 msgid "Unlimited imports + Audio Trimmer"
-msgstr ""
+msgstr "无限次导入 + 音频裁剪"
 
 msgid "Playlists & Sound Capacity"
-msgstr ""
+msgstr "播放列表 & 容量"
 
 msgid "Keep your tactical audio arsenal organized"
 msgstr "整理你的战术音频军火库"
 
 msgid "2 playlists (20 sounds max)"
-msgstr ""
+msgstr "2 个播放列表 (最多 20 个音)"
 
 msgid "Unlimited playlists & 10,000 sounds"
-msgstr ""
-
-msgid "Single Sound Downloads"
-msgstr ""
-
-msgid "Individual sound downloads for Soundpad"
-msgstr ""
-
-msgid "Unlimited original quality"
-msgstr ""
-
-msgid "Unlimited original quality + No Ads"
-msgstr ""
+msgstr "无限个播放列表 & 10,000 个音"
 
 msgid "Lobby Status / Nickname & Visual Flex"
-msgstr ""
+msgstr "大厅状态 / 昵称 & 视觉自定义"
 
 msgid "Appearance in comments, ratings, avatars & covers"
-msgstr ""
+msgstr "出现在评论、评分、头像 & 封面中"
 
 msgid "Static avatar & default nick"
-msgstr ""
+msgstr "静态头像 & 默认昵称"
 
 msgid "GIF avatars, custom covers & glowing nick"
-msgstr ""
+msgstr "GIF 头像、自定义封面 & 发光昵称"
 
 msgid "Claim Dominance Status"
 msgstr "夺取统治者身份"
 
 msgid "Extend Dominance Access"
 msgstr "延长统治者时效"
-
-msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
-msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "已触发 VIP 锁定。你的订阅已过期。"
@@ -2366,10 +2336,10 @@ msgid "Request a sound"
 msgstr "请求声音"
 
 msgid "Give Feedback"
-msgstr ""
+msgstr "提供反馈"
 
 msgid "Information"
-msgstr ""
+msgstr "信息"
 
 msgid "Contacts"
 msgstr "联系我们"
@@ -2489,7 +2459,7 @@ msgid "Loop Preview"
 msgstr "循环预览"
 
 msgid "Preview free • Export free with VIP"
-msgstr ""
+msgstr "预览免费 • VIP 下导出免费"
 
 msgid "Reset all parameters to default"
 msgstr "重置所有参数为默认值"
@@ -2576,7 +2546,7 @@ msgid "Search"
 msgstr "搜索"
 
 msgid "Random sound"
-msgstr ""
+msgstr "随机音"
 
 msgid "Profile"
 msgstr "个人资料"
@@ -2591,10 +2561,10 @@ msgid "New"
 msgstr "新建"
 
 msgid "PAW Balance"
-msgstr ""
+msgstr "PAW 余额"
 
 msgid "Feedback"
-msgstr ""
+msgstr "反馈"
 
 msgid "Top 50 Sound Packs"
 msgstr "热门音效包 Top 50"
@@ -2614,26 +2584,11 @@ msgstr "该资源包包含了本阶段最热门的 50 个声音"
 msgid "ready for Soundpad."
 msgstr "已为 Soundpad 准备就绪。"
 
-msgid "Best Value / Fast"
-msgstr "最实惠 / 快速"
-
-msgid "Support us with a small donation and get 3 Days of VIP instantly."
-msgstr "通过小额捐赠支持我们，即可立即获得 3 天 VIP。"
-
-msgid "Say Thanks & Download"
-msgstr "致谢并下载"
-
-msgid "Get Monthly VIP Subscription"
-msgstr "获取月度 VIP 订阅"
-
-msgid "Unlocks all packs, playlists and removes ads."
-msgstr "解锁所有资源包、播放列表并移除广告。"
-
 msgid "Playback Speed"
-msgstr ""
+msgstr "播放速度"
 
 msgid "Mute / Unmute (M)"
-msgstr ""
+msgstr "静音 / 取消静音 (M)"
 
 msgid "How to disable content blocking"
 msgstr "如何关闭内容过滤/拦截"
@@ -2649,6 +2604,9 @@ msgstr "点击浏览器右上角的扩展图标（拼图形状）。"
 
 msgid "Find in the list"
 msgstr "在列表中找到"
+
+msgid "or"
+msgstr "或"
 
 msgid "Click on the extension and press"
 msgstr "点击该扩展并按下"
@@ -2894,37 +2852,37 @@ msgid "My Library"
 msgstr "我的媒体库"
 
 msgid "Your Library"
-msgstr ""
+msgstr "我的音库"
 
 msgid "Create Playlist"
 msgstr "创建播放列表"
 
 msgid "Create your first playlist"
-msgstr ""
+msgstr "创建你的第一个播放列表"
 
 msgid "Log in to save tracks and build playlists."
-msgstr ""
+msgstr "登录以保存音轨并创建播放列表。"
 
 msgid "No ads, FX export & ZIP"
-msgstr ""
+msgstr "无广告，FX 导出 & ZIP"
 
 msgid "75★"
-msgstr ""
+msgstr "75★"
 
 msgid "Sounds / Memes"
 msgstr "声音 / 语音模因"
 
 msgid "Forward"
-msgstr ""
+msgstr "前进"
 
 msgid "What do you want to listen to?"
 msgstr "你想听什么？"
 
 msgid "Get VIP"
-msgstr ""
+msgstr "获取 VIP"
 
 msgid "My Music Profile"
-msgstr ""
+msgstr "我的音乐主页"
 
 msgid "Now Playing"
 msgstr "正在播放"
@@ -2933,7 +2891,7 @@ msgid "Select a track"
 msgstr "选择曲目"
 
 msgid "Убрать рекламу с VIP →"
-msgstr ""
+msgstr "使用 VIP 移除广告 →"
 
 msgid "Next in Queue"
 msgstr "下一首队列"
@@ -2954,22 +2912,22 @@ msgid "Repeat"
 msgstr "循环"
 
 msgid "Audio Effects (Slowed / Nightcore / Bass)"
-msgstr ""
+msgstr "音频效果 (慢放 / Nightcore / 低音)"
 
 msgid "Audio FX (Free Preview)"
-msgstr ""
+msgstr "音频 FX (免费预览)"
 
 msgid "Normal"
-msgstr ""
+msgstr "标准"
 
 msgid "Slowed + Reverb"
-msgstr ""
+msgstr "慢放 + 回响"
 
 msgid "Nightcore / Speed Up"
-msgstr ""
+msgstr "Nightcore / 加速"
 
 msgid "Export with FX"
-msgstr ""
+msgstr "使用 FX 导出"
 
 msgid "Show Track Details"
 msgstr "显示曲目详情"
@@ -2981,7 +2939,7 @@ msgid "Mute/Unmute"
 msgstr "静音/取消静音"
 
 msgid "Library"
-msgstr ""
+msgstr "音库"
 
 msgid "Liked Songs"
 msgstr "喜欢的歌曲"
@@ -2993,31 +2951,31 @@ msgid "plays"
 msgstr "播放量"
 
 msgid "likes"
-msgstr ""
+msgstr "点赞"
 
 msgid "Charts"
 msgstr "图表"
 
 msgid "Top 50 by Country"
-msgstr ""
+msgstr "按国家/地区排行前 50"
 
 msgid "Trending in"
 msgstr "本地热榜"
 
 msgid "Browse by Genre"
-msgstr ""
+msgstr "按流派浏览"
 
 msgid "Browse all genres"
-msgstr ""
+msgstr "浏览所有流派"
 
 msgid "New Playlist"
 msgstr "新播放列表"
 
 msgid "Remove from playlist"
-msgstr ""
+msgstr "移除播放列表"
 
 msgid "Removed from playlist"
-msgstr ""
+msgstr "已从播放列表移除"
 
 msgid "Search playlists..."
 msgstr "搜索播放列表..."
@@ -3029,10 +2987,10 @@ msgid "Register"
 msgstr "注册"
 
 msgid "Create"
-msgstr ""
+msgstr "创建"
 
 msgid "Delete Playlist"
-msgstr ""
+msgstr "删除播放列表"
 
 msgid "Are you sure you want to delete this playlist?"
 msgstr "你确定要删除这个播放列表吗？"
@@ -3041,7 +2999,7 @@ msgid "Play"
 msgstr "播放"
 
 msgid "Play next"
-msgstr ""
+msgstr "下一首"
 
 msgid "Add to Queue"
 msgstr "添加到队列"
@@ -3050,7 +3008,7 @@ msgid "Unlike"
 msgstr "取消点赞"
 
 msgid "Go to artist"
-msgstr ""
+msgstr "前往艺人"
 
 msgid "Copy Link"
 msgstr "复制链接"
@@ -3059,40 +3017,40 @@ msgid "Link copied to clipboard"
 msgstr "链接已复制到剪贴板"
 
 msgid "Nothing found"
-msgstr ""
+msgstr "未找到"
 
 msgid "All genres"
-msgstr ""
+msgstr "全部流派"
 
 msgid "Artist"
 msgstr "艺术家"
 
 msgid "Song"
-msgstr ""
+msgstr "歌曲"
 
 msgid "All Tracks"
-msgstr ""
+msgstr "全部曲目"
 
 msgid "About"
-msgstr ""
+msgstr "关于"
 
 msgid "Top Result"
-msgstr ""
+msgstr "顶部结果"
 
 msgid "Songs"
-msgstr ""
+msgstr "歌曲"
 
 msgid "Tracks"
 msgstr "曲目"
 
 msgid "Artists"
-msgstr ""
+msgstr "艺人"
 
 msgid "See more"
-msgstr ""
+msgstr "查看更多"
 
 msgid "Show less"
-msgstr ""
+msgstr "收起"
 
 msgid "Finished!"
 msgstr "已完成！"
@@ -3101,7 +3059,7 @@ msgid "Upload Music"
 msgstr "上传音乐"
 
 msgid "Share your original tracks, mixes, and beats in high quality."
-msgstr ""
+msgstr "分享原创曲目、混音和高质量节拍"
 
 msgid "Drag & Drop Cover"
 msgstr "拖放封面图片"
@@ -3113,7 +3071,7 @@ msgid "Recommended: 500x500px, max. 5 MB"
 msgstr "推荐：500x500px，最多 5 MB"
 
 msgid "Optional — embedded MP3/FLAC cover art is extracted automatically"
-msgstr ""
+msgstr "可选 — 嵌入的 MP3/FLAC 封面艺术会自动提取"
 
 msgid "Title of your track"
 msgstr "曲目标题"
@@ -3128,13 +3086,13 @@ msgid "E.g.: chill, summer, vibe"
 msgstr "例如：chill, summer, vibe"
 
 msgid "Enter a tag and press Enter."
-msgstr ""
+msgstr "输入标签并按回车"
 
 msgid "Audio File"
 msgstr "音频文件"
 
 msgid "Select or drop file (MP3, WAV, FLAC, OGG)"
-msgstr ""
+msgstr "选择或拖放文件 (MP3, WAV, FLAC, OGG)"
 
 msgid "I agree with the"
 msgstr "我同意"
@@ -3146,16 +3104,16 @@ msgid "policy"
 msgstr "政策"
 
 msgid "Checking file..."
-msgstr ""
+msgstr "检查文件..."
 
 msgid "Too short for Music"
-msgstr ""
+msgstr "音乐时长不足"
 
 msgid "Audio tracks in Music must be at least 30 seconds long. If this is a meme, clip, or SFX — please upload it via standard Sounds uploader."
-msgstr ""
+msgstr "音乐轨道至少 30 秒。若为梗、剪辑或音效，请使用标准声音上传器。"
 
 msgid "Go to Sounds Upload"
-msgstr ""
+msgstr "前往声音上传"
 
 msgid "Music track was queued for processing."
 msgstr "曲目已加入处理队列。"
@@ -3164,31 +3122,31 @@ msgid "Cover image is too large (max. 5 MB)"
 msgstr "封面图片过大 (最大 5 MB)"
 
 msgid "Audio file is too large"
-msgstr ""
+msgstr "音频文件过大"
 
 msgid "Log in to upload your tracks to UwUpad Music."
-msgstr ""
+msgstr "登录以将曲目上传至 UwUpad Music."
 
 msgid "or import from link"
-msgstr ""
+msgstr "或从链接导入"
 
 msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
-msgstr ""
+msgstr "TikTok, Spotify, SoundCloud, YouTube 或直接音频 URL..."
 
 msgid "Importing..."
-msgstr ""
+msgstr "正在导入..."
 
 msgid "Imported from link"
-msgstr ""
+msgstr "已从链接导入"
 
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 msgid "Daily Import Limit Reached"
-msgstr ""
+msgstr "每日导入限额已达"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
-msgstr ""
+msgstr "你今天使用了 2 次免费 URL 导入。升级 VIP 即可无限导入！"
 
 msgid "To Home"
 msgstr "回到主页"
@@ -3262,7 +3220,7 @@ msgid "Empty URL"
 msgstr "空 URL"
 
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
-msgstr ""
+msgstr "每日限额已达（2/2 免费导入）。升级 VIP 即可无限 TikTok & URL 导入！"
 
 msgid "Failed to communicate with the media processing service."
 msgstr "无法与媒体处理服务通信。"
@@ -3334,7 +3292,7 @@ msgid "Password should be longer than 8 characters."
 msgstr "密码应长于 8 个字符。"
 
 msgid "Please pass security check."
-msgstr ""
+msgstr "请通过安全检查。"
 
 msgid "Could not get your IP."
 msgstr "无法获取你的 IP。"
@@ -3358,7 +3316,7 @@ msgid "Email should be longer than 5 characters."
 msgstr "电子邮件应长于 5 个字符。"
 
 msgid "Password is too long (maximum 72 bytes)."
-msgstr ""
+msgstr "密码过长（最大 72 字节）。"
 
 msgid "Account with this email already exists."
 msgstr "该电子邮箱已被注册。"
@@ -3399,7 +3357,7 @@ msgid "Sound ID is required."
 msgstr "需要声音 ID。"
 
 msgid "Invalid Sound ID."
-msgstr ""
+msgstr "无效 Sound ID."
 
 msgid "Sound not found."
 msgstr "未找到声音。"
@@ -3543,16 +3501,16 @@ msgid "Email sent. Check your inbox."
 msgstr "邮件已发送。请检查你的收件箱。"
 
 msgid "Invalid promo code."
-msgstr ""
+msgstr "无效促销码。"
 
 msgid "This promo code has already been used."
-msgstr ""
+msgstr "该促销码已使用。"
 
 msgid "Promo code activated successfully! VIP role granted."
-msgstr ""
+msgstr "促销码激活成功！VIP 角色已授予。"
 
 msgid "Admin permissions required."
-msgstr ""
+msgstr "需要管理员权限。"
 
 msgid "Invalid user ID."
 msgstr "无效的用户 ID。"
@@ -3564,10 +3522,10 @@ msgid "Not an admin."
 msgstr "非管理员。"
 
 msgid "Artist not found"
-msgstr ""
+msgstr "未找到艺人。"
 
 msgid "Audio tracks in Music must be at least 30 seconds long."
-msgstr ""
+msgstr "音乐轨道至少 30 秒长。"
 
 msgid "Cover image is too large (max 5MB)."
 msgstr "封面图片过大 (最大 5MB)。"
@@ -3577,38 +3535,38 @@ msgid "Audio file is too large (max {size}MB)."
 msgstr "音频文件过大 (最大 {size}MB)。"
 
 msgid "Invalid cover image file."
-msgstr ""
+msgstr "无效封面图片文件。"
 
 msgid "Upload failed due to an internal error."
 msgstr "由于内部错误，上传失败。"
 
 msgid "Invalid promotion tier."
-msgstr ""
+msgstr "无效促销等级。"
 
 msgid "Invalid payment method."
-msgstr ""
+msgstr "支付方式无效。"
 
 msgid "Track not found."
-msgstr ""
+msgstr "未找到该曲目。"
 
 msgid "You can only promote your own tracks."
-msgstr ""
+msgstr "只能提升自己的曲目。"
 
 msgid "This track is already promoted."
-msgstr ""
+msgstr "该曲目已提升。"
 
 #, python-format
 msgid "Insufficient PAW. You need %(cost)s PAW to promote."
-msgstr ""
+msgstr "PAW不足。提升需要 %(cost)s PAW。"
 
 msgid "Social links must start with https:// or http://"
-msgstr ""
+msgstr "社交链接必须以 https:// 或 http:// 开头。"
 
 msgid "Pinned track must be your own music track."
-msgstr ""
+msgstr "置顶曲目必须是你自己的音乐曲目。"
 
 msgid "Invalid FX preset."
-msgstr ""
+msgstr "FX预设无效。"
 
 msgid "I disabled it, Refresh"
 msgstr "我已禁用，请刷新"
@@ -3634,11 +3592,26 @@ msgstr "捐赠少量金额即可获得 3 天 VIP"
 msgid "Say Thanks"
 msgstr "表示感谢"
 
+msgid "Best Value / Fast"
+msgstr "最实惠 / 快速"
+
+msgid "Support us with a small donation and get 3 Days of VIP instantly."
+msgstr "通过小额捐赠支持我们，即可立即获得 3 天 VIP。"
+
+msgid "Say Thanks & Download"
+msgstr "致谢并下载"
+
+msgid "Get Monthly VIP Subscription"
+msgstr "获取月度 VIP 订阅"
+
+msgid "Unlocks all packs, playlists and removes ads."
+msgstr "解锁所有资源包、播放列表并移除广告。"
+
 msgid "Style is too long."
 msgstr "样式内容过长。"
 
 msgid "Invalid or unsafe CSS formatting."
-msgstr ""
+msgstr "无效或不安全的 CSS 格式。"
 
 msgid "This color is reserved for staff members."
 msgstr "此颜色为工作人员预留。"

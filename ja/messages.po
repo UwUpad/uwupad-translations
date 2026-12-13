@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 18:00+0000\n"
+"POT-Creation-Date: 2026-12-13 22:36+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -574,7 +574,7 @@ msgid "Please state your request in English or Russian only. We cannot process r
 msgstr "リクエストは英語またはロシア語でのみ記述してください。他の言語でのリクエストは処理できません。"
 
 msgid "Please wait 10 minutes before sending feedback again."
-msgstr ""
+msgstr "再度フィードバックを送信する前に10分お待ちください。"
 
 msgid "Preparing download for"
 msgstr "ダウンロードの準備中"
@@ -1250,16 +1250,16 @@ msgid "Edit"
 msgstr "編集"
 
 msgid "Download Playlist in 1 Click (.ZIP)"
-msgstr ""
+msgstr "1クリックでプレイリストをダウンロード (.ZIP)"
 
 msgid "Download the entire playlist as a single .ZIP archive in 1 click! Available with VIP from 75★."
-msgstr ""
+msgstr "プレイリスト全体を1クリックで1つの.ZIPアーカイブとしてダウンロード！VIPで75★から利用できます。"
 
 msgid "Download Playlist .ZIP (VIP)"
-msgstr ""
+msgstr "プレイリストを.ZIPでダウンロード (VIP)"
 
 msgid "Download .ZIP"
-msgstr ""
+msgstr ".ZIPをダウンロード"
 
 msgid "Delete"
 msgstr "削除"
@@ -1307,7 +1307,7 @@ msgid "Sort by"
 msgstr "並べ替え"
 
 msgid "Sort: Trending"
-msgstr ""
+msgstr "並び替え: トレンド"
 
 msgid "Sort: Newest"
 msgstr "並べ替え: 新着"
@@ -1678,7 +1678,7 @@ msgid "Failed to delete comment."
 msgstr "コメントの削除に失敗しました。"
 
 msgid "Failed to load audio file. Please try again later."
-msgstr ""
+msgstr "音声ファイルの読み込みに失敗しました。しばらくしてからもう一度お試しください。"
 
 msgid "Failed to post comment."
 msgstr "コメントの投稿に失敗しました。"
@@ -1767,25 +1767,25 @@ msgid "Home"
 msgstr "ホーム"
 
 msgid "URL (TikTok / Music / Direct Audio)"
-msgstr ""
+msgstr "URL (TikTok / 音楽 / 音声直リンク)"
 
 msgid "VIP: Unlimited TikTok & URL imports"
-msgstr ""
+msgstr "VIP: TikTokとURLのインポート無制限"
 
 msgid "Free: 2 TikTok/URL imports per day •"
-msgstr ""
+msgstr "無料: 1日2回までTikTok/URLインポート •"
 
 msgid "Unlimited with VIP (from 75★)"
-msgstr ""
+msgstr "VIPで無制限 (75★から)"
 
 msgid "Import"
 msgstr "インポート"
 
 msgid "VIP Feature"
-msgstr ""
+msgstr "VIP機能"
 
 msgid "Get VIP — from 75★"
-msgstr ""
+msgstr "VIPを取得 — 75★から"
 
 msgid "Drop file here"
 msgstr "ここにファイルをドロップ"
@@ -1836,10 +1836,10 @@ msgid "sounds"
 msgstr "サウンド"
 
 msgid "Upload or Import Sound First"
-msgstr ""
+msgstr "まず音声をアップロードまたはインポートしてください"
 
 msgid "Drag and drop audio file here or click to select"
-msgstr ""
+msgstr "音声ファイルをここにドラッグ＆ドロップするか、クリックして選択してください"
 
 msgid "Import from URL"
 msgstr "URLからインポート"
@@ -1851,19 +1851,19 @@ msgid "Max file size:"
 msgstr "最大ファイルサイズ："
 
 msgid "Sound Quality Analysis"
-msgstr ""
+msgstr "音声品質分析"
 
 msgid "Overall Quality Score:"
-msgstr ""
+msgstr "総合品質スコア:"
 
 msgid "Loudness:"
-msgstr ""
+msgstr "音量:"
 
 msgid "Silence at Start:"
-msgstr ""
+msgstr "冒頭の無音:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
-msgstr ""
+msgstr "例: \"さあミーシャ、もう一度やろう\" (\"meme_funny_123\" は避けてください)"
 
 msgid "rust, loud, funny"
 msgstr "rust, loud, funny (タグ例)"
@@ -1905,10 +1905,10 @@ msgid "Add a background to your sound card (max 2MB)."
 msgstr "サウンドカードの背景を追加（最大2MB）"
 
 msgid "Я лично убедился, что в начале и конце звука нет долгой тишины и вздохов"
-msgstr ""
+msgstr "音声の冒頭と末尾に長い無音やため息がないことを自分で確認しました"
 
 msgid "Этот звук/мем реально качественный и смешной, а не очередной ИИ-мусор за 5 секунд"
-msgstr ""
+msgstr "この音声/ミームは本当に質が高くて面白いです。5秒で作ったようなAIゴミではありません"
 
 msgid "I agree to the"
 msgstr "以下の規約に同意します"
@@ -1989,10 +1989,10 @@ msgid "Please enter a URL."
 msgstr "URLを入力してください。"
 
 msgid "Daily TikTok / URL Import Limit Reached"
-msgstr ""
+msgstr "1日のTikTok / URLインポート上限に達しました"
 
 msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr ""
+msgstr "本日の無料TikTok/URLインポート2回を使い切りました。VIP (75★から) にアップグレードして無制限にインポートしましょう！"
 
 msgid "Import error ("
 msgstr "インポートエラー（"
@@ -2007,7 +2007,7 @@ msgid "Import failed:"
 msgstr "インポートに失敗しました："
 
 msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr ""
+msgstr "この機能を使うにはVIP (75★から) にアップグレードしてください。"
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio APIはサポートされていません。音声ツールは使えません。"
@@ -2144,12 +2144,6 @@ msgstr "ようこそ、ロビードミネーターへ！"
 msgid "Your elite status is active. Keep sound-spamming without absolute limits."
 msgstr "エリートステータスが有効です。制限なしでサウンドスパムを楽しもう！"
 
-msgid "STOP BEING A DEFAULT BOT IN CHAT"
-msgstr "チャットでいつまでもデフォルトボットのままでいるな"
-
-msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
-msgstr ""
-
 msgid "Active Dominator Mode"
 msgstr "ドミネーターモード有効"
 
@@ -2157,46 +2151,40 @@ msgid "Next tribute date:"
 msgstr "次回の貢ぎ日:"
 
 msgid "Extend 7 days"
-msgstr ""
+msgstr "7日間延長"
 
 msgid "Extend 30 days"
-msgstr ""
+msgstr "30日間延長"
 
 msgid "Upgrade Lifetime"
-msgstr ""
+msgstr "ライフタイムにアップグレード"
 
 msgid "You unlocked lifetime dominance."
 msgstr "永久の支配権をアンロックしました。"
 
 msgid "No KYC • Instant"
-msgstr ""
-
-msgid "Pay in 2 clicks with"
-msgstr ""
-
-msgid "or"
-msgstr "または"
+msgstr "KYC不要 • 即時"
 
 msgid "7 Days"
-msgstr ""
+msgstr "7日間"
 
 msgid "Weekly"
 msgstr "ウィークリー"
 
 msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
-msgstr ""
+msgstr "レイド、Discordロビー、TikTokインポートを1週間楽しめるフルVIPアクセス。"
 
 msgid "7 days full access"
-msgstr ""
+msgstr "7日間フルアクセス"
 
 msgid "Get 7 Days"
-msgstr ""
+msgstr "7日間プランを取得"
 
 msgid "Monthly"
 msgstr "月額"
 
 msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
-msgstr ""
+msgstr "1日あたり最もお得です。FXエクスポート、.ZIPプレイリスト、TikTokインポートが無制限。"
 
 msgid "30 days of power"
 msgstr "30日間のパワー"
@@ -2205,121 +2193,103 @@ msgid "Unlock Month"
 msgstr "1ヶ月分をアンロック"
 
 msgid "Forever"
-msgstr ""
+msgstr "永久に"
 
 msgid "Lifetime"
-msgstr ""
+msgstr "ライフタイム"
 
 msgid "Pay once, dominate forever. No recurring payments, never expires."
-msgstr ""
+msgstr "一度払えば永久に使えます。定期請求なし、期限なしでずっとお得です。"
 
 msgid "Lifetime VIP access"
-msgstr ""
+msgstr "ライフタイムVIPアクセス"
 
 msgid "Claim Lifetime"
-msgstr ""
+msgstr "ライフタイムを取得"
 
 msgid "Have a VIP Promo Code?"
-msgstr ""
-
-msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
-msgstr ""
+msgstr "VIPプロモコードをお持ちですか？"
 
 msgid "Activate"
-msgstr ""
+msgstr "有効化"
 
 msgid "Compare the reality"
 msgstr "現実を比較しよう"
 
 msgid "Feature"
-msgstr ""
+msgstr "機能"
 
 msgid "Free"
-msgstr ""
+msgstr "無料"
 
 msgid "Dominator (VIP)"
 msgstr "ドミネーター (VIP)"
 
 msgid "1-Click Playlist .ZIP Download"
-msgstr ""
+msgstr "1クリックでプレイリスト.ZIPダウンロード"
 
 msgid "Download whole soundboards & playlists as one archive"
-msgstr ""
+msgstr "サウンドボードとプレイリスト全体を1つのアーカイブでダウンロード"
 
 msgid "1 by 1 only"
-msgstr ""
+msgstr "1つずつ"
 
 msgid "Full playlist .ZIP in 1 click"
-msgstr ""
+msgstr "プレイリスト .ZIP を1クリックで"
 
 msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
-msgstr ""
+msgstr "オーディオFX エクスポート (Bass Boost / Ear-Rape / Speed)"
 
 msgid "Preview is free for all; export modified WAVs"
-msgstr ""
+msgstr "全員無料でプレビュー; 変更されたWAVエクスポート"
 
 msgid "Free preview / 50 PAW per export"
-msgstr ""
+msgstr "無料プレビュー / エクスポート50PAW"
 
 msgid "Unlimited free exports"
-msgstr ""
+msgstr "無制限の無料エクスポート"
 
 msgid "TikTok & URL Sound Import"
-msgstr ""
+msgstr "TikTok & URL サウンドインポート"
 
 msgid "Extract & upload sounds from TikTok or direct URLs"
-msgstr ""
+msgstr "TikTokまたは直接URLからサウンドを抽出 & アップロード"
 
 msgid "2 imports per day"
-msgstr ""
+msgstr "1日2回まで"
 
 msgid "Unlimited imports + Audio Trimmer"
-msgstr ""
+msgstr "無制限インポート + オーディオトリマー"
 
 msgid "Playlists & Sound Capacity"
-msgstr ""
+msgstr "プレイリスト & サウンド容量"
 
 msgid "Keep your tactical audio arsenal organized"
 msgstr "戦術的なオーディオ兵器庫を整理して備えよ"
 
 msgid "2 playlists (20 sounds max)"
-msgstr ""
+msgstr "プレイリスト2つ (サウンド最大20)"
 
 msgid "Unlimited playlists & 10,000 sounds"
-msgstr ""
-
-msgid "Single Sound Downloads"
-msgstr ""
-
-msgid "Individual sound downloads for Soundpad"
-msgstr ""
-
-msgid "Unlimited original quality"
-msgstr ""
-
-msgid "Unlimited original quality + No Ads"
-msgstr ""
+msgstr "無制限プレイリスト & 10,000サウンド"
 
 msgid "Lobby Status / Nickname & Visual Flex"
-msgstr ""
+msgstr "ロビー状態 / ニックネーム & ビジュアルフレックス"
 
 msgid "Appearance in comments, ratings, avatars & covers"
-msgstr ""
+msgstr "コメント・評価・アバター・カバー"
 
 msgid "Static avatar & default nick"
-msgstr ""
+msgstr "固定アバター & デフォルトニックネーム"
 
 msgid "GIF avatars, custom covers & glowing nick"
-msgstr ""
+msgstr "GIFアバター、カスタムカバー & 光るニックネーム"
 
 msgid "Claim Dominance Status"
 msgstr "ドミネーター会員になる"
 
 msgid "Extend Dominance Access"
 msgstr "ドミネーターの延長"
-
-msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
-msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "VIPロックが作動しました。サブスクリプションの期限が切れています。"
@@ -2373,10 +2343,10 @@ msgid "Request a sound"
 msgstr "サウンドをリクエスト"
 
 msgid "Give Feedback"
-msgstr ""
+msgstr "フィードバック"
 
 msgid "Information"
-msgstr ""
+msgstr "情報"
 
 msgid "Contacts"
 msgstr "連絡先"
@@ -2496,7 +2466,7 @@ msgid "Loop Preview"
 msgstr "ループ再生"
 
 msgid "Preview free • Export free with VIP"
-msgstr ""
+msgstr "プレビュー無料 • VIPでエクスポート無料"
 
 msgid "Reset all parameters to default"
 msgstr "すべてのパラメータをデフォルトに戻す"
@@ -2583,7 +2553,7 @@ msgid "Search"
 msgstr "検索"
 
 msgid "Random sound"
-msgstr ""
+msgstr "ランダムサウンド"
 
 msgid "Profile"
 msgstr "プロフィール"
@@ -2598,10 +2568,10 @@ msgid "New"
 msgstr "新規"
 
 msgid "PAW Balance"
-msgstr ""
+msgstr "PAW残高"
 
 msgid "Feedback"
-msgstr ""
+msgstr "フィードバック"
 
 msgid "Top 50 Sound Packs"
 msgstr "サウンドパック TOP 50"
@@ -2621,26 +2591,11 @@ msgstr "このパックには、最も人気のある50のサウンドが含ま�
 msgid "ready for Soundpad."
 msgstr "Soundpadに対応済み。"
 
-msgid "Best Value / Fast"
-msgstr "コスパ最強 / 速い"
-
-msgid "Support us with a small donation and get 3 Days of VIP instantly."
-msgstr "少額の寄付で応援して、すぐに3日間VIPを手に入れよう。"
-
-msgid "Say Thanks & Download"
-msgstr "ありがとうを伝えてダウンロード"
-
-msgid "Get Monthly VIP Subscription"
-msgstr "月額VIPサブスクリプションを入手"
-
-msgid "Unlocks all packs, playlists and removes ads."
-msgstr "すべてのパックとプレイリストを解放して、広告を非表示にします。"
-
 msgid "Playback Speed"
-msgstr ""
+msgstr "再生速度"
 
 msgid "Mute / Unmute (M)"
-msgstr ""
+msgstr "ミュート / ミュート解除 (M)"
 
 msgid "How to disable content blocking"
 msgstr "コンテンツブロックを無効にする方法"
@@ -2656,6 +2611,9 @@ msgstr "ブラウザの右上隅にある拡張機能アイコン（パズルの
 
 msgid "Find in the list"
 msgstr "リストの中から探す"
+
+msgid "or"
+msgstr "または"
 
 msgid "Click on the extension and press"
 msgstr "拡張機能をクリックして、次に押します"
@@ -2901,37 +2859,37 @@ msgid "My Library"
 msgstr "マイライブラリ"
 
 msgid "Your Library"
-msgstr ""
+msgstr "マイライブラリ"
 
 msgid "Create Playlist"
 msgstr "プレイリストを作成"
 
 msgid "Create your first playlist"
-msgstr ""
+msgstr "最初のプレイリストを作成"
 
 msgid "Log in to save tracks and build playlists."
-msgstr ""
+msgstr "ログインしてトラックを保存し、プレイリストを作成."
 
 msgid "No ads, FX export & ZIP"
-msgstr ""
+msgstr "広告なし、FXエクスポート & ZIP"
 
 msgid "75★"
-msgstr ""
+msgstr "75★"
 
 msgid "Sounds / Memes"
 msgstr "サウンド / ミーム"
 
 msgid "Forward"
-msgstr ""
+msgstr "転送"
 
 msgid "What do you want to listen to?"
 msgstr "何を聴きたい？"
 
 msgid "Get VIP"
-msgstr ""
+msgstr "VIPを入手"
 
 msgid "My Music Profile"
-msgstr ""
+msgstr "私のミュージックプロファイル"
 
 msgid "Now Playing"
 msgstr "現在再生中"
@@ -2940,7 +2898,7 @@ msgid "Select a track"
 msgstr "曲を選択"
 
 msgid "Убрать рекламу с VIP →"
-msgstr ""
+msgstr "VIPで広告を削除 →"
 
 msgid "Next in Queue"
 msgstr "キューの次"
@@ -2961,22 +2919,22 @@ msgid "Repeat"
 msgstr "リピート"
 
 msgid "Audio Effects (Slowed / Nightcore / Bass)"
-msgstr ""
+msgstr "オーディオエフェクト (Slowed / Nightcore / Bass)"
 
 msgid "Audio FX (Free Preview)"
-msgstr ""
+msgstr "オーディオFX (無料プレビュー)"
 
 msgid "Normal"
-msgstr ""
+msgstr "標準"
 
 msgid "Slowed + Reverb"
-msgstr ""
+msgstr "Slowed + Reverb"
 
 msgid "Nightcore / Speed Up"
-msgstr ""
+msgstr "Nightcore / スピードアップ"
 
 msgid "Export with FX"
-msgstr ""
+msgstr "FX付きエクスポート"
 
 msgid "Show Track Details"
 msgstr "曲の詳細を表示"
@@ -2988,7 +2946,7 @@ msgid "Mute/Unmute"
 msgstr "ミュート/ミュート解除"
 
 msgid "Library"
-msgstr ""
+msgstr "ライブラリ"
 
 msgid "Liked Songs"
 msgstr "お気に入りの曲"
@@ -3000,31 +2958,31 @@ msgid "plays"
 msgstr "再生回数"
 
 msgid "likes"
-msgstr ""
+msgstr "いいね"
 
 msgid "Charts"
 msgstr "チャート"
 
 msgid "Top 50 by Country"
-msgstr ""
+msgstr "国別トップ50"
 
 msgid "Trending in"
 msgstr "いま話題の"
 
 msgid "Browse by Genre"
-msgstr ""
+msgstr "ジャンルで探す"
 
 msgid "Browse all genres"
-msgstr ""
+msgstr "すべてのジャンルを探す"
 
 msgid "New Playlist"
 msgstr "新しいプレイリスト"
 
 msgid "Remove from playlist"
-msgstr ""
+msgstr "プレイリストから削除"
 
 msgid "Removed from playlist"
-msgstr ""
+msgstr "プレイリストから削除しました"
 
 msgid "Search playlists..."
 msgstr "プレイリストを検索..."
@@ -3036,10 +2994,10 @@ msgid "Register"
 msgstr "登録"
 
 msgid "Create"
-msgstr ""
+msgstr "作成"
 
 msgid "Delete Playlist"
-msgstr ""
+msgstr "プレイリストを削除"
 
 msgid "Are you sure you want to delete this playlist?"
 msgstr "このプレイリストを削除してもいいですか？"
@@ -3048,7 +3006,7 @@ msgid "Play"
 msgstr "再生"
 
 msgid "Play next"
-msgstr ""
+msgstr "次に再生"
 
 msgid "Add to Queue"
 msgstr "再生キューに追加"
@@ -3057,7 +3015,7 @@ msgid "Unlike"
 msgstr "いいねを解除"
 
 msgid "Go to artist"
-msgstr ""
+msgstr "アーティストへ移動"
 
 msgid "Copy Link"
 msgstr "リンクをコピー"
@@ -3066,40 +3024,40 @@ msgid "Link copied to clipboard"
 msgstr "リンクをクリップボードにコピーしました"
 
 msgid "Nothing found"
-msgstr ""
+msgstr "見つかりませんでした"
 
 msgid "All genres"
-msgstr ""
+msgstr "すべてのジャンル"
 
 msgid "Artist"
 msgstr "アーティスト"
 
 msgid "Song"
-msgstr ""
+msgstr "楽曲"
 
 msgid "All Tracks"
-msgstr ""
+msgstr "すべてのトラック"
 
 msgid "About"
-msgstr ""
+msgstr "概要"
 
 msgid "Top Result"
-msgstr ""
+msgstr "トップ結果"
 
 msgid "Songs"
-msgstr ""
+msgstr "楽曲"
 
 msgid "Tracks"
 msgstr "曲"
 
 msgid "Artists"
-msgstr ""
+msgstr "アーティスト"
 
 msgid "See more"
-msgstr ""
+msgstr "もっと見る"
 
 msgid "Show less"
-msgstr ""
+msgstr "閉じる"
 
 msgid "Finished!"
 msgstr "完了！"
@@ -3108,7 +3066,7 @@ msgid "Upload Music"
 msgstr "音楽をアップロード"
 
 msgid "Share your original tracks, mixes, and beats in high quality."
-msgstr ""
+msgstr "オリジナル楽曲、ミックス、ビートを高音質でシェアしよう。"
 
 msgid "Drag & Drop Cover"
 msgstr "カバーをドラッグ＆ドロップ"
@@ -3120,7 +3078,7 @@ msgid "Recommended: 500x500px, max. 5 MB"
 msgstr "おすすめ: 500x500px、最大5MBだぜ"
 
 msgid "Optional — embedded MP3/FLAC cover art is extracted automatically"
-msgstr ""
+msgstr "任意 — MP3/FLACに埋め込まれたカバーアートは自動的に抽出されます"
 
 msgid "Title of your track"
 msgstr "曲のタイトル"
@@ -3135,13 +3093,13 @@ msgid "E.g.: chill, summer, vibe"
 msgstr "例: チル、サマー、ヴァイブ"
 
 msgid "Enter a tag and press Enter."
-msgstr ""
+msgstr "タグを入力してEnterキーを押してください。"
 
 msgid "Audio File"
 msgstr "音声ファイル"
 
 msgid "Select or drop file (MP3, WAV, FLAC, OGG)"
-msgstr ""
+msgstr "ファイルを選択またはドロップ (MP3, WAV, FLAC, OGG)"
 
 msgid "I agree with the"
 msgstr "以下に同意します"
@@ -3153,16 +3111,16 @@ msgid "policy"
 msgstr "プライバシーポリシー"
 
 msgid "Checking file..."
-msgstr ""
+msgstr "ファイルを確認中..."
 
 msgid "Too short for Music"
-msgstr ""
+msgstr "Musicには短すぎます"
 
 msgid "Audio tracks in Music must be at least 30 seconds long. If this is a meme, clip, or SFX — please upload it via standard Sounds uploader."
-msgstr ""
+msgstr "Musicの楽曲は30秒以上必要です。ミーム、クリップ、効果音の場合は、通常のSoundsアップローダーからアップロードしてください。"
 
 msgid "Go to Sounds Upload"
-msgstr ""
+msgstr "Soundsアップロードへ"
 
 msgid "Music track was queued for processing."
 msgstr "楽曲は処理のためにキューに入れられたぞ。"
@@ -3171,31 +3129,31 @@ msgid "Cover image is too large (max. 5 MB)"
 msgstr "カバー画像が大きすぎます（最大5 MB）"
 
 msgid "Audio file is too large"
-msgstr ""
+msgstr "オーディオファイルが大きすぎます"
 
 msgid "Log in to upload your tracks to UwUpad Music."
-msgstr ""
+msgstr "ログインしてUwUpad Musicに楽曲をアップロードしましょう。"
 
 msgid "or import from link"
-msgstr ""
+msgstr "またはリンクからインポート"
 
 msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
-msgstr ""
+msgstr "TikTok、Spotify、SoundCloud、YouTube、または直接オーディオURL..."
 
 msgid "Importing..."
-msgstr ""
+msgstr "インポート中..."
 
 msgid "Imported from link"
-msgstr ""
+msgstr "リンクからインポートしました"
 
 msgid "Clear"
-msgstr ""
+msgstr "クリア"
 
 msgid "Daily Import Limit Reached"
-msgstr ""
+msgstr "1日のインポート上限に達しました"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
-msgstr ""
+msgstr "本日の無料URLインポート(2回)を使い切りました。VIPにアップグレードすると無制限にインポートできます！"
 
 msgid "To Home"
 msgstr "ホームへ"
@@ -3269,7 +3227,7 @@ msgid "Empty URL"
 msgstr "URLが空です"
 
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
-msgstr ""
+msgstr "1日の上限に達しました (無料インポート 2/2)。VIPにアップグレードするとTikTokとURLのインポートが無制限に！"
 
 msgid "Failed to communicate with the media processing service."
 msgstr "メディア処理サービスと通信できなかったよ。"
@@ -3341,7 +3299,7 @@ msgid "Password should be longer than 8 characters."
 msgstr "パスワードは8文字より長くする必要があります。"
 
 msgid "Please pass security check."
-msgstr ""
+msgstr "セキュリティチェックを完了してください。"
 
 msgid "Could not get your IP."
 msgstr "IPアドレスを取得できませんでした。"
@@ -3365,7 +3323,7 @@ msgid "Email should be longer than 5 characters."
 msgstr "メールアドレスは5文字より長くする必要があります。"
 
 msgid "Password is too long (maximum 72 bytes)."
-msgstr ""
+msgstr "パスワードが長すぎます (最大72バイト)。"
 
 msgid "Account with this email already exists."
 msgstr "このメールアドレスのアカウントはすでに存在します。"
@@ -3406,7 +3364,7 @@ msgid "Sound ID is required."
 msgstr "サウンドIDが必要だよ。"
 
 msgid "Invalid Sound ID."
-msgstr ""
+msgstr "無効なSound IDです。"
 
 msgid "Sound not found."
 msgstr "サウンドが見つかりません。"
@@ -3550,16 +3508,16 @@ msgid "Email sent. Check your inbox."
 msgstr "メールが送信されました。受信トレイを確認してください。"
 
 msgid "Invalid promo code."
-msgstr ""
+msgstr "無効なプロモコードです。"
 
 msgid "This promo code has already been used."
-msgstr ""
+msgstr "このプロモコードはすでに使用済みです。"
 
 msgid "Promo code activated successfully! VIP role granted."
-msgstr ""
+msgstr "プロモコードが正常に適用されました！VIP権限が付与されました。"
 
 msgid "Admin permissions required."
-msgstr ""
+msgstr "管理者権限が必要です。"
 
 msgid "Invalid user ID."
 msgstr "無効なユーザーIDです。"
@@ -3571,10 +3529,10 @@ msgid "Not an admin."
 msgstr "管理者ではありません。"
 
 msgid "Artist not found"
-msgstr ""
+msgstr "アーティストが見つかりません"
 
 msgid "Audio tracks in Music must be at least 30 seconds long."
-msgstr ""
+msgstr "Musicの楽曲は30秒以上必要です。"
 
 msgid "Cover image is too large (max 5MB)."
 msgstr "カバー画像が大きすぎるぞ（最大5MB）。"
@@ -3584,38 +3542,38 @@ msgid "Audio file is too large (max {size}MB)."
 msgstr "音声ファイルは大きすぎるぞ（最大{size}MB）。"
 
 msgid "Invalid cover image file."
-msgstr ""
+msgstr "無効なカバー画像ファイルです。"
 
 msgid "Upload failed due to an internal error."
 msgstr "内部エラーのせいでアップロードに失敗したぜ。"
 
 msgid "Invalid promotion tier."
-msgstr ""
+msgstr "無効なプロモーションティアです。"
 
 msgid "Invalid payment method."
-msgstr ""
+msgstr "決済方法が無効です"
 
 msgid "Track not found."
-msgstr ""
+msgstr "トラックが見つかりません"
 
 msgid "You can only promote your own tracks."
-msgstr ""
+msgstr "自分のトラックのみプロモーションできます"
 
 msgid "This track is already promoted."
-msgstr ""
+msgstr "このトラックは既にプロモーションされています"
 
 #, python-format
 msgid "Insufficient PAW. You need %(cost)s PAW to promote."
-msgstr ""
+msgstr "PAWが不足しています。%(cost)s PAWがプロモーションに必要です。"
 
 msgid "Social links must start with https:// or http://"
-msgstr ""
+msgstr "ソーシャルリンクは https:// または http:// で始まる必要があります"
 
 msgid "Pinned track must be your own music track."
-msgstr ""
+msgstr "ピン留めするトラックは自分の楽曲でなければなりません"
 
 msgid "Invalid FX preset."
-msgstr ""
+msgstr "無効なFXプリセットです"
 
 msgid "I disabled it, Refresh"
 msgstr "無効にしました。更新"
@@ -3641,11 +3599,26 @@ msgstr "少額寄付で3日間VIPをゲット"
 msgid "Say Thanks"
 msgstr "ありがとうを伝える"
 
+msgid "Best Value / Fast"
+msgstr "コスパ最強 / 速い"
+
+msgid "Support us with a small donation and get 3 Days of VIP instantly."
+msgstr "少額の寄付で応援して、すぐに3日間VIPを手に入れよう。"
+
+msgid "Say Thanks & Download"
+msgstr "ありがとうを伝えてダウンロード"
+
+msgid "Get Monthly VIP Subscription"
+msgstr "月額VIPサブスクリプションを入手"
+
+msgid "Unlocks all packs, playlists and removes ads."
+msgstr "すべてのパックとプレイリストを解放して、広告を非表示にします。"
+
 msgid "Style is too long."
 msgstr "スタイルが長すぎるぞ。"
 
 msgid "Invalid or unsafe CSS formatting."
-msgstr ""
+msgstr "無効または不安全なCSSフォーマットです"
 
 msgid "This color is reserved for staff members."
 msgstr "この色はスタッフ専用だぞ。"

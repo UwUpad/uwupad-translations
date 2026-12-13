@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 18:00+0000\n"
+"POT-Creation-Date: 2026-12-13 22:36+0000\n"
 "PO-Revision-Date: 2025-04-15 10:25+0200\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Italian <it@li.org>\n"
@@ -574,7 +574,7 @@ msgid "Please state your request in English or Russian only. We cannot process r
 msgstr "Si prega di formulare la richiesta solo in inglese o russo. Non possiamo elaborare richieste in altre lingue."
 
 msgid "Please wait 10 minutes before sending feedback again."
-msgstr ""
+msgstr "Attendi 10 minuti prima di inviare nuovamente il feedback."
 
 msgid "Preparing download for"
 msgstr "Preparazione del download per"
@@ -1250,16 +1250,16 @@ msgid "Edit"
 msgstr "Modifica"
 
 msgid "Download Playlist in 1 Click (.ZIP)"
-msgstr ""
+msgstr "Scarica la Playlist in 1 clic (.ZIP)"
 
 msgid "Download the entire playlist as a single .ZIP archive in 1 click! Available with VIP from 75★."
-msgstr ""
+msgstr "Scarica l'intera playlist come un unico archivio .ZIP in 1 clic! Disponibile con VIP da 75★."
 
 msgid "Download Playlist .ZIP (VIP)"
-msgstr ""
+msgstr "Scarica Playlist .ZIP (VIP)"
 
 msgid "Download .ZIP"
-msgstr ""
+msgstr "Scarica .ZIP"
 
 msgid "Delete"
 msgstr "Elimina"
@@ -1307,7 +1307,7 @@ msgid "Sort by"
 msgstr "Ordina per"
 
 msgid "Sort: Trending"
-msgstr ""
+msgstr "Ordina: Di tendenza"
 
 msgid "Sort: Newest"
 msgstr "Ordina: Più recenti"
@@ -1678,7 +1678,7 @@ msgid "Failed to delete comment."
 msgstr "Impossibile eliminare il commento."
 
 msgid "Failed to load audio file. Please try again later."
-msgstr ""
+msgstr "Caricamento dell'audio non riuscito. Riprova più tardi."
 
 msgid "Failed to post comment."
 msgstr "Impossibile pubblicare il commento."
@@ -1767,25 +1767,25 @@ msgid "Home"
 msgstr "Home"
 
 msgid "URL (TikTok / Music / Direct Audio)"
-msgstr ""
+msgstr "URL (TikTok / Musica / Audio diretto)"
 
 msgid "VIP: Unlimited TikTok & URL imports"
-msgstr ""
+msgstr "VIP: Import illimitati di TikTok e URL"
 
 msgid "Free: 2 TikTok/URL imports per day •"
-msgstr ""
+msgstr "Gratis: 2 import di TikTok/URL al giorno •"
 
 msgid "Unlimited with VIP (from 75★)"
-msgstr ""
+msgstr "Illimitato con VIP (da 75★)"
 
 msgid "Import"
 msgstr "Importa"
 
 msgid "VIP Feature"
-msgstr ""
+msgstr "Funzione VIP"
 
 msgid "Get VIP — from 75★"
-msgstr ""
+msgstr "Ottieni VIP — da 75★"
 
 msgid "Drop file here"
 msgstr "Trascina qui i file"
@@ -1836,10 +1836,10 @@ msgid "sounds"
 msgstr "suoni"
 
 msgid "Upload or Import Sound First"
-msgstr ""
+msgstr "Carica o importa prima il suono"
 
 msgid "Drag and drop audio file here or click to select"
-msgstr ""
+msgstr "Trascina e rilascia il file audio qui oppure clicca per selezionare"
 
 msgid "Import from URL"
 msgstr "Importa da URL"
@@ -1851,19 +1851,19 @@ msgid "Max file size:"
 msgstr "Dimensione massima del file:"
 
 msgid "Sound Quality Analysis"
-msgstr ""
+msgstr "Analisi della qualità del suono"
 
 msgid "Overall Quality Score:"
-msgstr ""
+msgstr "Punteggio qualità complessiva:"
 
 msgid "Loudness:"
-msgstr ""
+msgstr "Loudness:"
 
 msgid "Silence at Start:"
-msgstr ""
+msgstr "Silenzio all'inizio:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
-msgstr ""
+msgstr "Esempio: \"Vai, Misha, facciamolo di nuovo\" (Evita \"meme_funny_123\")"
 
 msgid "rust, loud, funny"
 msgstr "ruggine, forte, divertente"
@@ -1905,10 +1905,10 @@ msgid "Add a background to your sound card (max 2MB)."
 msgstr "Aggiungi uno sfondo alla tua scheda audio (max 2 MB)."
 
 msgid "Я лично убедился, что в начале и конце звука нет долгой тишины и вздохов"
-msgstr ""
+msgstr "Ho verificato personalmente che all'inizio e alla fine del suono non ci sono lunghi periodi di silenzio né respiri."
 
 msgid "Этот звук/мем реально качественный и смешной, а не очередной ИИ-мусор за 5 секунд"
-msgstr ""
+msgstr "Questo suono/meme è davvero di qualità e divertente, non un'altra spazzatura di IA in 5 secondi."
 
 msgid "I agree to the"
 msgstr "Accetto i"
@@ -1989,10 +1989,10 @@ msgid "Please enter a URL."
 msgstr "Inserisci un URL."
 
 msgid "Daily TikTok / URL Import Limit Reached"
-msgstr ""
+msgstr "Limite giornaliero di import TikTok/URL raggiunto"
 
 msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr ""
+msgstr "Hai usato i tuoi 2 import gratuiti di TikTok/URL oggi. Aggiorna a VIP (da 75★) per import illimitati!"
 
 msgid "Import error ("
 msgstr "Errore di importazione ("
@@ -2007,7 +2007,7 @@ msgid "Import failed:"
 msgstr "Importazione fallita:"
 
 msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr ""
+msgstr "Aggiorna a VIP (da 75★) per sbloccare questa funzione."
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API non supportata. Non è possibile utilizzare gli strumenti audio."
@@ -2144,12 +2144,6 @@ msgstr "Benvenuto, Dominatore della lobby!"
 msgid "Your elite status is active. Keep sound-spamming without absolute limits."
 msgstr "Il tuo stato d'élite è attivo. Continua a spammare suoni senza limiti assoluti."
 
-msgid "STOP BEING A DEFAULT BOT IN CHAT"
-msgstr "SMETTILA DI ESSERE UN BOT DI DEFAULT IN CHAT"
-
-msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
-msgstr ""
-
 msgid "Active Dominator Mode"
 msgstr "Modalità Dominatore attiva"
 
@@ -2157,46 +2151,40 @@ msgid "Next tribute date:"
 msgstr "Prossima data del tributo:"
 
 msgid "Extend 7 days"
-msgstr ""
+msgstr "Estendi 7 giorni"
 
 msgid "Extend 30 days"
-msgstr ""
+msgstr "Estendi 30 giorni"
 
 msgid "Upgrade Lifetime"
-msgstr ""
+msgstr "Ottieni Lifetime"
 
 msgid "You unlocked lifetime dominance."
 msgstr "Hai sbloccato il dominio a vita."
 
 msgid "No KYC • Instant"
-msgstr ""
-
-msgid "Pay in 2 clicks with"
-msgstr ""
-
-msgid "or"
-msgstr "o"
+msgstr "Nessun KYC • Immediato"
 
 msgid "7 Days"
-msgstr ""
+msgstr "7 Giorni"
 
 msgid "Weekly"
 msgstr "Settimanale"
 
 msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
-msgstr ""
+msgstr "Accesso VIP completo per una settimana di raid, lobby Discord e import TikTok."
 
 msgid "7 days full access"
-msgstr ""
+msgstr "Accesso completo per 7 giorni"
 
 msgid "Get 7 Days"
-msgstr ""
+msgstr "Ottieni 7 Giorni"
 
 msgid "Monthly"
 msgstr "Mensile"
 
 msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
-msgstr ""
+msgstr "Miglior rapporto qualità/prezzo al giorno. Export FX illimitati, playlist .ZIP e import TikTok."
 
 msgid "30 days of power"
 msgstr "30 giorni di potere"
@@ -2205,121 +2193,103 @@ msgid "Unlock Month"
 msgstr "Sblocca mese"
 
 msgid "Forever"
-msgstr ""
+msgstr "Per sempre"
 
 msgid "Lifetime"
-msgstr ""
+msgstr "Lifetime"
 
 msgid "Pay once, dominate forever. No recurring payments, never expires."
-msgstr ""
+msgstr "Paga una volta, dominare per sempre. Nessun pagamento ricorrente, non scade mai."
 
 msgid "Lifetime VIP access"
-msgstr ""
+msgstr "Accesso VIP a vita"
 
 msgid "Claim Lifetime"
-msgstr ""
+msgstr "Ottieni Lifetime"
 
 msgid "Have a VIP Promo Code?"
-msgstr ""
-
-msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
-msgstr ""
+msgstr "Hai un codice promozionale VIP?"
 
 msgid "Activate"
-msgstr ""
+msgstr "Attiva"
 
 msgid "Compare the reality"
 msgstr "Confronta la realtà"
 
 msgid "Feature"
-msgstr ""
+msgstr "Funzione"
 
 msgid "Free"
-msgstr ""
+msgstr "Gratis"
 
 msgid "Dominator (VIP)"
 msgstr "Dominatore (VIP)"
 
 msgid "1-Click Playlist .ZIP Download"
-msgstr ""
+msgstr "Download Playlist .ZIP in 1 clic"
 
 msgid "Download whole soundboards & playlists as one archive"
-msgstr ""
+msgstr "Scarica tutti i soundboard e le playlist come un unico archivio"
 
 msgid "1 by 1 only"
-msgstr ""
+msgstr "Uno alla volta"
 
 msgid "Full playlist .ZIP in 1 click"
-msgstr ""
+msgstr "Playlist completa .ZIP in 1 click"
 
 msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
-msgstr ""
+msgstr "Esporta FX audio (Bass Boost / Ear-Rape / Speed)"
 
 msgid "Preview is free for all; export modified WAVs"
-msgstr ""
+msgstr "Anteprima gratis per tutti; esporta WAV modificati"
 
 msgid "Free preview / 50 PAW per export"
-msgstr ""
+msgstr "Anteprima gratis / 50 PAW per esportazione"
 
 msgid "Unlimited free exports"
-msgstr ""
+msgstr "Esportazioni gratis illimitate"
 
 msgid "TikTok & URL Sound Import"
-msgstr ""
+msgstr "Importa suoni da TikTok e URL"
 
 msgid "Extract & upload sounds from TikTok or direct URLs"
-msgstr ""
+msgstr "Estrai e carica suoni da TikTok o URL diretti"
 
 msgid "2 imports per day"
-msgstr ""
+msgstr "2 importazioni al giorno"
 
 msgid "Unlimited imports + Audio Trimmer"
-msgstr ""
+msgstr "Importazioni illimitate + Taglia audio"
 
 msgid "Playlists & Sound Capacity"
-msgstr ""
+msgstr "Playlist e capacità suoni"
 
 msgid "Keep your tactical audio arsenal organized"
 msgstr "Tieni organizzato il tuo arsenale audio tattico"
 
 msgid "2 playlists (20 sounds max)"
-msgstr ""
+msgstr "2 playlist (max 20 suoni)"
 
 msgid "Unlimited playlists & 10,000 sounds"
-msgstr ""
-
-msgid "Single Sound Downloads"
-msgstr ""
-
-msgid "Individual sound downloads for Soundpad"
-msgstr ""
-
-msgid "Unlimited original quality"
-msgstr ""
-
-msgid "Unlimited original quality + No Ads"
-msgstr ""
+msgstr "Playlist illimitate e 10.000 suoni"
 
 msgid "Lobby Status / Nickname & Visual Flex"
-msgstr ""
+msgstr "Stato lobby / Nickname e stile visivo"
 
 msgid "Appearance in comments, ratings, avatars & covers"
-msgstr ""
+msgstr "Aspetto in commenti, voti, avatar e cover"
 
 msgid "Static avatar & default nick"
-msgstr ""
+msgstr "Avatar statico e nick predefinito"
 
 msgid "GIF avatars, custom covers & glowing nick"
-msgstr ""
+msgstr "Avatar GIF, cover personalizzate e nick luminoso"
 
 msgid "Claim Dominance Status"
 msgstr "Richiedi lo stato di Dominatore"
 
 msgid "Extend Dominance Access"
 msgstr "Estendi l'accesso Dominatore"
-
-msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
-msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "Blocco VIP attivo. La tua iscrizione è scaduta."
@@ -2373,10 +2343,10 @@ msgid "Request a sound"
 msgstr "Richiedi un suono"
 
 msgid "Give Feedback"
-msgstr ""
+msgstr "Invia feedback"
 
 msgid "Information"
-msgstr ""
+msgstr "Informazioni"
 
 msgid "Contacts"
 msgstr "Contatti"
@@ -2496,7 +2466,7 @@ msgid "Loop Preview"
 msgstr "Anteprima in loop"
 
 msgid "Preview free • Export free with VIP"
-msgstr ""
+msgstr "Anteprima gratis • Esportazione gratis con VIP"
 
 msgid "Reset all parameters to default"
 msgstr "Reimposta tutti i parametri predefiniti"
@@ -2583,7 +2553,7 @@ msgid "Search"
 msgstr "Cerca"
 
 msgid "Random sound"
-msgstr ""
+msgstr "Suono casuale"
 
 msgid "Profile"
 msgstr "Profilo"
@@ -2598,10 +2568,10 @@ msgid "New"
 msgstr "Nuovo"
 
 msgid "PAW Balance"
-msgstr ""
+msgstr "Saldo PAW"
 
 msgid "Feedback"
-msgstr ""
+msgstr "Feedback"
 
 msgid "Top 50 Sound Packs"
 msgstr "Top 50 Pacchetti audio"
@@ -2621,26 +2591,11 @@ msgstr "Questo pacchetto contiene i 50 suoni più popolari di"
 msgid "ready for Soundpad."
 msgstr "Pronto per Soundpad."
 
-msgid "Best Value / Fast"
-msgstr "Miglior rapporto qualità-prezzo / Veloce"
-
-msgid "Support us with a small donation and get 3 Days of VIP instantly."
-msgstr "Supportaci con una piccola donazione e ottieni subito 3 giorni di VIP."
-
-msgid "Say Thanks & Download"
-msgstr "Ringrazia e scarica"
-
-msgid "Get Monthly VIP Subscription"
-msgstr "Abbonamento VIP mensile"
-
-msgid "Unlocks all packs, playlists and removes ads."
-msgstr "Sblocca tutti i pacchetti, le playlist e rimuovi gli annunci."
-
 msgid "Playback Speed"
-msgstr ""
+msgstr "Velocità riproduzione"
 
 msgid "Mute / Unmute (M)"
-msgstr ""
+msgstr "Muto / Attiva audio (M)"
 
 msgid "How to disable content blocking"
 msgstr "Come disattivare il blocco dei contenuti"
@@ -2656,6 +2611,9 @@ msgstr "Clicca sull'icona dell'estensione (pezzo di puzzle) nell'angolo in alto 
 
 msgid "Find in the list"
 msgstr "Trova nell'elenco"
+
+msgid "or"
+msgstr "o"
 
 msgid "Click on the extension and press"
 msgstr "Clicca sull'estensione e premi"
@@ -2901,37 +2859,37 @@ msgid "My Library"
 msgstr "La mia libreria"
 
 msgid "Your Library"
-msgstr ""
+msgstr "La tua libreria"
 
 msgid "Create Playlist"
 msgstr "Crea playlist"
 
 msgid "Create your first playlist"
-msgstr ""
+msgstr "Crea la tua prima playlist"
 
 msgid "Log in to save tracks and build playlists."
-msgstr ""
+msgstr "Accedi per salvare brani e creare playlist."
 
 msgid "No ads, FX export & ZIP"
-msgstr ""
+msgstr "Niente pubblicità, esportazione FX e ZIP"
 
 msgid "75★"
-msgstr ""
+msgstr "75★"
 
 msgid "Sounds / Memes"
 msgstr "Suoni / Meme"
 
 msgid "Forward"
-msgstr ""
+msgstr "Avanti"
 
 msgid "What do you want to listen to?"
 msgstr "Cosa vuoi ascoltare?"
 
 msgid "Get VIP"
-msgstr ""
+msgstr "Ottieni VIP"
 
 msgid "My Music Profile"
-msgstr ""
+msgstr "Il mio profilo musicale"
 
 msgid "Now Playing"
 msgstr "In riproduzione"
@@ -2940,7 +2898,7 @@ msgid "Select a track"
 msgstr "Seleziona una traccia"
 
 msgid "Убрать рекламу с VIP →"
-msgstr ""
+msgstr "Rimuovi pubblicità con VIP →"
 
 msgid "Next in Queue"
 msgstr "Prossimo in coda"
@@ -2961,22 +2919,22 @@ msgid "Repeat"
 msgstr "Ripeti"
 
 msgid "Audio Effects (Slowed / Nightcore / Bass)"
-msgstr ""
+msgstr "Effetti audio (Slowed / Nightcore / Bass)"
 
 msgid "Audio FX (Free Preview)"
-msgstr ""
+msgstr "FX audio (Anteprima gratis)"
 
 msgid "Normal"
-msgstr ""
+msgstr "Normale"
 
 msgid "Slowed + Reverb"
-msgstr ""
+msgstr "Slowed + Reverb"
 
 msgid "Nightcore / Speed Up"
-msgstr ""
+msgstr "Nightcore / Speed Up"
 
 msgid "Export with FX"
-msgstr ""
+msgstr "Esporta con FX"
 
 msgid "Show Track Details"
 msgstr "Mostra dettagli della traccia"
@@ -2988,7 +2946,7 @@ msgid "Mute/Unmute"
 msgstr "Silenzia/Attiva audio"
 
 msgid "Library"
-msgstr ""
+msgstr "Libreria"
 
 msgid "Liked Songs"
 msgstr "Brani preferiti"
@@ -3000,31 +2958,31 @@ msgid "plays"
 msgstr "Riproduzioni"
 
 msgid "likes"
-msgstr ""
+msgstr "mi piace"
 
 msgid "Charts"
 msgstr "Grafici"
 
 msgid "Top 50 by Country"
-msgstr ""
+msgstr "Top 50 per paese"
 
 msgid "Trending in"
 msgstr "In tendenza"
 
 msgid "Browse by Genre"
-msgstr ""
+msgstr "Esplora per genere"
 
 msgid "Browse all genres"
-msgstr ""
+msgstr "Esplora tutti i generi"
 
 msgid "New Playlist"
 msgstr "Nuova playlist"
 
 msgid "Remove from playlist"
-msgstr ""
+msgstr "Rimuovi dalla playlist"
 
 msgid "Removed from playlist"
-msgstr ""
+msgstr "Rimosso dalla playlist"
 
 msgid "Search playlists..."
 msgstr "Cerca playlist..."
@@ -3036,10 +2994,10 @@ msgid "Register"
 msgstr "Registrati"
 
 msgid "Create"
-msgstr ""
+msgstr "Crea"
 
 msgid "Delete Playlist"
-msgstr ""
+msgstr "Elimina playlist"
 
 msgid "Are you sure you want to delete this playlist?"
 msgstr "Sei sicuro di voler eliminare questa playlist?"
@@ -3048,7 +3006,7 @@ msgid "Play"
 msgstr "Riproduci"
 
 msgid "Play next"
-msgstr ""
+msgstr "Riproduci dopo"
 
 msgid "Add to Queue"
 msgstr "Aggiungi alla coda"
@@ -3057,7 +3015,7 @@ msgid "Unlike"
 msgstr "Non mi piace"
 
 msgid "Go to artist"
-msgstr ""
+msgstr "Vai all'artista"
 
 msgid "Copy Link"
 msgstr "Copia il link"
@@ -3066,40 +3024,40 @@ msgid "Link copied to clipboard"
 msgstr "Link copiato negli appunti"
 
 msgid "Nothing found"
-msgstr ""
+msgstr "Nessun risultato"
 
 msgid "All genres"
-msgstr ""
+msgstr "Tutti i generi"
 
 msgid "Artist"
 msgstr "Artista"
 
 msgid "Song"
-msgstr ""
+msgstr "Brano"
 
 msgid "All Tracks"
-msgstr ""
+msgstr "Tutti i brani"
 
 msgid "About"
-msgstr ""
+msgstr "Informazioni"
 
 msgid "Top Result"
-msgstr ""
+msgstr "Top risultato"
 
 msgid "Songs"
-msgstr ""
+msgstr "Brani"
 
 msgid "Tracks"
 msgstr "Tracce"
 
 msgid "Artists"
-msgstr ""
+msgstr "Artisti"
 
 msgid "See more"
-msgstr ""
+msgstr "Vedi altro"
 
 msgid "Show less"
-msgstr ""
+msgstr "Mostra meno"
 
 msgid "Finished!"
 msgstr "Finito!"
@@ -3108,7 +3066,7 @@ msgid "Upload Music"
 msgstr "Carica musica"
 
 msgid "Share your original tracks, mixes, and beats in high quality."
-msgstr ""
+msgstr "Condividi i tuoi brani originali, mix e beat in alta qualità."
 
 msgid "Drag & Drop Cover"
 msgstr "Trascina e rilascia la copertina"
@@ -3120,7 +3078,7 @@ msgid "Recommended: 500x500px, max. 5 MB"
 msgstr "Consigliato: 500x500px, max. 5 MB"
 
 msgid "Optional — embedded MP3/FLAC cover art is extracted automatically"
-msgstr ""
+msgstr "Opzionale — arte copertina MP3/FLAC estratta automaticamente"
 
 msgid "Title of your track"
 msgstr "Titolo della traccia"
@@ -3135,13 +3093,13 @@ msgid "E.g.: chill, summer, vibe"
 msgstr "Es.: chill, summer, vibe"
 
 msgid "Enter a tag and press Enter."
-msgstr ""
+msgstr "Inserisci un tag e premi Invio."
 
 msgid "Audio File"
 msgstr "File audio"
 
 msgid "Select or drop file (MP3, WAV, FLAC, OGG)"
-msgstr ""
+msgstr "Seleziona o trascina file (MP3, WAV, FLAC, OGG)"
 
 msgid "I agree with the"
 msgstr "Accetto i"
@@ -3153,16 +3111,16 @@ msgid "policy"
 msgstr "informativa sulla privacy"
 
 msgid "Checking file..."
-msgstr ""
+msgstr "Verifica file..."
 
 msgid "Too short for Music"
-msgstr ""
+msgstr "Troppo breve per la musica"
 
 msgid "Audio tracks in Music must be at least 30 seconds long. If this is a meme, clip, or SFX — please upload it via standard Sounds uploader."
-msgstr ""
+msgstr "I brani musicali devono essere lunghi almeno 30 secondi. Se è un meme, clip o SFX — caricalo tramite l'uploader standard suoni."
 
 msgid "Go to Sounds Upload"
-msgstr ""
+msgstr "Upload suoni"
 
 msgid "Music track was queued for processing."
 msgstr "La traccia musicale è stata messa in coda per l'elaborazione."
@@ -3171,31 +3129,31 @@ msgid "Cover image is too large (max. 5 MB)"
 msgstr "L'immagine di copertina è troppo grande (max. 5 MB)"
 
 msgid "Audio file is too large"
-msgstr ""
+msgstr "File audio troppo grande"
 
 msgid "Log in to upload your tracks to UwUpad Music."
-msgstr ""
+msgstr "Accedi per caricare i tuoi brani su UwUpad Music."
 
 msgid "or import from link"
-msgstr ""
+msgstr "o importa da link"
 
 msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
-msgstr ""
+msgstr "TikTok, Spotify, SoundCloud, YouTube o URL audio diretto..."
 
 msgid "Importing..."
-msgstr ""
+msgstr "Importazione..."
 
 msgid "Imported from link"
-msgstr ""
+msgstr "Importato da link"
 
 msgid "Clear"
-msgstr ""
+msgstr "Cancella"
 
 msgid "Daily Import Limit Reached"
-msgstr ""
+msgstr "Limite giornaliero di importazione raggiunto"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
-msgstr ""
+msgstr "Hai usato i 2 URL gratuiti per oggi. Aggiorna a VIP per importazioni illimitate!"
 
 msgid "To Home"
 msgstr "Torna alla home"
@@ -3269,7 +3227,7 @@ msgid "Empty URL"
 msgstr "URL vuoto"
 
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
-msgstr ""
+msgstr "Limite giornaliero raggiunto (2/2 importazioni gratuite). Aggiorna a VIP per importazioni illimitate TikTok & URL!"
 
 msgid "Failed to communicate with the media processing service."
 msgstr "Impossibile comunicare con il servizio di elaborazione multimediale."
@@ -3341,7 +3299,7 @@ msgid "Password should be longer than 8 characters."
 msgstr "La password deve essere più lunga di 8 caratteri."
 
 msgid "Please pass security check."
-msgstr ""
+msgstr "Supera la verifica di sicurezza."
 
 msgid "Could not get your IP."
 msgstr "Impossibile ottenere il tuo IP."
@@ -3365,7 +3323,7 @@ msgid "Email should be longer than 5 characters."
 msgstr "L'email deve essere più lunga di 5 caratteri."
 
 msgid "Password is too long (maximum 72 bytes)."
-msgstr ""
+msgstr "La password è troppo lunga (massimo 72 byte)."
 
 msgid "Account with this email already exists."
 msgstr "Account con questa email già esistente."
@@ -3406,7 +3364,7 @@ msgid "Sound ID is required."
 msgstr "È necessario l'ID del suono."
 
 msgid "Invalid Sound ID."
-msgstr ""
+msgstr "ID suono non valido."
 
 msgid "Sound not found."
 msgstr "Suono non trovato."
@@ -3550,16 +3508,16 @@ msgid "Email sent. Check your inbox."
 msgstr "Email inviata. Controlla la tua casella di posta."
 
 msgid "Invalid promo code."
-msgstr ""
+msgstr "Codice promozionale non valido."
 
 msgid "This promo code has already been used."
-msgstr ""
+msgstr "Questo codice promozionale è già stato usato."
 
 msgid "Promo code activated successfully! VIP role granted."
-msgstr ""
+msgstr "Codice promozionale attivato con successo! Ruolo VIP concesso."
 
 msgid "Admin permissions required."
-msgstr ""
+msgstr "Permessi amministratori richiesti."
 
 msgid "Invalid user ID."
 msgstr "ID utente non valido."
@@ -3571,10 +3529,10 @@ msgid "Not an admin."
 msgstr "Non è un amministratore."
 
 msgid "Artist not found"
-msgstr ""
+msgstr "Artista non trovato."
 
 msgid "Audio tracks in Music must be at least 30 seconds long."
-msgstr ""
+msgstr "I brani musicali devono essere lunghi almeno 30 secondi."
 
 msgid "Cover image is too large (max 5MB)."
 msgstr "L'immagine di copertina è troppo grande (massimo 5 MB)."
@@ -3584,38 +3542,38 @@ msgid "Audio file is too large (max {size}MB)."
 msgstr "Il file audio è troppo grande (massimo {size} MB)."
 
 msgid "Invalid cover image file."
-msgstr ""
+msgstr "Immagine di copertina non valida."
 
 msgid "Upload failed due to an internal error."
 msgstr "Caricamento fallito a causa di un errore interno."
 
 msgid "Invalid promotion tier."
-msgstr ""
+msgstr "Tier promozionale non valido."
 
 msgid "Invalid payment method."
-msgstr ""
+msgstr "Metodo di pagamento non valido."
 
 msgid "Track not found."
-msgstr ""
+msgstr "Traccia non trovata."
 
 msgid "You can only promote your own tracks."
-msgstr ""
+msgstr "Puoi promuovere solo le tue tracce."
 
 msgid "This track is already promoted."
-msgstr ""
+msgstr "Questa traccia è già promossa."
 
 #, python-format
 msgid "Insufficient PAW. You need %(cost)s PAW to promote."
-msgstr ""
+msgstr "PAW insufficiente. Serve %(cost)s PAW per promuovere."
 
 msgid "Social links must start with https:// or http://"
-msgstr ""
+msgstr "I link social devono iniziare con https:// o http://"
 
 msgid "Pinned track must be your own music track."
-msgstr ""
+msgstr "La traccia fissata deve essere la tua traccia musicale."
 
 msgid "Invalid FX preset."
-msgstr ""
+msgstr "Preset FX non valido."
 
 msgid "I disabled it, Refresh"
 msgstr "L'ho disabilitato, Aggiorna"
@@ -3641,11 +3599,26 @@ msgstr "Dona una piccola somma per ottenere 3 giorni di VIP"
 msgid "Say Thanks"
 msgstr "Ringrazia"
 
+msgid "Best Value / Fast"
+msgstr "Miglior rapporto qualità-prezzo / Veloce"
+
+msgid "Support us with a small donation and get 3 Days of VIP instantly."
+msgstr "Supportaci con una piccola donazione e ottieni subito 3 giorni di VIP."
+
+msgid "Say Thanks & Download"
+msgstr "Ringrazia e scarica"
+
+msgid "Get Monthly VIP Subscription"
+msgstr "Abbonamento VIP mensile"
+
+msgid "Unlocks all packs, playlists and removes ads."
+msgstr "Sblocca tutti i pacchetti, le playlist e rimuovi gli annunci."
+
 msgid "Style is too long."
 msgstr "Lo stile è troppo lungo."
 
 msgid "Invalid or unsafe CSS formatting."
-msgstr ""
+msgstr "Formattazione CSS non valida o non sicura."
 
 msgid "This color is reserved for staff members."
 msgstr "Questo colore è riservato ai membri dello staff."

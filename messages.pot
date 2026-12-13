@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 18:00+0000\n"
+"POT-Creation-Date: 2026-12-13 22:36+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2136,12 +2136,6 @@ msgstr ""
 msgid "Your elite status is active. Keep sound-spamming without absolute limits."
 msgstr ""
 
-msgid "STOP BEING A DEFAULT BOT IN CHAT"
-msgstr ""
-
-msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
-msgstr ""
-
 msgid "Active Dominator Mode"
 msgstr ""
 
@@ -2161,12 +2155,6 @@ msgid "You unlocked lifetime dominance."
 msgstr ""
 
 msgid "No KYC • Instant"
-msgstr ""
-
-msgid "Pay in 2 clicks with"
-msgstr ""
-
-msgid "or"
 msgstr ""
 
 msgid "7 Days"
@@ -2212,9 +2200,6 @@ msgid "Claim Lifetime"
 msgstr ""
 
 msgid "Have a VIP Promo Code?"
-msgstr ""
-
-msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
 msgstr ""
 
 msgid "Activate"
@@ -2280,18 +2265,6 @@ msgstr ""
 msgid "Unlimited playlists & 10,000 sounds"
 msgstr ""
 
-msgid "Single Sound Downloads"
-msgstr ""
-
-msgid "Individual sound downloads for Soundpad"
-msgstr ""
-
-msgid "Unlimited original quality"
-msgstr ""
-
-msgid "Unlimited original quality + No Ads"
-msgstr ""
-
 msgid "Lobby Status / Nickname & Visual Flex"
 msgstr ""
 
@@ -2308,9 +2281,6 @@ msgid "Claim Dominance Status"
 msgstr ""
 
 msgid "Extend Dominance Access"
-msgstr ""
-
-msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
 msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
@@ -2613,21 +2583,6 @@ msgstr ""
 msgid "ready for Soundpad."
 msgstr ""
 
-msgid "Best Value / Fast"
-msgstr ""
-
-msgid "Support us with a small donation and get 3 Days of VIP instantly."
-msgstr ""
-
-msgid "Say Thanks & Download"
-msgstr ""
-
-msgid "Get Monthly VIP Subscription"
-msgstr ""
-
-msgid "Unlocks all packs, playlists and removes ads."
-msgstr ""
-
 msgid "Playback Speed"
 msgstr ""
 
@@ -2647,6 +2602,9 @@ msgid "Click the extension icon (puzzle piece) in the top right corner of the br
 msgstr ""
 
 msgid "Find in the list"
+msgstr ""
+
+msgid "or"
 msgstr ""
 
 msgid "Click on the extension and press"
@@ -3631,6 +3589,21 @@ msgid "Donate small amount to get 3 days VIP"
 msgstr ""
 
 msgid "Say Thanks"
+msgstr ""
+
+msgid "Best Value / Fast"
+msgstr ""
+
+msgid "Support us with a small donation and get 3 Days of VIP instantly."
+msgstr ""
+
+msgid "Say Thanks & Download"
+msgstr ""
+
+msgid "Get Monthly VIP Subscription"
+msgstr ""
+
+msgid "Unlocks all packs, playlists and removes ads."
 msgstr ""
 
 msgid "Style is too long."

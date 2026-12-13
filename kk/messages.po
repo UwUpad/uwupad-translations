@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 18:00+0000\n"
+"POT-Creation-Date: 2026-12-13 22:36+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -571,7 +571,7 @@ msgid "Please state your request in English or Russian only. We cannot process r
 msgstr "Өтінішіңізді тек ағылшын немесе орыс тілдерінде көрсетіңіз. Біз басқа тілдердегі өтініштерді өңдей алмаймыз."
 
 msgid "Please wait 10 minutes before sending feedback again."
-msgstr ""
+msgstr "Пікірді қайта жібермес бұрын 10 минут күтіңіз."
 
 msgid "Preparing download for"
 msgstr "Жүктеп алуға дайындалып жатыр"
@@ -1247,16 +1247,16 @@ msgid "Edit"
 msgstr "Өңдеу"
 
 msgid "Download Playlist in 1 Click (.ZIP)"
-msgstr ""
+msgstr "Плейлисті 1 кликпен жүктеу (.ZIP)"
 
 msgid "Download the entire playlist as a single .ZIP archive in 1 click! Available with VIP from 75★."
-msgstr ""
+msgstr "Бүкіл плейлисті 1 кликпен бір .ZIP мұрағаты ретінде жүктеңіз! VIP арқылы 75★-дан бастап қолжетімді."
 
 msgid "Download Playlist .ZIP (VIP)"
-msgstr ""
+msgstr "Плейлисті .ZIP жүктеу (VIP)"
 
 msgid "Download .ZIP"
-msgstr ""
+msgstr ".ZIP жүктеу"
 
 msgid "Delete"
 msgstr "Жою"
@@ -1304,7 +1304,7 @@ msgid "Sort by"
 msgstr "Сұрыптау"
 
 msgid "Sort: Trending"
-msgstr ""
+msgstr "Сұрыптау: Трендте"
 
 msgid "Sort: Newest"
 msgstr "Сұрыптау: Ең жаңасы"
@@ -1675,7 +1675,7 @@ msgid "Failed to delete comment."
 msgstr "Түсініктемені жою мүмкін болмады."
 
 msgid "Failed to load audio file. Please try again later."
-msgstr ""
+msgstr "Аудиофайл жүктелмеді. Кейінірек қайталап көріңіз."
 
 msgid "Failed to post comment."
 msgstr "Түсініктеме жіберу мүмкін болмады."
@@ -1764,25 +1764,25 @@ msgid "Home"
 msgstr "Басты бет"
 
 msgid "URL (TikTok / Music / Direct Audio)"
-msgstr ""
+msgstr "URL (TikTok / Музыка / Тікелей аудио)"
 
 msgid "VIP: Unlimited TikTok & URL imports"
-msgstr ""
+msgstr "VIP: Шексіз TikTok және URL импорттары"
 
 msgid "Free: 2 TikTok/URL imports per day •"
-msgstr ""
+msgstr "Тегін: күніне 2 TikTok/URL импорты •"
 
 msgid "Unlimited with VIP (from 75★)"
-msgstr ""
+msgstr "VIP арқылы шексіз (75★-дан бастап)"
 
 msgid "Import"
 msgstr "Импорттау"
 
 msgid "VIP Feature"
-msgstr ""
+msgstr "VIP мүмкіндігі"
 
 msgid "Get VIP — from 75★"
-msgstr ""
+msgstr "VIP алу — 75★-дан бастап"
 
 msgid "Drop file here"
 msgstr "Файлды осы жерге тастаңыз"
@@ -1833,10 +1833,10 @@ msgid "sounds"
 msgstr "дыбыстар"
 
 msgid "Upload or Import Sound First"
-msgstr ""
+msgstr "Алдымен дыбысты жүктеңіз немесе импорттаңыз"
 
 msgid "Drag and drop audio file here or click to select"
-msgstr ""
+msgstr "Аудиофайлды осында сүйреп апарыңыз немесе таңдау үшін басыңыз"
 
 msgid "Import from URL"
 msgstr "URL-дан импорттау"
@@ -1848,19 +1848,19 @@ msgid "Max file size:"
 msgstr "Файлдың максималды өлшемі:"
 
 msgid "Sound Quality Analysis"
-msgstr ""
+msgstr "Дыбыс сапасын талдау"
 
 msgid "Overall Quality Score:"
-msgstr ""
+msgstr "Жалпы сапа ұпайы:"
 
 msgid "Loudness:"
-msgstr ""
+msgstr "Дыбыс қаттылығы:"
 
 msgid "Silence at Start:"
-msgstr ""
+msgstr "Басындағы үнсіздік:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
-msgstr ""
+msgstr "Мысал: \"Кел, Миша, тағы да жасайық\" (\"meme_funny_123\" қолданбаңыз)"
 
 msgid "rust, loud, funny"
 msgstr "тот, қатты, күлкілі"
@@ -1902,10 +1902,10 @@ msgid "Add a background to your sound card (max 2MB)."
 msgstr "Дыбыс карточкасына фон қосыңыз (макс 2MB)."
 
 msgid "Я лично убедился, что в начале и конце звука нет долгой тишины и вздохов"
-msgstr ""
+msgstr "Дыбыстың басы мен аяғында ұзақ үнсіздік пен күрсіну жоқ екеніне өзім көз жеткіздім"
 
 msgid "Этот звук/мем реально качественный и смешной, а не очередной ИИ-мусор за 5 секунд"
-msgstr ""
+msgstr "Бұл дыбыс/мем шынымен сапалы және күлкілі, кезекті 5 секундтық ИИ-қоқыс емес"
 
 msgid "I agree to the"
 msgstr "Мен келісемін"
@@ -1986,10 +1986,10 @@ msgid "Please enter a URL."
 msgstr "URL мекенжайын енгізіңіз."
 
 msgid "Daily TikTok / URL Import Limit Reached"
-msgstr ""
+msgstr "Күнделікті TikTok / URL импорт шегіне жеттіңіз"
 
 msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr ""
+msgstr "Бүгінгі тегін 2 TikTok/URL импортыңызды пайдаланып қойдыңыз. Шексіз импорт үшін VIP-ке жаңартыңыз (75★-дан бастап)!"
 
 msgid "Import error ("
 msgstr "Импорт қатесі ("
@@ -2004,7 +2004,7 @@ msgid "Import failed:"
 msgstr "Импорт қатесі:"
 
 msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr ""
+msgstr "Бұл мүмкіндікті ашу үшін VIP-ке жаңартыңыз (75★-дан бастап)."
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API қолдау көрсетілмейді. Аудио утилиттерді қолдану мүмкін емес."
@@ -2141,12 +2141,6 @@ msgstr "Лобби доминаторы, қош келдіңіз!"
 msgid "Your elite status is active. Keep sound-spamming without absolute limits."
 msgstr "Элиталық статусыңыз белсенді. Дыбыстарды ешқандай шектеусіз спамдай беріңіз."
 
-msgid "STOP BEING A DEFAULT BOT IN CHAT"
-msgstr "ЧАТТА ДЕФОЛТТЫҚ БОТ БОЛУДЫ ТОҚТАТЫҢЫЗ"
-
-msgid "Unlock 1-click playlist .ZIP packs, unlimited Bass Boost & Speed FX exports, and unlimited TikTok imports."
-msgstr ""
-
 msgid "Active Dominator Mode"
 msgstr "Доминатор режимі белсенді"
 
@@ -2154,46 +2148,40 @@ msgid "Next tribute date:"
 msgstr "Келесі алым күні:"
 
 msgid "Extend 7 days"
-msgstr ""
+msgstr "7 күнге ұзарту"
 
 msgid "Extend 30 days"
-msgstr ""
+msgstr "30 күнге ұзарту"
 
 msgid "Upgrade Lifetime"
-msgstr ""
+msgstr "Мәңгілікке жаңарту"
 
 msgid "You unlocked lifetime dominance."
 msgstr "Өмірлік доминацияны аштыңыз."
 
 msgid "No KYC • Instant"
-msgstr ""
-
-msgid "Pay in 2 clicks with"
-msgstr ""
-
-msgid "or"
-msgstr "немесе"
+msgstr "KYC жоқ • Лезде"
 
 msgid "7 Days"
-msgstr ""
+msgstr "7 күн"
 
 msgid "Weekly"
 msgstr "Апталық"
 
 msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
-msgstr ""
+msgstr "Бір апта бойы рейдтер, Discord лоббилері және TikTok импорттары үшін толық VIP қолжетімділік."
 
 msgid "7 days full access"
-msgstr ""
+msgstr "7 күндік толық қолжетімділік"
 
 msgid "Get 7 Days"
-msgstr ""
+msgstr "7 күнді алу"
 
 msgid "Monthly"
 msgstr "Ай сайын"
 
 msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
-msgstr ""
+msgstr "Күніне ең тиімді баға. Шексіз FX экспорттары, .ZIP плейлистері және TikTok импорттары."
 
 msgid "30 days of power"
 msgstr "30 күндік күш-қуат"
@@ -2202,121 +2190,103 @@ msgid "Unlock Month"
 msgstr "Айды ашу"
 
 msgid "Forever"
-msgstr ""
+msgstr "Мәңгілік"
 
 msgid "Lifetime"
-msgstr ""
+msgstr "Өмір бойы"
 
 msgid "Pay once, dominate forever. No recurring payments, never expires."
-msgstr ""
+msgstr "Бір рет төлеңіз де, мәңгі үстемдік етіңіз. Қайталанатын төлемдер жоқ, мерзімі ешқашан бітпейді."
 
 msgid "Lifetime VIP access"
-msgstr ""
+msgstr "Өмір бойы VIP қолжетімділік"
 
 msgid "Claim Lifetime"
-msgstr ""
+msgstr "Мәңгілік тарифті алу"
 
 msgid "Have a VIP Promo Code?"
-msgstr ""
-
-msgid "Purchased via Plati.market or Telegram Stars as a guest? Paste your UWU-... code below to activate VIP."
-msgstr ""
+msgstr "VIP промокодыңыз бар ма?"
 
 msgid "Activate"
-msgstr ""
+msgstr "Белсендіру"
 
 msgid "Compare the reality"
 msgstr "Шындықты салыстырыңыз"
 
 msgid "Feature"
-msgstr ""
+msgstr "Мүмкіндік"
 
 msgid "Free"
-msgstr ""
+msgstr "Тегін"
 
 msgid "Dominator (VIP)"
 msgstr "Доминатор (VIP)"
 
 msgid "1-Click Playlist .ZIP Download"
-msgstr ""
+msgstr "Плейлисті 1 кликпен .ZIP жүктеу"
 
 msgid "Download whole soundboards & playlists as one archive"
-msgstr ""
+msgstr "Бүкіл дыбыс жинақтары мен плейлистерді бір мұрағат ретінде жүктеңіз"
 
 msgid "1 by 1 only"
-msgstr ""
+msgstr "бірге бір"
 
 msgid "Full playlist .ZIP in 1 click"
-msgstr ""
+msgstr "Бір кликте бүтін плейлист .ZIP"
 
 msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
-msgstr ""
+msgstr "Аудыо FX экспорт (Бас бұтыну / Ear-Rape / Төздету)"
 
 msgid "Preview is free for all; export modified WAVs"
-msgstr ""
+msgstr "Барлық үшін бастыру ақшасы жоқ; әңгімелі WAV-дар экспортты"
 
 msgid "Free preview / 50 PAW per export"
-msgstr ""
+msgstr "Басқамақылы бастыру / 50 PAW экспортке"
 
 msgid "Unlimited free exports"
-msgstr ""
+msgstr "Шексіз басым экспорт"
 
 msgid "TikTok & URL Sound Import"
-msgstr ""
+msgstr "TikTok & URL сұнд импорты"
 
 msgid "Extract & upload sounds from TikTok or direct URLs"
-msgstr ""
+msgstr "TikTok немесе түзеткілген URL-дардан сұнд алып тастау & жүктеу"
 
 msgid "2 imports per day"
-msgstr ""
+msgstr "Күнтізбесінде 2 импорт"
 
 msgid "Unlimited imports + Audio Trimmer"
-msgstr ""
+msgstr "Шексіз импорт + Audio Trimmer"
 
 msgid "Playlists & Sound Capacity"
-msgstr ""
+msgstr "Плейлисттер & сұнд қабілеттілігі"
 
 msgid "Keep your tactical audio arsenal organized"
 msgstr "Тактикалық аудио арсеналыңызды ретте ұстаңыз"
 
 msgid "2 playlists (20 sounds max)"
-msgstr ""
+msgstr "2 плейлист (20 сұнд максимум)"
 
 msgid "Unlimited playlists & 10,000 sounds"
-msgstr ""
-
-msgid "Single Sound Downloads"
-msgstr ""
-
-msgid "Individual sound downloads for Soundpad"
-msgstr ""
-
-msgid "Unlimited original quality"
-msgstr ""
-
-msgid "Unlimited original quality + No Ads"
-msgstr ""
+msgstr "Шексіз плейлисттер & 10,000 сұнд"
 
 msgid "Lobby Status / Nickname & Visual Flex"
-msgstr ""
+msgstr "Lobby Статус / Никнейм & Визуал кеңестік"
 
 msgid "Appearance in comments, ratings, avatars & covers"
-msgstr ""
+msgstr "Комментариялар, рейтинги, аватары & қолқыштар"
 
 msgid "Static avatar & default nick"
-msgstr ""
+msgstr "Статикалық аватар & ұлттықник"
 
 msgid "GIF avatars, custom covers & glowing nick"
-msgstr ""
+msgstr "GIF аватары, өзқолқыштар & әйнепілді ник"
 
 msgid "Claim Dominance Status"
 msgstr "Доминатор статусын алу"
 
 msgid "Extend Dominance Access"
 msgstr "Доминатор статусын ұзарту"
-
-msgid "Telegram Stars ★, Steam Skins, or Cards / SBP"
-msgstr ""
 
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "VIP-блок іске қосылды. Жазылымыңыздың мерзімі аяқталды."
@@ -2370,10 +2340,10 @@ msgid "Request a sound"
 msgstr "Дыбыс сұрау"
 
 msgid "Give Feedback"
-msgstr ""
+msgstr "Күнім беру"
 
 msgid "Information"
-msgstr ""
+msgstr "Хабарлама"
 
 msgid "Contacts"
 msgstr "Байланыстар"
@@ -2493,7 +2463,7 @@ msgid "Loop Preview"
 msgstr "Превьюді қайталау"
 
 msgid "Preview free • Export free with VIP"
-msgstr ""
+msgstr "Басқамақылы бастыру • VIPпен басым экспорт"
 
 msgid "Reset all parameters to default"
 msgstr "Барлық параметрлерді бастапқы күйге келтіру"
@@ -2580,7 +2550,7 @@ msgid "Search"
 msgstr "Іздеу"
 
 msgid "Random sound"
-msgstr ""
+msgstr "Рандом сұнд"
 
 msgid "Profile"
 msgstr "Профиль"
@@ -2595,10 +2565,10 @@ msgid "New"
 msgstr "Жаңа"
 
 msgid "PAW Balance"
-msgstr ""
+msgstr "PAW балансы"
 
 msgid "Feedback"
-msgstr ""
+msgstr "Күнім"
 
 msgid "Top 50 Sound Packs"
 msgstr "Топ-50 дыбыс жинақтары"
@@ -2618,26 +2588,11 @@ msgstr "Бұл пакетте ең танымал 50 дыбыс бар."
 msgid "ready for Soundpad."
 msgstr "Soundpad-қа дайын."
 
-msgid "Best Value / Fast"
-msgstr "Ең тиімді / Жылдам"
-
-msgid "Support us with a small donation and get 3 Days of VIP instantly."
-msgstr "Кішкене қайырымдылық жасап бізді қолдаңыз да, дереу 3 күндік VIP алыңыз."
-
-msgid "Say Thanks & Download"
-msgstr "Рақмет айтыңыз және Жүктеп алу"
-
-msgid "Get Monthly VIP Subscription"
-msgstr "Айлық VIP жазылымын алыңыз"
-
-msgid "Unlocks all packs, playlists and removes ads."
-msgstr "Барлық пакеттерді, плейлисттерді ашып, жарнамаларды өшіреді."
-
 msgid "Playback Speed"
-msgstr ""
+msgstr "Аудыо жылдамдығы"
 
 msgid "Mute / Unmute (M)"
-msgstr ""
+msgstr "Жатырту / Жатыртып отырту (M)"
 
 msgid "How to disable content blocking"
 msgstr "Мазмұн блоктауды қалай өшіруге болады"
@@ -2653,6 +2608,9 @@ msgstr "Браузердің оң жақ жоғарғы бұрышындағы �
 
 msgid "Find in the list"
 msgstr "Тізімнен табыңыз"
+
+msgid "or"
+msgstr "немесе"
 
 msgid "Click on the extension and press"
 msgstr "Кеңейткішке шертіп, басыңыз"
@@ -2898,37 +2856,37 @@ msgid "My Library"
 msgstr "Менің кітапханам"
 
 msgid "Your Library"
-msgstr ""
+msgstr "Сіздің сұнд кітабы"
 
 msgid "Create Playlist"
 msgstr "Плейлист құру"
 
 msgid "Create your first playlist"
-msgstr ""
+msgstr "Бірінші плейлисті жасау"
 
 msgid "Log in to save tracks and build playlists."
-msgstr ""
+msgstr "Кіру үшін түзетулерді сақтау және плейлистер құру"
 
 msgid "No ads, FX export & ZIP"
-msgstr ""
+msgstr "Реклам жоқ, FX экспорт & ZIP"
 
 msgid "75★"
-msgstr ""
+msgstr "75★"
 
 msgid "Sounds / Memes"
 msgstr "Дыбыстар / Мемелер"
 
 msgid "Forward"
-msgstr ""
+msgstr "Кіру"
 
 msgid "What do you want to listen to?"
 msgstr "Не тыңдағың келеді?"
 
 msgid "Get VIP"
-msgstr ""
+msgstr "VIP алу"
 
 msgid "My Music Profile"
-msgstr ""
+msgstr "Сіздің музыкалық профиль"
 
 msgid "Now Playing"
 msgstr "Қазір ойналып жатыр"
@@ -2937,7 +2895,7 @@ msgid "Select a track"
 msgstr "Трек таңдаңыз"
 
 msgid "Убрать рекламу с VIP →"
-msgstr ""
+msgstr "VIPтен рекламды алып тастау →"
 
 msgid "Next in Queue"
 msgstr "Кезектегі келесі"
@@ -2958,22 +2916,22 @@ msgid "Repeat"
 msgstr "Қайталау"
 
 msgid "Audio Effects (Slowed / Nightcore / Bass)"
-msgstr ""
+msgstr "Аудыо эффекттер (Тасқын / Nightcore / Bass)"
 
 msgid "Audio FX (Free Preview)"
-msgstr ""
+msgstr "Аудыо FX (Басқамақылы бастыру)"
 
 msgid "Normal"
-msgstr ""
+msgstr "Құрықтаныбыл"
 
 msgid "Slowed + Reverb"
-msgstr ""
+msgstr "Тасқын + Реверб"
 
 msgid "Nightcore / Speed Up"
-msgstr ""
+msgstr "Nightcore / Төздету"
 
 msgid "Export with FX"
-msgstr ""
+msgstr "FXмен экспорт"
 
 msgid "Show Track Details"
 msgstr "Трек туралы мәліметтерді көрсету"
@@ -2985,7 +2943,7 @@ msgid "Mute/Unmute"
 msgstr "Дыбыссыз ету/Дыбыс қосу"
 
 msgid "Library"
-msgstr ""
+msgstr "Сұнд кітабы"
 
 msgid "Liked Songs"
 msgstr "Ұнатылған әндер"
@@ -2997,31 +2955,31 @@ msgid "plays"
 msgstr "Ойналулар"
 
 msgid "likes"
-msgstr ""
+msgstr "Күнімдер"
 
 msgid "Charts"
 msgstr "Графиктер"
 
 msgid "Top 50 by Country"
-msgstr ""
+msgstr "Топ 50 тыңдау бойынша"
 
 msgid "Trending in"
 msgstr "Трендте"
 
 msgid "Browse by Genre"
-msgstr ""
+msgstr "Жанр бойынша көру"
 
 msgid "Browse all genres"
-msgstr ""
+msgstr "Барлық жанрларды көру"
 
 msgid "New Playlist"
 msgstr "Жаңа плейлист"
 
 msgid "Remove from playlist"
-msgstr ""
+msgstr "Плейлисттан жою"
 
 msgid "Removed from playlist"
-msgstr ""
+msgstr "Плейлисттан жойылды"
 
 msgid "Search playlists..."
 msgstr "Плейлисттерді іздеу..."
@@ -3033,10 +2991,10 @@ msgid "Register"
 msgstr "Тіркелу"
 
 msgid "Create"
-msgstr ""
+msgstr "Жасау"
 
 msgid "Delete Playlist"
-msgstr ""
+msgstr "Плейлистті жою"
 
 msgid "Are you sure you want to delete this playlist?"
 msgstr "Бұл плейлистті өшіргіңіз келе ме?"
@@ -3045,7 +3003,7 @@ msgid "Play"
 msgstr "Ойнату"
 
 msgid "Play next"
-msgstr ""
+msgstr "Келесіні ойнату"
 
 msgid "Add to Queue"
 msgstr "Кезекке қосу"
@@ -3054,7 +3012,7 @@ msgid "Unlike"
 msgstr "Ұнатпау"
 
 msgid "Go to artist"
-msgstr ""
+msgstr "Артистке өту"
 
 msgid "Copy Link"
 msgstr "Сілтемені көшір"
@@ -3063,40 +3021,40 @@ msgid "Link copied to clipboard"
 msgstr "Сілтемені буферге көшірілді"
 
 msgid "Nothing found"
-msgstr ""
+msgstr "Табылмады"
 
 msgid "All genres"
-msgstr ""
+msgstr "Барлық түрлер"
 
 msgid "Artist"
 msgstr "Әнші"
 
 msgid "Song"
-msgstr ""
+msgstr "Әуен"
 
 msgid "All Tracks"
-msgstr ""
+msgstr "Барлық тректер"
 
 msgid "About"
-msgstr ""
+msgstr "Жөнінде"
 
 msgid "Top Result"
-msgstr ""
+msgstr "Негізгі нәтиже"
 
 msgid "Songs"
-msgstr ""
+msgstr "Әуендер"
 
 msgid "Tracks"
 msgstr "Тректер"
 
 msgid "Artists"
-msgstr ""
+msgstr "Артистер"
 
 msgid "See more"
-msgstr ""
+msgstr "Көбірек көру"
 
 msgid "Show less"
-msgstr ""
+msgstr "Жасыру"
 
 msgid "Finished!"
 msgstr "Аяқталды!"
@@ -3105,7 +3063,7 @@ msgid "Upload Music"
 msgstr "Музыка жүктеу"
 
 msgid "Share your original tracks, mixes, and beats in high quality."
-msgstr ""
+msgstr "Өз тректеріңіз, микстеріңіз және биттеріңізді жоғары сапата бөлісіңіз."
 
 msgid "Drag & Drop Cover"
 msgstr "Cover суретін сүйріп тастаңыз"
@@ -3117,7 +3075,7 @@ msgid "Recommended: 500x500px, max. 5 MB"
 msgstr "Ұсынылған: 500x500px, максимум 5 МБ"
 
 msgid "Optional — embedded MP3/FLAC cover art is extracted automatically"
-msgstr ""
+msgstr "Талғаулы — MP3/FLAC-ке қосылған сүрөт автоматты түрде алынады."
 
 msgid "Title of your track"
 msgstr "Сіздің трекіңіздің атауы"
@@ -3132,13 +3090,13 @@ msgid "E.g.: chill, summer, vibe"
 msgstr "Мысалы: chill, summer, vibe"
 
 msgid "Enter a tag and press Enter."
-msgstr ""
+msgstr "Тег енгізіңіз және Enter басыңыз."
 
 msgid "Audio File"
 msgstr "Аудио файл"
 
 msgid "Select or drop file (MP3, WAV, FLAC, OGG)"
-msgstr ""
+msgstr "Файлды таңдаңыз немесе сүйретіңіз (MP3, WAV, FLAC, OGG)."
 
 msgid "I agree with the"
 msgstr "Мен келісемін"
@@ -3150,16 +3108,16 @@ msgid "policy"
 msgstr "саясат"
 
 msgid "Checking file..."
-msgstr ""
+msgstr "Файл тексеріледі..."
 
 msgid "Too short for Music"
-msgstr ""
+msgstr "Music үшін тым қысқа"
 
 msgid "Audio tracks in Music must be at least 30 seconds long. If this is a meme, clip, or SFX — please upload it via standard Sounds uploader."
-msgstr ""
+msgstr "Music-тегі аудио тректер кемінде 30 секундқа тене болуы керек. Бұл мем, клип немесе SFX болса, оны стандартты Sounds жүктеуші арқылы жүктеңіз."
 
 msgid "Go to Sounds Upload"
-msgstr ""
+msgstr "Sounds жүктеуіне өту"
 
 msgid "Music track was queued for processing."
 msgstr "Музыкалық трек өңдеуге кезекке қойылды."
@@ -3168,31 +3126,31 @@ msgid "Cover image is too large (max. 5 MB)"
 msgstr "Cover суреті тым үлкен (ең көп 5 МБ)"
 
 msgid "Audio file is too large"
-msgstr ""
+msgstr "Аудио файл тым үлкен"
 
 msgid "Log in to upload your tracks to UwUpad Music."
-msgstr ""
+msgstr "UwUpad Music-тректіңізді жүктеу үшін кіріңіз."
 
 msgid "or import from link"
-msgstr ""
+msgstr "немесе сілтемеден импорттаңыз"
 
 msgid "TikTok, Spotify, SoundCloud, YouTube or direct audio URL..."
-msgstr ""
+msgstr "TikTok, Spotify, SoundCloud, YouTube немесе тікелей аудио URL..."
 
 msgid "Importing..."
-msgstr ""
+msgstr "Импортталуда..."
 
 msgid "Imported from link"
-msgstr ""
+msgstr "Сілтемеден импорттады"
 
 msgid "Clear"
-msgstr ""
+msgstr "Тазалау"
 
 msgid "Daily Import Limit Reached"
-msgstr ""
+msgstr "Күндік импорт шектеуіне жеттіңіз"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
-msgstr ""
+msgstr "Сіз бүгін 2 тегін URL импортын пайдаландыңыз. Шексіз импорт үшін VIP-ге өтіңіз."
 
 msgid "To Home"
 msgstr "Үйге оралу"
@@ -3266,7 +3224,7 @@ msgid "Empty URL"
 msgstr "Бос URL"
 
 msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikTok & URL imports!"
-msgstr ""
+msgstr "Күндік шекке жетті (2/2 тегін импорт). Шексіз TikTok және URL импорталары үшін VIP-ге өтіңіз."
 
 msgid "Failed to communicate with the media processing service."
 msgstr "Медиа өңдеу қызметімен байланыс орнату мүмкін болмады."
@@ -3338,7 +3296,7 @@ msgid "Password should be longer than 8 characters."
 msgstr "Құпия сөз 8 таңбадан ұзағырақ болуы керек."
 
 msgid "Please pass security check."
-msgstr ""
+msgstr "Қауіпсіздік тексеруін өткізіңіз."
 
 msgid "Could not get your IP."
 msgstr "Сіздің IP-ді алу мүмкін болмады."
@@ -3362,7 +3320,7 @@ msgid "Email should be longer than 5 characters."
 msgstr "Электрондық пошта 5 таңбадан ұзағырақ болуы керек."
 
 msgid "Password is too long (maximum 72 bytes)."
-msgstr ""
+msgstr "Пароль тым ұзын (максималды 72 байт)."
 
 msgid "Account with this email already exists."
 msgstr "Бұл электрондық поштамен аккаунт қазірдің өзінде бар."
@@ -3403,7 +3361,7 @@ msgid "Sound ID is required."
 msgstr "Дыбыс ID қажет."
 
 msgid "Invalid Sound ID."
-msgstr ""
+msgstr "Sound ID-сі дұрыс емес."
 
 msgid "Sound not found."
 msgstr "Дыбыс табылмады."
@@ -3547,16 +3505,16 @@ msgid "Email sent. Check your inbox."
 msgstr "Электрондық пошта жіберілді. Пошта жәшігіңізді тексеріңіз."
 
 msgid "Invalid promo code."
-msgstr ""
+msgstr "Промокод дұрыс емес."
 
 msgid "This promo code has already been used."
-msgstr ""
+msgstr "Бұл промокод алдымен пайдаланылған."
 
 msgid "Promo code activated successfully! VIP role granted."
-msgstr ""
+msgstr "Промокод сәтті активтелді! VIP рөлі берілді."
 
 msgid "Admin permissions required."
-msgstr ""
+msgstr "Админ рұхсаттары қажет."
 
 msgid "Invalid user ID."
 msgstr "Жарамсыз пайдаланушы ID."
@@ -3568,10 +3526,10 @@ msgid "Not an admin."
 msgstr "Әкімші емес."
 
 msgid "Artist not found"
-msgstr ""
+msgstr "Артист табылмады"
 
 msgid "Audio tracks in Music must be at least 30 seconds long."
-msgstr ""
+msgstr "Music-тегі аудио тректер кемінде 30 секундқа тене болуы керек."
 
 msgid "Cover image is too large (max 5MB)."
 msgstr "Cover суреті тым үлкен (ең көп 5MB)."
@@ -3581,38 +3539,38 @@ msgid "Audio file is too large (max {size}MB)."
 msgstr "Аудио файлы тым үлкен (ең көп {size}MB)."
 
 msgid "Invalid cover image file."
-msgstr ""
+msgstr "Сүрөт файлы дұрыс емес."
 
 msgid "Upload failed due to an internal error."
 msgstr "Ішкі қате себепті жүктеу сәтсіз аяқталды."
 
 msgid "Invalid promotion tier."
-msgstr ""
+msgstr "Промоция деңгейі дұрыс емес."
 
 msgid "Invalid payment method."
-msgstr ""
+msgstr "Төлем әдісі қате."
 
 msgid "Track not found."
-msgstr ""
+msgstr "Трек табылмады."
 
 msgid "You can only promote your own tracks."
-msgstr ""
+msgstr "Сақын себептен өзнің тректерін басып шығарыңыз."
 
 msgid "This track is already promoted."
-msgstr ""
+msgstr "Бұл трек ал басып шығалған."
 
 #, python-format
 msgid "Insufficient PAW. You need %(cost)s PAW to promote."
-msgstr ""
+msgstr "Қамақсыз PAW. %(cost)s PAW қажет басып шығарып жатыру үшін."
 
 msgid "Social links must start with https:// or http://"
-msgstr ""
+msgstr "Социялық линктер https:// or http:// сөзінде басталуы керек."
 
 msgid "Pinned track must be your own music track."
-msgstr ""
+msgstr "Басты орналастырылған трек сіздің өзинің трек шарыңыз керек."
 
 msgid "Invalid FX preset."
-msgstr ""
+msgstr "FX preset қате."
 
 msgid "I disabled it, Refresh"
 msgstr "Оны өшірдім, жаңартыңыз"
@@ -3638,11 +3596,26 @@ msgstr "3 күндік VIP алу үшін аз ғана қайырымдылы�
 msgid "Say Thanks"
 msgstr "Рақмет айтыңыз"
 
+msgid "Best Value / Fast"
+msgstr "Ең тиімді / Жылдам"
+
+msgid "Support us with a small donation and get 3 Days of VIP instantly."
+msgstr "Кішкене қайырымдылық жасап бізді қолдаңыз да, дереу 3 күндік VIP алыңыз."
+
+msgid "Say Thanks & Download"
+msgstr "Рақмет айтыңыз және Жүктеп алу"
+
+msgid "Get Monthly VIP Subscription"
+msgstr "Айлық VIP жазылымын алыңыз"
+
+msgid "Unlocks all packs, playlists and removes ads."
+msgstr "Барлық пакеттерді, плейлисттерді ашып, жарнамаларды өшіреді."
+
 msgid "Style is too long."
 msgstr "Стиль тым ұзақ."
 
 msgid "Invalid or unsafe CSS formatting."
-msgstr ""
+msgstr "Нәтижасыз немесе қауіпсіз CSS форматирование."
 
 msgid "This color is reserved for staff members."
 msgstr "Бұл түс қызметкерлер үшін сақталған."
