@@ -431,7 +431,7 @@ msgstr "导出音频效果"
 
 #, python-format
 msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
-msgstr ""
+msgstr "导出修改后的音频需要花费 <strong>%(cost)s PAW</strong>（你的余额：<strong>%(balance)s PAW</strong>），或者使用 <strong>VIP 完全免费</strong>。"
 
 #, python-format
 msgid "Exporting this modified sound will cost <strong>%(cost)s PAW</strong>."
