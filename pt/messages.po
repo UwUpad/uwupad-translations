@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:39+0000\n"
+"POT-Creation-Date: 2026-12-14 23:40+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: pt <LL@li.org>\n"
@@ -431,7 +431,7 @@ msgstr "Exportar Efeitos de Áudio"
 
 #, python-format
 msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
-msgstr ""
+msgstr "Exportar áudio editado custa <strong>%(cost)s PAW</strong> (seu saldo: <strong>%(balance)s PAW</strong>), ou é <strong>totalmente grátis com VIP</strong>."
 
 #, python-format
 msgid "Exporting this modified sound will cost <strong>%(cost)s PAW</strong>."

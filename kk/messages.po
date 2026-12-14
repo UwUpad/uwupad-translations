@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:39+0000\n"
+"POT-Creation-Date: 2026-12-14 23:40+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -435,7 +435,7 @@ msgstr "аудио эффекттерлерді экспорт ет"
 
 #, python-format
 msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
-msgstr ""
+msgstr "Өзгертілген аудионы экспорттау <strong>%(cost)s PAW</strong> тұрады (балансыңыз: <strong>%(balance)s PAW</strong>), немесе <strong>VIP-пен толықтай тегін</strong>."
 
 #, python-format
 msgid "Exporting this modified sound will cost <strong>%(cost)s PAW</strong>."
