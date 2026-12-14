@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 00:00+0000\n"
+"POT-Creation-Date: 2026-12-14 23:32+0000\n"
 "PO-Revision-Date: 2025-04-15 10:25+0200\n"
 "Last-Translator: AI Assistant <>\n"
 "Language: it\n"
@@ -258,6 +258,9 @@ msgstr "%(minutes)s min fa"
 msgid "1 free boost every %(hours)s hours."
 msgstr "1 potenziamento gratuito ogni %(hours)s ore."
 
+msgid "1-Click Playlist .ZIP Download"
+msgstr "Download Playlist .ZIP in 1 clic"
+
 msgid "Access Restricted"
 msgstr "Accesso vietato"
 
@@ -299,6 +302,9 @@ msgstr "Sei sicuro di voler eliminare il preset"
 
 msgid "Are you sure?"
 msgstr "Sei sicuro?"
+
+msgid "Available for VIP users (from 35★)"
+msgstr ""
 
 msgid "Available for VIP users only"
 msgstr "Disponibile solo per utenti VIP"
@@ -388,6 +394,12 @@ msgstr "Non annullare l'iscrizione! Se lascerai il canale, dovrai verificarti di
 msgid "Don't show this message again"
 msgstr "Non mostrare più questo messaggio"
 
+msgid "Download .zip"
+msgstr "Scarica .zip"
+
+msgid "Download .zip (VIP)"
+msgstr ""
+
 msgid "Download cancelled."
 msgstr "Download annullato."
 
@@ -421,6 +433,13 @@ msgstr "Errore durante l'analisi dei dati audio."
 msgid "Error: Sound data not found."
 msgstr "Errore: dati audio non trovati."
 
+msgid "Export Audio Effects"
+msgstr ""
+
+#, python-format
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgstr ""
+
 #, python-format
 msgid "Exporting this modified sound will cost <strong>%(cost)s PAW</strong>."
 msgstr "L'esportazione di questo suono modificato costerà <strong>%(cost)s PAW</strong>."
@@ -436,6 +455,9 @@ msgstr "Aggiornamento del like fallito. Riprova."
 
 msgid "Free Boost"
 msgstr "Boost gratuito"
+
+msgid "Get VIP — from 35★"
+msgstr ""
 
 msgid "Get free boosts and more with VIP!"
 msgstr "Ottieni boost gratuiti e altro con VIP!"
@@ -499,6 +521,9 @@ msgstr "Caricamento..."
 
 msgid "Log In or Create Account"
 msgstr "Accedi o crea un account"
+
+msgid "Log in"
+msgstr "Accedi"
 
 msgid "Make playlist public"
 msgstr "Rendi pubblica la playlist"
@@ -581,6 +606,9 @@ msgstr "Preparazione del download per"
 
 msgid "Preview"
 msgstr "Anteprima"
+
+msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
+msgstr ""
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "Le playlist private sono una funzione VIP"
@@ -687,11 +715,20 @@ msgstr "Per continuare ad ascoltare, iscriviti al nostro canale Telegram."
 msgid "Top Up Balance"
 msgstr "Ricarica saldo"
 
+msgid "Top Up PAW"
+msgstr ""
+
 msgid "Unlock This Feature"
 msgstr "Sblocca questa funzione"
 
+msgid "Unlock Unlimited FX Exports"
+msgstr ""
+
 msgid "Unlock VIP"
 msgstr "Sblocca VIP"
+
+msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
+msgstr ""
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "Aggiorna a VIP per scaricare intere playlist come file .zip!"
@@ -707,6 +744,9 @@ msgstr "Verificando l'iscrizione..."
 
 msgid "Views"
 msgstr "Visualizzazioni"
+
+msgid "Want unlimited free exports? Get VIP from 35★ →"
+msgstr ""
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "Siamo fermamente contrari a qualsiasi violazione dei nostri termini di utilizzo. Gli utenti hanno la possibilità di segnalare contenuti considerati 'spam', 'attività illegale' o contenenti 'materiale protetto da copyright senza autorizzazione'. Se vengono riscontrate violazioni, il contenuto verrà rimosso immediatamente e tale rimozione sarà permanente."
@@ -2135,162 +2175,6 @@ msgstr "Utente riabilitato con successo."
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
-msgid "Back to main"
-msgstr "Torna alla schermata principale."
-
-msgid "Welcome, Lobby Dominator!"
-msgstr "Benvenuto, Dominatore della lobby!"
-
-msgid "Your elite status is active. Keep sound-spamming without absolute limits."
-msgstr "Il tuo stato d'élite è attivo. Continua a spammare suoni senza limiti assoluti."
-
-msgid "Active Dominator Mode"
-msgstr "Modalità Dominatore attiva"
-
-msgid "Next tribute date:"
-msgstr "Prossima data del tributo:"
-
-msgid "Extend 7 days"
-msgstr "Estendi 7 giorni"
-
-msgid "Extend 30 days"
-msgstr "Estendi 30 giorni"
-
-msgid "Upgrade Lifetime"
-msgstr "Ottieni Lifetime"
-
-msgid "You unlocked lifetime dominance."
-msgstr "Hai sbloccato il dominio a vita."
-
-msgid "No KYC • Instant"
-msgstr "Nessun KYC • Immediato"
-
-msgid "7 Days"
-msgstr "7 Giorni"
-
-msgid "Weekly"
-msgstr "Settimanale"
-
-msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
-msgstr "Accesso VIP completo per una settimana di raid, lobby Discord e import TikTok."
-
-msgid "7 days full access"
-msgstr "Accesso completo per 7 giorni"
-
-msgid "Get 7 Days"
-msgstr "Ottieni 7 Giorni"
-
-msgid "Monthly"
-msgstr "Mensile"
-
-msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
-msgstr "Miglior rapporto qualità/prezzo al giorno. Export FX illimitati, playlist .ZIP e import TikTok."
-
-msgid "30 days of power"
-msgstr "30 giorni di potere"
-
-msgid "Unlock Month"
-msgstr "Sblocca mese"
-
-msgid "Forever"
-msgstr "Per sempre"
-
-msgid "Lifetime"
-msgstr "Lifetime"
-
-msgid "Pay once, dominate forever. No recurring payments, never expires."
-msgstr "Paga una volta, dominare per sempre. Nessun pagamento ricorrente, non scade mai."
-
-msgid "Lifetime VIP access"
-msgstr "Accesso VIP a vita"
-
-msgid "Claim Lifetime"
-msgstr "Ottieni Lifetime"
-
-msgid "Have a VIP Promo Code?"
-msgstr "Hai un codice promozionale VIP?"
-
-msgid "Activate"
-msgstr "Attiva"
-
-msgid "Compare the reality"
-msgstr "Confronta la realtà"
-
-msgid "Feature"
-msgstr "Funzione"
-
-msgid "Free"
-msgstr "Gratis"
-
-msgid "Dominator (VIP)"
-msgstr "Dominatore (VIP)"
-
-msgid "1-Click Playlist .ZIP Download"
-msgstr "Download Playlist .ZIP in 1 clic"
-
-msgid "Download whole soundboards & playlists as one archive"
-msgstr "Scarica tutti i soundboard e le playlist come un unico archivio"
-
-msgid "1 by 1 only"
-msgstr "Uno alla volta"
-
-msgid "Full playlist .ZIP in 1 click"
-msgstr "Playlist completa .ZIP in 1 click"
-
-msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
-msgstr "Esporta FX audio (Bass Boost / Ear-Rape / Speed)"
-
-msgid "Preview is free for all; export modified WAVs"
-msgstr "Anteprima gratis per tutti; esporta WAV modificati"
-
-msgid "Free preview / 50 PAW per export"
-msgstr "Anteprima gratis / 50 PAW per esportazione"
-
-msgid "Unlimited free exports"
-msgstr "Esportazioni gratis illimitate"
-
-msgid "TikTok & URL Sound Import"
-msgstr "Importa suoni da TikTok e URL"
-
-msgid "Extract & upload sounds from TikTok or direct URLs"
-msgstr "Estrai e carica suoni da TikTok o URL diretti"
-
-msgid "2 imports per day"
-msgstr "2 importazioni al giorno"
-
-msgid "Unlimited imports + Audio Trimmer"
-msgstr "Importazioni illimitate + Taglia audio"
-
-msgid "Playlists & Sound Capacity"
-msgstr "Playlist e capacità suoni"
-
-msgid "Keep your tactical audio arsenal organized"
-msgstr "Tieni organizzato il tuo arsenale audio tattico"
-
-msgid "2 playlists (20 sounds max)"
-msgstr "2 playlist (max 20 suoni)"
-
-msgid "Unlimited playlists & 10,000 sounds"
-msgstr "Playlist illimitate e 10.000 suoni"
-
-msgid "Lobby Status / Nickname & Visual Flex"
-msgstr "Stato lobby / Nickname e stile visivo"
-
-msgid "Appearance in comments, ratings, avatars & covers"
-msgstr "Aspetto in commenti, voti, avatar e cover"
-
-msgid "Static avatar & default nick"
-msgstr "Avatar statico e nick predefinito"
-
-msgid "GIF avatars, custom covers & glowing nick"
-msgstr "Avatar GIF, cover personalizzate e nick luminoso"
-
-msgid "Claim Dominance Status"
-msgstr "Richiedi lo stato di Dominatore"
-
-msgid "Extend Dominance Access"
-msgstr "Estendi l'accesso Dominatore"
-
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "Blocco VIP attivo. La tua iscrizione è scaduta."
 
@@ -2395,9 +2279,6 @@ msgstr "Invia"
 
 msgid "You can remove sounds you don't want from the list below."
 msgstr "Puoi rimuovere i suoni che non vuoi dalla lista qui sotto."
-
-msgid "Download .zip"
-msgstr "Scarica .zip"
 
 msgid "Decoding audio data on client..."
 msgstr "Decodifica dei dati audio sul client..."
@@ -2561,9 +2442,6 @@ msgstr "Profilo"
 msgid "Settings"
 msgstr "Impostazioni"
 
-msgid "Log in"
-msgstr "Accedi"
-
 msgid "New"
 msgstr "Nuovo"
 
@@ -2581,6 +2459,12 @@ msgstr "Scarica collezioni pronte all'uso per Soundpad"
 
 msgid "Daily"
 msgstr "Giornaliero"
+
+msgid "Weekly"
+msgstr "Settimanale"
+
+msgid "Monthly"
+msgstr "Mensile"
 
 msgid "Download Top 50 Sounds"
 msgstr "Scarica i 50 suoni migliori"

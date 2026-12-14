@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 00:00+0000\n"
+"POT-Creation-Date: 2026-12-14 23:32+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language: kk\n"
@@ -255,6 +255,9 @@ msgstr "%(minutes)s мин бұрын"
 msgid "1 free boost every %(hours)s hours."
 msgstr "Әр %(hours)s сағат сайын 1 тегін буст."
 
+msgid "1-Click Playlist .ZIP Download"
+msgstr "Плейлисті 1 кликпен .ZIP жүктеу"
+
 msgid "Access Restricted"
 msgstr "Қолжетімділік шектелген"
 
@@ -296,6 +299,9 @@ msgstr "Пресетті өшіргіңіз келетініне сенімді�
 
 msgid "Are you sure?"
 msgstr "Сенімдісіз бе?"
+
+msgid "Available for VIP users (from 35★)"
+msgstr ""
 
 msgid "Available for VIP users only"
 msgstr "Тек VIP пайдаланушыларға ғана қол жетімді"
@@ -385,6 +391,12 @@ msgstr "Жазылуды тоқтатпаңыз! Каналдан шықсаңы
 msgid "Don't show this message again"
 msgstr "Бұл хабарламаны қайта көрсетпеу"
 
+msgid "Download .zip"
+msgstr "ZIP файлын жүктеу"
+
+msgid "Download .zip (VIP)"
+msgstr ""
+
 msgid "Download cancelled."
 msgstr "Жүктеу тоқтатылды."
 
@@ -418,6 +430,13 @@ msgstr "Аудио деректерін талдау қатесі."
 msgid "Error: Sound data not found."
 msgstr "Қате: Дыбыс деректері табылмады."
 
+msgid "Export Audio Effects"
+msgstr ""
+
+#, python-format
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgstr ""
+
 #, python-format
 msgid "Exporting this modified sound will cost <strong>%(cost)s PAW</strong>."
 msgstr "Бұл өзгертілген дыбысты экспорттау құны <strong>%(cost)s PAW</strong> болады."
@@ -433,6 +452,9 @@ msgstr "Лайкты жаңарту мүмкін болмады. Қайтала�
 
 msgid "Free Boost"
 msgstr "Тегін буст"
+
+msgid "Get VIP — from 35★"
+msgstr ""
 
 msgid "Get free boosts and more with VIP!"
 msgstr "VIP арқылы тегін бусттар және одан да көп нәрсені алыңыз!"
@@ -496,6 +518,9 @@ msgstr "Жүктелуде..."
 
 msgid "Log In or Create Account"
 msgstr "Кіру немесе тіркелгі жасау"
+
+msgid "Log in"
+msgstr "Кіру"
 
 msgid "Make playlist public"
 msgstr "Плейлистті жариялау"
@@ -578,6 +603,9 @@ msgstr "Жүктеп алуға дайындалып жатыр"
 
 msgid "Preview"
 msgstr "Превью"
+
+msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
+msgstr ""
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "Жеке плейлисттер VIP функциясы"
@@ -684,11 +712,20 @@ msgstr "Оны тыңдауды жалғастыру үшін Telegram кана�
 msgid "Top Up Balance"
 msgstr "Балансты толықтыру"
 
+msgid "Top Up PAW"
+msgstr ""
+
 msgid "Unlock This Feature"
 msgstr "Бұл функцияны ашу"
 
+msgid "Unlock Unlimited FX Exports"
+msgstr ""
+
 msgid "Unlock VIP"
 msgstr "VIP құлпын ашу"
+
+msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
+msgstr ""
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "Барлық плейлисттерді .zip файлы ретінде жүктеу үшін VIP деңгейіне өтіңіз!"
@@ -704,6 +741,9 @@ msgstr "Жазылым тексеріліп жатыр..."
 
 msgid "Views"
 msgstr "Қаралымдар"
+
+msgid "Want unlimited free exports? Get VIP from 35★ →"
+msgstr ""
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "Біз пайдалану шарттарымыздың кез келген бұзушылықтарына қатаң қарсымыз. Пайдаланушылар «спам», «заңсыз әрекет» деп саналатын немесе «авторлық құқықпен қорғалған материалдарды рұқсатсыз» қамтитын мазмұнға шағымдануға құқылы. Егер бұзушылықтар табылса, мазмұн дереу жойылады және бұл жою тұрақты болады."
@@ -2132,162 +2172,6 @@ msgstr "Пайдаланушы бұғаттаудан сәтті шығарыл�
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
-msgid "Back to main"
-msgstr "Басты бетке оралу"
-
-msgid "Welcome, Lobby Dominator!"
-msgstr "Лобби доминаторы, қош келдіңіз!"
-
-msgid "Your elite status is active. Keep sound-spamming without absolute limits."
-msgstr "Элиталық статусыңыз белсенді. Дыбыстарды ешқандай шектеусіз спамдай беріңіз."
-
-msgid "Active Dominator Mode"
-msgstr "Доминатор режимі белсенді"
-
-msgid "Next tribute date:"
-msgstr "Келесі алым күні:"
-
-msgid "Extend 7 days"
-msgstr "7 күнге ұзарту"
-
-msgid "Extend 30 days"
-msgstr "30 күнге ұзарту"
-
-msgid "Upgrade Lifetime"
-msgstr "Мәңгілікке жаңарту"
-
-msgid "You unlocked lifetime dominance."
-msgstr "Өмірлік доминацияны аштыңыз."
-
-msgid "No KYC • Instant"
-msgstr "KYC жоқ • Лезде"
-
-msgid "7 Days"
-msgstr "7 күн"
-
-msgid "Weekly"
-msgstr "Апталық"
-
-msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
-msgstr "Бір апта бойы рейдтер, Discord лоббилері және TikTok импорттары үшін толық VIP қолжетімділік."
-
-msgid "7 days full access"
-msgstr "7 күндік толық қолжетімділік"
-
-msgid "Get 7 Days"
-msgstr "7 күнді алу"
-
-msgid "Monthly"
-msgstr "Ай сайын"
-
-msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
-msgstr "Күніне ең тиімді баға. Шексіз FX экспорттары, .ZIP плейлистері және TikTok импорттары."
-
-msgid "30 days of power"
-msgstr "30 күндік күш-қуат"
-
-msgid "Unlock Month"
-msgstr "Айды ашу"
-
-msgid "Forever"
-msgstr "Мәңгілік"
-
-msgid "Lifetime"
-msgstr "Өмір бойы"
-
-msgid "Pay once, dominate forever. No recurring payments, never expires."
-msgstr "Бір рет төлеңіз де, мәңгі үстемдік етіңіз. Қайталанатын төлемдер жоқ, мерзімі ешқашан бітпейді."
-
-msgid "Lifetime VIP access"
-msgstr "Өмір бойы VIP қолжетімділік"
-
-msgid "Claim Lifetime"
-msgstr "Мәңгілік тарифті алу"
-
-msgid "Have a VIP Promo Code?"
-msgstr "VIP промокодыңыз бар ма?"
-
-msgid "Activate"
-msgstr "Белсендіру"
-
-msgid "Compare the reality"
-msgstr "Шындықты салыстырыңыз"
-
-msgid "Feature"
-msgstr "Мүмкіндік"
-
-msgid "Free"
-msgstr "Тегін"
-
-msgid "Dominator (VIP)"
-msgstr "Доминатор (VIP)"
-
-msgid "1-Click Playlist .ZIP Download"
-msgstr "Плейлисті 1 кликпен .ZIP жүктеу"
-
-msgid "Download whole soundboards & playlists as one archive"
-msgstr "Бүкіл дыбыс жинақтары мен плейлистерді бір мұрағат ретінде жүктеңіз"
-
-msgid "1 by 1 only"
-msgstr "бірге бір"
-
-msgid "Full playlist .ZIP in 1 click"
-msgstr "Бір кликте бүтін плейлист .ZIP"
-
-msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
-msgstr "Аудыо FX экспорт (Бас бұтыну / Ear-Rape / Төздету)"
-
-msgid "Preview is free for all; export modified WAVs"
-msgstr "Барлық үшін бастыру ақшасы жоқ; әңгімелі WAV-дар экспортты"
-
-msgid "Free preview / 50 PAW per export"
-msgstr "Басқамақылы бастыру / 50 PAW экспортке"
-
-msgid "Unlimited free exports"
-msgstr "Шексіз басым экспорт"
-
-msgid "TikTok & URL Sound Import"
-msgstr "TikTok & URL сұнд импорты"
-
-msgid "Extract & upload sounds from TikTok or direct URLs"
-msgstr "TikTok немесе түзеткілген URL-дардан сұнд алып тастау & жүктеу"
-
-msgid "2 imports per day"
-msgstr "Күнтізбесінде 2 импорт"
-
-msgid "Unlimited imports + Audio Trimmer"
-msgstr "Шексіз импорт + Audio Trimmer"
-
-msgid "Playlists & Sound Capacity"
-msgstr "Плейлисттер & сұнд қабілеттілігі"
-
-msgid "Keep your tactical audio arsenal organized"
-msgstr "Тактикалық аудио арсеналыңызды ретте ұстаңыз"
-
-msgid "2 playlists (20 sounds max)"
-msgstr "2 плейлист (20 сұнд максимум)"
-
-msgid "Unlimited playlists & 10,000 sounds"
-msgstr "Шексіз плейлисттер & 10,000 сұнд"
-
-msgid "Lobby Status / Nickname & Visual Flex"
-msgstr "Lobby Статус / Никнейм & Визуал кеңестік"
-
-msgid "Appearance in comments, ratings, avatars & covers"
-msgstr "Комментариялар, рейтинги, аватары & қолқыштар"
-
-msgid "Static avatar & default nick"
-msgstr "Статикалық аватар & ұлттықник"
-
-msgid "GIF avatars, custom covers & glowing nick"
-msgstr "GIF аватары, өзқолқыштар & әйнепілді ник"
-
-msgid "Claim Dominance Status"
-msgstr "Доминатор статусын алу"
-
-msgid "Extend Dominance Access"
-msgstr "Доминатор статусын ұзарту"
-
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "VIP-блок іске қосылды. Жазылымыңыздың мерзімі аяқталды."
 
@@ -2392,9 +2276,6 @@ msgstr "Жібер"
 
 msgid "You can remove sounds you don't want from the list below."
 msgstr "Төмендегі тізімнен қажет емес дыбыстарды өшіре аласыз."
-
-msgid "Download .zip"
-msgstr "ZIP файлын жүктеу"
 
 msgid "Decoding audio data on client..."
 msgstr "Клиентте аудио деректерді декодтау..."
@@ -2558,9 +2439,6 @@ msgstr "Профиль"
 msgid "Settings"
 msgstr "Параметрлер"
 
-msgid "Log in"
-msgstr "Кіру"
-
 msgid "New"
 msgstr "Жаңа"
 
@@ -2578,6 +2456,12 @@ msgstr "Soundpad үшін дайын жинақтарды жүктеңіз"
 
 msgid "Daily"
 msgstr "Күнделікті"
+
+msgid "Weekly"
+msgstr "Апталық"
+
+msgid "Monthly"
+msgstr "Ай сайын"
 
 msgid "Download Top 50 Sounds"
 msgstr "Ең танымал 50 дыбысты жүктеу"
