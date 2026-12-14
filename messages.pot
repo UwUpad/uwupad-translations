@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:32+0000\n"
+"POT-Creation-Date: 2026-12-14 23:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -429,7 +429,7 @@ msgid "Export Audio Effects"
 msgstr ""
 
 #, python-format
-msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
 msgstr ""
 
 #, python-format

@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:32+0000\n"
+"POT-Creation-Date: 2026-12-14 23:39+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -304,7 +304,7 @@ msgid "Are you sure?"
 msgstr "よろしいですか？"
 
 msgid "Available for VIP users (from 35★)"
-msgstr ""
+msgstr "VIPユーザー向け（35★から）利用可能"
 
 msgid "Available for VIP users only"
 msgstr "VIPユーザーのみ利用可能"
@@ -398,7 +398,7 @@ msgid "Download .zip"
 msgstr "ZIPをダウンロード"
 
 msgid "Download .zip (VIP)"
-msgstr ""
+msgstr "VIPで.zipをダウンロード"
 
 msgid "Download cancelled."
 msgstr "ダウンロードをキャンセルしました。"
@@ -434,10 +434,10 @@ msgid "Error: Sound data not found."
 msgstr "エラー: サウンドデータが見つかりません。"
 
 msgid "Export Audio Effects"
-msgstr ""
+msgstr "オーディオエフェクトのエクスポート"
 
 #, python-format
-msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
 msgstr ""
 
 #, python-format
@@ -457,7 +457,7 @@ msgid "Free Boost"
 msgstr "無料ブースト"
 
 msgid "Get VIP — from 35★"
-msgstr ""
+msgstr "VIP を取得（35★から）"
 
 msgid "Get free boosts and more with VIP!"
 msgstr "VIPで無料ブーストなどを手に入れよう！"
@@ -608,7 +608,7 @@ msgid "Preview"
 msgstr "プレビュー"
 
 msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
-msgstr ""
+msgstr "プレビューは常に無料！Bass Boost / Ear-Rape / Speed WAV をエクスポートするには、VIP（35★）かログインして50 PAWを使用してください。"
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "非公開プレイリストはVIP機能です"
@@ -716,19 +716,19 @@ msgid "Top Up Balance"
 msgstr "残高をチャージ"
 
 msgid "Top Up PAW"
-msgstr ""
+msgstr "PAW を充填する"
 
 msgid "Unlock This Feature"
 msgstr "この機能をアンロック"
 
 msgid "Unlock Unlimited FX Exports"
-msgstr ""
+msgstr "無制限FXエクスポートのロック解除"
 
 msgid "Unlock VIP"
 msgstr "VIPをアンロック"
 
 msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
-msgstr ""
+msgstr "VIP にアップグレード（35★）して、1クリックでプレイリスト全体を.zip アーカイブとしてダウンロード！"
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "VIPにアップグレードしてプレイリスト全体を ZIP でダウンロードしよう！"
@@ -746,7 +746,7 @@ msgid "Views"
 msgstr "再生回数"
 
 msgid "Want unlimited free exports? Get VIP from 35★ →"
-msgstr ""
+msgstr "無制限の無料エクスポートは？VIPから35★で取得（→）"
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "私たちは利用規約のいかなる違反にも厳しく反対します。ユーザーは「スパム」、「違法行為」と見なされるコンテンツ、または「許可なく著作権で保護された素材」を含むコンテンツについて苦情を申し立てることができます。違反が見つかった場合、コンテンツは直ちに削除され、この削除は恒久的です。"
@@ -3565,4 +3565,3 @@ msgstr "管理者が [entity] に対するあなたのコメントを削除し�
 
 msgid "Anonymous"
 msgstr "匿名"
-

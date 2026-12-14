@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:32+0000\n"
+"POT-Creation-Date: 2026-12-14 23:39+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -301,7 +301,7 @@ msgid "Are you sure?"
 msgstr "Сенімдісіз бе?"
 
 msgid "Available for VIP users (from 35★)"
-msgstr ""
+msgstr "VIP мүшелері үшін (35★дан)"
 
 msgid "Available for VIP users only"
 msgstr "Тек VIP пайдаланушыларға ғана қол жетімді"
@@ -395,7 +395,7 @@ msgid "Download .zip"
 msgstr "ZIP файлын жүктеу"
 
 msgid "Download .zip (VIP)"
-msgstr ""
+msgstr "Qайырып .zip (VIP)"
 
 msgid "Download cancelled."
 msgstr "Жүктеу тоқтатылды."
@@ -431,10 +431,10 @@ msgid "Error: Sound data not found."
 msgstr "Қате: Дыбыс деректері табылмады."
 
 msgid "Export Audio Effects"
-msgstr ""
+msgstr "аудио эффекттерлерді экспорт ет"
 
 #, python-format
-msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
 msgstr ""
 
 #, python-format
@@ -454,7 +454,7 @@ msgid "Free Boost"
 msgstr "Тегін буст"
 
 msgid "Get VIP — from 35★"
-msgstr ""
+msgstr "VIP алу — 35★дан"
 
 msgid "Get free boosts and more with VIP!"
 msgstr "VIP арқылы тегін бусттар және одан да көп нәрсені алыңыз!"
@@ -605,7 +605,7 @@ msgid "Preview"
 msgstr "Превью"
 
 msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
-msgstr ""
+msgstr "Превью әлде бөліктен! Бас Бoст / Ear-Rape / Speed WAV-дарды экспорт еткені үшін VIP (35★дан) алуыңызды әуедесеңіз немесе жауап еткініңіз және 50 PAW қолдануызды таңдаңыз."
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "Жеке плейлисттер VIP функциясы"
@@ -713,19 +713,19 @@ msgid "Top Up Balance"
 msgstr "Балансты толықтыру"
 
 msgid "Top Up PAW"
-msgstr ""
+msgstr "PAW-ны (тізін) толтыр"
 
 msgid "Unlock This Feature"
 msgstr "Бұл функцияны ашу"
 
 msgid "Unlock Unlimited FX Exports"
-msgstr ""
+msgstr "Sınırsız FX экспорттарынды (аш) ашқару"
 
 msgid "Unlock VIP"
 msgstr "VIP құлпын ашу"
 
 msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
-msgstr ""
+msgstr "35★дан VIP-ге (аш) ағoirлуу, бarcha ролларды .zip архивте арқылы 1 басуда жүктеп алуыңыз!"
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "Барлық плейлисттерді .zip файлы ретінде жүктеу үшін VIP деңгейіне өтіңіз!"
@@ -743,7 +743,7 @@ msgid "Views"
 msgstr "Қаралымдар"
 
 msgid "Want unlimited free exports? Get VIP from 35★ →"
-msgstr ""
+msgstr "Sınırsız бөліктен экспорт жауап етсіз? VIP (35★дан) →"
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "Біз пайдалану шарттарымыздың кез келген бұзушылықтарына қатаң қарсымыз. Пайдаланушылар «спам», «заңсыз әрекет» деп саналатын немесе «авторлық құқықпен қорғалған материалдарды рұқсатсыз» қамтитын мазмұнға шағымдануға құқылы. Егер бұзушылықтар табылса, мазмұн дереу жойылады және бұл жою тұрақты болады."
@@ -3562,4 +3562,3 @@ msgstr "Әкімші сіздің [entity]-ге қалдырған пікірі�
 
 msgid "Anonymous"
 msgstr "Аноним"
-

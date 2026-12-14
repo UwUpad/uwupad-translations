@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:32+0000\n"
+"POT-Creation-Date: 2026-12-14 23:39+0000\n"
 "PO-Revision-Date: 2025-04-15 10:40+0200\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: pl\n"
 "Language-Team: Polish <pl@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -304,7 +304,7 @@ msgid "Are you sure?"
 msgstr "Czy na pewno?"
 
 msgid "Available for VIP users (from 35★)"
-msgstr ""
+msgstr "Dostępne dla użytkowników VIP (od 35★)"
 
 msgid "Available for VIP users only"
 msgstr "Dostępne wyłącznie dla użytkowników VIP"
@@ -398,7 +398,7 @@ msgid "Download .zip"
 msgstr "Pobierz .zip"
 
 msgid "Download .zip (VIP)"
-msgstr ""
+msgstr "Pobierz .ZIP (VIP)"
 
 msgid "Download cancelled."
 msgstr "Pobieranie anulowane."
@@ -434,10 +434,10 @@ msgid "Error: Sound data not found."
 msgstr "Błąd: dane dźwiękowe nie zostały znalezione."
 
 msgid "Export Audio Effects"
-msgstr ""
+msgstr "Eksportuj efekty dźwiękowe"
 
 #, python-format
-msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
 msgstr ""
 
 #, python-format
@@ -457,7 +457,7 @@ msgid "Free Boost"
 msgstr "Darmowy Boost"
 
 msgid "Get VIP — from 35★"
-msgstr ""
+msgstr "Zdobądź VIP — od 35★"
 
 msgid "Get free boosts and more with VIP!"
 msgstr "Zdobądź darmowe boosty i więcej z VIP!"
@@ -608,7 +608,7 @@ msgid "Preview"
 msgstr "Podgląd"
 
 msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
-msgstr ""
+msgstr "Podgląd jest zawsze darmowy! Aby wyeksportować Bass Boost / Ear-Rape / Speed WAV, potrzebujesz VIP (od 35★) lub zaloguj się i użyj 50 PAW."
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "Prywatne playlisty to funkcja VIP"
@@ -716,19 +716,19 @@ msgid "Top Up Balance"
 msgstr "Doładuj saldo"
 
 msgid "Top Up PAW"
-msgstr ""
+msgstr "Dopłata PAW"
 
 msgid "Unlock This Feature"
 msgstr "Odblokuj tę funkcję"
 
 msgid "Unlock Unlimited FX Exports"
-msgstr ""
+msgstr "Odblokuj nieograniczony eksport FX"
 
 msgid "Unlock VIP"
 msgstr "Odblokuj VIP"
 
 msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
-msgstr ""
+msgstr "Aby podnieść na VIP (od 35★) i pobrać całościowe playlisty jako archiwum .ZIP w jednym kliknięciu!"
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "Zaktualizuj do VIP, aby pobierać całe playlisty jako plik .zip!"
@@ -746,7 +746,7 @@ msgid "Views"
 msgstr "Wyświetlenia"
 
 msgid "Want unlimited free exports? Get VIP from 35★ →"
-msgstr ""
+msgstr "Czy chcesz nieograniczony darmowy eksport? Pobierz VIP od 35★ →"
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "Jesteśmy stanowczo przeciwni jakimkolwiek naruszeniom naszych warunków użytkowania. Użytkownicy mają możliwość zgłaszania treści uznawanych za „spam”, „nielegalną działalność” lub zawierających „materiały chronione prawem autorskim bez zezwolenia”. W przypadku stwierdzenia naruszeń, treść zostanie natychmiast usunięta, a usunięcie to będzie trwałe."
@@ -3565,4 +3565,3 @@ msgstr "Administrator usunął Twój komentarz do [entity]."
 
 msgid "Anonymous"
 msgstr "Anonimowy"
-

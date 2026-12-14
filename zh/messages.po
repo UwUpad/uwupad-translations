@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:32+0000\n"
+"POT-Creation-Date: 2026-12-14 23:39+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -297,7 +297,7 @@ msgid "Are you sure?"
 msgstr "你确定吗？"
 
 msgid "Available for VIP users (from 35★)"
-msgstr ""
+msgstr "仅限VIP用户（从35★起）"
 
 msgid "Available for VIP users only"
 msgstr "仅限 VIP 用户使用"
@@ -391,7 +391,7 @@ msgid "Download .zip"
 msgstr "下载 .zip"
 
 msgid "Download .zip (VIP)"
-msgstr ""
+msgstr "下载 .zip (VIP)"
 
 msgid "Download cancelled."
 msgstr "下载已取消。"
@@ -427,10 +427,10 @@ msgid "Error: Sound data not found."
 msgstr "错误：未找到声音数据。"
 
 msgid "Export Audio Effects"
-msgstr ""
+msgstr "导出音频效果"
 
 #, python-format
-msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
 msgstr ""
 
 #, python-format
@@ -450,7 +450,7 @@ msgid "Free Boost"
 msgstr "免费推广"
 
 msgid "Get VIP — from 35★"
-msgstr ""
+msgstr "获取VIP — 从35★起"
 
 msgid "Get free boosts and more with VIP!"
 msgstr "开通 VIP，获得免费推广及更多特权！"
@@ -601,7 +601,7 @@ msgid "Preview"
 msgstr "预览"
 
 msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
-msgstr ""
+msgstr "预览始终免费！要导出 Bass Boost / Ear‑Rape / Speed WAVs，请获取VIP（从35★）或登录并使用50 PAW。"
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "私人播放列表是 VIP 功能"
@@ -709,19 +709,19 @@ msgid "Top Up Balance"
 msgstr "充值余额"
 
 msgid "Top Up PAW"
-msgstr ""
+msgstr "充值 PAW"
 
 msgid "Unlock This Feature"
 msgstr "解锁此功能"
 
 msgid "Unlock Unlimited FX Exports"
-msgstr ""
+msgstr "解锁无限FX导出"
 
 msgid "Unlock VIP"
 msgstr "解锁 VIP"
 
 msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
-msgstr ""
+msgstr "升级到VIP（从35★）即可一键下载整个歌单为 .zip 存档！"
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "升级至 VIP 即可将整个播放列表下载为 .zip 文件！"
@@ -739,7 +739,7 @@ msgid "Views"
 msgstr "浏览量"
 
 msgid "Want unlimited free exports? Get VIP from 35★ →"
-msgstr ""
+msgstr "想要无限免费导出？获取VIP 从35★ →"
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "我们严格禁止任何违反使用条款的行为。用户有权对被视为“垃圾信息”、“非法活动”或包含“未经授权的版权材料”的内容进行投诉。如果发现违规，内容将被立即永久删除。"
@@ -3558,4 +3558,3 @@ msgstr "管理员移除了你在 [entity] 下的评论。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

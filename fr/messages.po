@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-14 23:32+0000\n"
+"POT-Creation-Date: 2026-12-14 23:39+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: fr\n"
 "Language-Team: fr <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -297,7 +297,7 @@ msgid "Are you sure?"
 msgstr "Êtes-vous sûr ?"
 
 msgid "Available for VIP users (from 35★)"
-msgstr ""
+msgstr "Disponible pour les utilisateurs VIP (à partir de 35★)"
 
 msgid "Available for VIP users only"
 msgstr "Disponible pour les utilisateurs VIP uniquement"
@@ -391,7 +391,7 @@ msgid "Download .zip"
 msgstr "Télécharger .zip"
 
 msgid "Download .zip (VIP)"
-msgstr ""
+msgstr "Télécharger le fichier .zip (VIP)"
 
 msgid "Download cancelled."
 msgstr "Téléchargement annulé."
@@ -427,10 +427,10 @@ msgid "Error: Sound data not found."
 msgstr "Erreur : Données sonores introuvables."
 
 msgid "Export Audio Effects"
-msgstr ""
+msgstr "Exporter les effets audio"
 
 #, python-format
-msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>100% free with VIP</strong>."
+msgid "Exporting modified audio costs <strong>%(cost)s PAW</strong> (your balance: <strong>%(balance)s PAW</strong>), or it is <strong>completely free with VIP</strong>."
 msgstr ""
 
 #, python-format
@@ -450,7 +450,7 @@ msgid "Free Boost"
 msgstr "Boost gratuit"
 
 msgid "Get VIP — from 35★"
-msgstr ""
+msgstr "Obtenir VIP — depuis 35★"
 
 msgid "Get free boosts and more with VIP!"
 msgstr "Obtenez des boosts gratuits et plus avec le VIP !"
@@ -601,7 +601,7 @@ msgid "Preview"
 msgstr "Aperçu"
 
 msgid "Preview is always free! To export Bass Boost / Ear-Rape / Speed WAVs, get VIP (from 35★) or log in and use 50 PAW."
-msgstr ""
+msgstr "La prévisualisation est toujours gratuite ! Pour exporter Bass Boost / Ear-Rape / Speed WAV, obtenez VIP (à partir de 35★) ou connectez-vous et utilisez 50 PAW."
 
 msgid "Private Playlists are a VIP Feature"
 msgstr "Les playlists privées sont réservées au VIP"
@@ -709,19 +709,19 @@ msgid "Top Up Balance"
 msgstr "Recharger le solde"
 
 msgid "Top Up PAW"
-msgstr ""
+msgstr "Recharger PAW"
 
 msgid "Unlock This Feature"
 msgstr "Débloquer cette fonction"
 
 msgid "Unlock Unlimited FX Exports"
-msgstr ""
+msgstr "Déverrouiller les exports illimités FX"
 
 msgid "Unlock VIP"
 msgstr "Débloquer le VIP"
 
 msgid "Upgrade to VIP (from 35★) to download entire playlists as a .zip archive in 1 click!"
-msgstr ""
+msgstr "Passer au VIP (à partir de 35★) pour télécharger toute la playlist en un clic (fichier .zip)."
 
 msgid "Upgrade to VIP to download entire playlists as a .zip file!"
 msgstr "Passez au VIP pour télécharger des playlists entières en fichier .zip !"
@@ -739,7 +739,7 @@ msgid "Views"
 msgstr "Vues"
 
 msgid "Want unlimited free exports? Get VIP from 35★ →"
-msgstr ""
+msgstr "Voulez-vous des exports gratuits illimités ? Obtenez VIP à partir de 35★ →"
 
 msgid "We are strictly against any violations of our terms of use. Users have the ability to complain about content that is considered “spam,” “illegal activity,” or contains “copyrighted material without authorization.” If violations are found, the content will be removed immediately and this removal will be permanent."
 msgstr "Nous luttons contre toute violation de nos conditions. Vous pouvez signaler le spam, les contenus illégaux ou les violations de droits d'auteur."
@@ -3558,4 +3558,3 @@ msgstr "Un admin a supprimé votre commentaire sur [entity]."
 
 msgid "Anonymous"
 msgstr "Anonyme"
-
