@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 14:00+0000\n"
+"POT-Creation-Date: 2026-12-15 23:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -3227,6 +3227,9 @@ msgstr "رمز عبور خیلی طولانی است (حداکثر 72 بایت).
 msgid "Account with this email already exists."
 msgstr "حسابی با این ایمیل قبلاً وجود داشته است."
 
+msgid "Account with this email or username already exists."
+msgstr "حسابی با این ایمیل یا نام کاربری قبلاً وجود دارد."
+
 msgid "Invalid sound ID."
 msgstr "شناسه صدای نامعتبر است."
 
@@ -3409,6 +3412,9 @@ msgstr "ایمیل ارسال شد. صندوق ورودی خود را بررسی
 msgid "Invalid promo code."
 msgstr "کد تبلیغاتی نامعتبر است."
 
+msgid "Your VIP is already active!"
+msgstr "VIP شما قبلاً فعال است!"
+
 msgid "This promo code has already been used."
 msgstr "این کد تبلیغاتی قبلاً استفاده شده است."
 
@@ -3580,4 +3586,3 @@ msgstr "یکی از مدیران نظر شما را در [entity] حذف کرد.
 
 msgid "Anonymous"
 msgstr "ناشناس"
-

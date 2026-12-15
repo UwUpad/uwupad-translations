@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 14:00+0000\n"
+"POT-Creation-Date: 2026-12-15 23:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:25+0200\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: it\n"
 "Language-Team: Italian <it@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -3227,6 +3227,9 @@ msgstr "La password è troppo lunga (massimo 72 byte)."
 msgid "Account with this email already exists."
 msgstr "Account con questa email già esistente."
 
+msgid "Account with this email or username already exists."
+msgstr "L'account con questa email o username esiste già."
+
 msgid "Invalid sound ID."
 msgstr "ID del suono non valido."
 
@@ -3409,6 +3412,9 @@ msgstr "Email inviata. Controlla la tua casella di posta."
 msgid "Invalid promo code."
 msgstr "Codice promozionale non valido."
 
+msgid "Your VIP is already active!"
+msgstr "Il tuo VIP è già attivo!"
+
 msgid "This promo code has already been used."
 msgstr "Questo codice promozionale è già stato usato."
 
@@ -3580,4 +3586,3 @@ msgstr "Un amministratore ha rimosso il tuo commento su [entity]."
 
 msgid "Anonymous"
 msgstr "Anonimo"
-

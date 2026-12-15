@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 14:00+0000\n"
+"POT-Creation-Date: 2026-12-15 23:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: ru\n"
 "Language-Team: ru <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -3220,6 +3220,9 @@ msgstr "Пароль слишком длинный (максимум 72 bytes)."
 msgid "Account with this email already exists."
 msgstr "Аккаунт с этим email уже существует."
 
+msgid "Account with this email or username already exists."
+msgstr "Ник или почта уже заняты"
+
 msgid "Invalid sound ID."
 msgstr "Неверный идентификатор звука."
 
@@ -3402,6 +3405,9 @@ msgstr "Email отправлен. Проверьте ваш почтовый я�
 msgid "Invalid promo code."
 msgstr "Неверный промокод."
 
+msgid "Your VIP is already active!"
+msgstr "Твой VIP уже активен!"
+
 msgid "This promo code has already been used."
 msgstr "Этот промокод уже использован."
 
@@ -3573,4 +3579,3 @@ msgstr "Администратор удалил ваш комментарий н
 
 msgid "Anonymous"
 msgstr "Аноним"
-

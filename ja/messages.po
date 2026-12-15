@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 14:00+0000\n"
+"POT-Creation-Date: 2026-12-15 23:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -3227,6 +3227,9 @@ msgstr "パスワードが長すぎます (最大72バイト)。"
 msgid "Account with this email already exists."
 msgstr "このメールアドレスのアカウントはすでに存在します。"
 
+msgid "Account with this email or username already exists."
+msgstr "このメールアドレスまたはユーザー名で既にアカウントが登録されています。"
+
 msgid "Invalid sound ID."
 msgstr "無効なサウンドIDだぜ。"
 
@@ -3409,6 +3412,9 @@ msgstr "メールが送信されました。受信トレイを確認してくだ
 msgid "Invalid promo code."
 msgstr "無効なプロモコードです。"
 
+msgid "Your VIP is already active!"
+msgstr "あなたのVIPはすでに有効です！"
+
 msgid "This promo code has already been used."
 msgstr "このプロモコードはすでに使用済みです。"
 
@@ -3580,4 +3586,3 @@ msgstr "管理者が [entity] に対するあなたのコメントを削除し�
 
 msgid "Anonymous"
 msgstr "匿名"
-
