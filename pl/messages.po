@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:40+0200\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: pl\n"
 "Language-Team: Polish <pl@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2757,8 +2757,8 @@ msgstr "Zaloguj się, aby zapisywać utwory i tworzyć playlisty."
 msgid "No ads, FX export & ZIP"
 msgstr "Brak reklam, eksport FX & ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "od 35★"
 
 msgid "Sounds / Memes"
 msgstr "Dźwięki / Memów"
@@ -2781,8 +2781,8 @@ msgstr "Teraz odtwarzane"
 msgid "Select a track"
 msgstr "Wybierz utwór"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "Usuń reklamy z VIP →"
+msgid "Remove ads with VIP →"
+msgstr "Usuń reklamy dzięki VIP →"
 
 msgid "Next in Queue"
 msgstr "Następny w kolejce"
@@ -2831,6 +2831,18 @@ msgstr "Wycisz/Włącz dźwięk"
 
 msgid "Library"
 msgstr "Biblioteka"
+
+msgid "Audio FX"
+msgstr "Efekty audio"
+
+msgid "Next track in"
+msgstr "Następny utwór za"
+
+msgid "Get VIP · from 35★"
+msgstr "Kup VIP · od 35★"
+
+msgid "Skip"
+msgstr "Pomiń"
 
 msgid "Liked Songs"
 msgstr "Ulubione utwory"
@@ -3038,6 +3050,9 @@ msgstr "Osiągnięto dzienny limit importu"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "Wykorzystałeś dziś 2 darmowe importy z URL. Kup VIP, aby mieć nieograniczone importy!"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "Najpierw wybierz Slowed + Reverb, Nightcore lub Bass Boost, aby wyeksportować z efektami."
 
 msgid "To Home"
 msgstr "Do strony głównej"
@@ -3565,4 +3580,3 @@ msgstr "Administrator usunął Twój komentarz do [entity]."
 
 msgid "Anonymous"
 msgstr "Anonimowy"
-

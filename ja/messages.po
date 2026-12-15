@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2757,8 +2757,8 @@ msgstr "ログインしてトラックを保存し、プレイリストを作成
 msgid "No ads, FX export & ZIP"
 msgstr "広告なし、FXエクスポート & ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "35★ から"
 
 msgid "Sounds / Memes"
 msgstr "サウンド / ミーム"
@@ -2781,8 +2781,8 @@ msgstr "現在再生中"
 msgid "Select a track"
 msgstr "曲を選択"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "VIPで広告を削除 →"
+msgid "Remove ads with VIP →"
+msgstr "VIP を使って広告を削除 →"
 
 msgid "Next in Queue"
 msgstr "キューの次"
@@ -2831,6 +2831,18 @@ msgstr "ミュート/ミュート解除"
 
 msgid "Library"
 msgstr "ライブラリ"
+
+msgid "Audio FX"
+msgstr "オーディオFX"
+
+msgid "Next track in"
+msgstr "次のトラックへ"
+
+msgid "Get VIP · from 35★"
+msgstr "VIP を取得 · 35★ から"
+
+msgid "Skip"
+msgstr "スキップ"
 
 msgid "Liked Songs"
 msgstr "お気に入りの曲"
@@ -3038,6 +3050,9 @@ msgstr "1日のインポート上限に達しました"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "本日の無料URLインポート(2回)を使い切りました。VIPにアップグレードすると無制限にインポートできます！"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "まず、スローモード + リバーブ、ナイトコア、またはベースアップを選択して FX でエクスポートします。"
 
 msgid "To Home"
 msgstr "ホームへ"
@@ -3565,4 +3580,3 @@ msgstr "管理者が [entity] に対するあなたのコメントを削除し�
 
 msgid "Anonymous"
 msgstr "匿名"
-

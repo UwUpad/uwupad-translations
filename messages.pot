@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2749,7 +2749,7 @@ msgstr ""
 msgid "No ads, FX export & ZIP"
 msgstr ""
 
-msgid "75★"
+msgid "from 35★"
 msgstr ""
 
 msgid "Sounds / Memes"
@@ -2773,7 +2773,7 @@ msgstr ""
 msgid "Select a track"
 msgstr ""
 
-msgid "Убрать рекламу с VIP →"
+msgid "Remove ads with VIP →"
 msgstr ""
 
 msgid "Next in Queue"
@@ -2822,6 +2822,18 @@ msgid "Mute/Unmute"
 msgstr ""
 
 msgid "Library"
+msgstr ""
+
+msgid "Audio FX"
+msgstr ""
+
+msgid "Next track in"
+msgstr ""
+
+msgid "Get VIP · from 35★"
+msgstr ""
+
+msgid "Skip"
 msgstr ""
 
 msgid "Liked Songs"
@@ -3029,6 +3041,9 @@ msgid "Daily Import Limit Reached"
 msgstr ""
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
+msgstr ""
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
 msgstr ""
 
 msgid "To Home"

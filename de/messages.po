@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: de\n"
 "Language-Team: de <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2750,8 +2750,8 @@ msgstr "Anmeldung zum Speichern von Tracks und Erstellen von Playlists."
 msgid "No ads, FX export & ZIP"
 msgstr "Keine Werbung, FX-Export & .ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "ab 35★"
 
 msgid "Sounds / Memes"
 msgstr "Sounds / Memes"
@@ -2774,8 +2774,8 @@ msgstr "Aktueller Titel"
 msgid "Select a track"
 msgstr "Track wählen"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "Reklame bei VIP entfernen →"
+msgid "Remove ads with VIP →"
+msgstr "Werbung entfernen mit VIP →"
 
 msgid "Next in Queue"
 msgstr "Als Nächstes"
@@ -2824,6 +2824,18 @@ msgstr "Stumm/Ton an"
 
 msgid "Library"
 msgstr "Bibliothek"
+
+msgid "Audio FX"
+msgstr "Audio-Effekte"
+
+msgid "Next track in"
+msgstr "Nächster Track in"
+
+msgid "Get VIP · from 35★"
+msgstr "VIP erhalten · ab 35★"
+
+msgid "Skip"
+msgstr "Überspringen"
 
 msgid "Liked Songs"
 msgstr "Lieblingslieder"
@@ -3031,6 +3043,9 @@ msgstr "Tägliches Import-Limit erreicht"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "Du hast deine 2 kostenlosen URL-Importe für heute aufgebraucht. Hol dir VIP für unbegrenzte Importe!"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "Wähle Slowed + Reverb, Nightcore oder Bass Boost zuerst, um mit Effekten zu exportieren."
 
 msgid "To Home"
 msgstr "Zum Start"
@@ -3558,4 +3573,3 @@ msgstr "Ein Administrator hat deinen Kommentar zu [entity] entfernt."
 
 msgid "Anonymous"
 msgstr "Anonym"
-

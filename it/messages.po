@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:25+0200\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: it\n"
 "Language-Team: Italian <it@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2757,8 +2757,8 @@ msgstr "Accedi per salvare brani e creare playlist."
 msgid "No ads, FX export & ZIP"
 msgstr "Niente pubblicità, esportazione FX e ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "da 35★"
 
 msgid "Sounds / Memes"
 msgstr "Suoni / Meme"
@@ -2781,8 +2781,8 @@ msgstr "In riproduzione"
 msgid "Select a track"
 msgstr "Seleziona una traccia"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "Rimuovi pubblicità con VIP →"
+msgid "Remove ads with VIP →"
+msgstr "Rimuovi annunci con VIP →"
 
 msgid "Next in Queue"
 msgstr "Prossimo in coda"
@@ -2831,6 +2831,18 @@ msgstr "Silenzia/Attiva audio"
 
 msgid "Library"
 msgstr "Libreria"
+
+msgid "Audio FX"
+msgstr "FX audio"
+
+msgid "Next track in"
+msgstr "Prossimo brano tra"
+
+msgid "Get VIP · from 35★"
+msgstr "Ottieni VIP · da 35★"
+
+msgid "Skip"
+msgstr "Salta"
 
 msgid "Liked Songs"
 msgstr "Brani preferiti"
@@ -3038,6 +3050,9 @@ msgstr "Limite giornaliero di importazione raggiunto"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "Hai usato i 2 URL gratuiti per oggi. Aggiorna a VIP per importazioni illimitate!"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "Seleziona prima Rallentato + Riverbero, Nightcore o Bass Boost per esportare con FX."
 
 msgid "To Home"
 msgstr "Torna alla home"
@@ -3565,4 +3580,3 @@ msgstr "Un amministratore ha rimosso il tuo commento su [entity]."
 
 msgid "Anonymous"
 msgstr "Anonimo"
-

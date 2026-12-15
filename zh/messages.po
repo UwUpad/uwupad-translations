@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2750,8 +2750,8 @@ msgstr "登录以保存音轨并创建播放列表。"
 msgid "No ads, FX export & ZIP"
 msgstr "无广告，FX 导出 & ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "从 35★"
 
 msgid "Sounds / Memes"
 msgstr "声音 / 语音模因"
@@ -2774,8 +2774,8 @@ msgstr "正在播放"
 msgid "Select a track"
 msgstr "选择曲目"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "使用 VIP 移除广告 →"
+msgid "Remove ads with VIP →"
+msgstr "去除广告，开通VIP →"
 
 msgid "Next in Queue"
 msgstr "下一首队列"
@@ -2824,6 +2824,18 @@ msgstr "静音/取消静音"
 
 msgid "Library"
 msgstr "音库"
+
+msgid "Audio FX"
+msgstr "音效FX"
+
+msgid "Next track in"
+msgstr "下一首"
+
+msgid "Get VIP · from 35★"
+msgstr "获取VIP · 从 35★"
+
+msgid "Skip"
+msgstr "跳过"
 
 msgid "Liked Songs"
 msgstr "喜欢的歌曲"
@@ -3031,6 +3043,9 @@ msgstr "每日导入限额已达"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "你今天使用了 2 次免费 URL 导入。升级 VIP 即可无限导入！"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "先选择慢速 + 回响、Nightcore 或 Bass Boost，以导出带FX的音频。"
 
 msgid "To Home"
 msgstr "回到主页"
@@ -3558,4 +3573,3 @@ msgstr "管理员移除了你在 [entity] 下的评论。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

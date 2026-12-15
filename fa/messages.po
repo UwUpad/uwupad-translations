@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2757,8 +2757,8 @@ msgstr "وارد شو تا ترک‌ها را ذخیره کنی و پلی‌لی
 msgid "No ads, FX export & ZIP"
 msgstr "بدون تبلیغ، خروجی FX و ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "از 35★"
 
 msgid "Sounds / Memes"
 msgstr "صداها / میمز"
@@ -2781,7 +2781,7 @@ msgstr "در حال پخش"
 msgid "Select a track"
 msgstr "یک آهنگ انتخاب کنید"
 
-msgid "Убрать рекламу с VIP →"
+msgid "Remove ads with VIP →"
 msgstr "حذف تبلیغات با VIP →"
 
 msgid "Next in Queue"
@@ -2831,6 +2831,18 @@ msgstr "بی‌صدا/روشن کردن صدا"
 
 msgid "Library"
 msgstr "کتابخانه"
+
+msgid "Audio FX"
+msgstr "افکت‌های صوتی"
+
+msgid "Next track in"
+msgstr "ترک بعدی در"
+
+msgid "Get VIP · from 35★"
+msgstr "دریافت VIP · از 35★"
+
+msgid "Skip"
+msgstr "پرش"
 
 msgid "Liked Songs"
 msgstr "آهنگ‌های لایک‌شده"
@@ -3038,6 +3050,9 @@ msgstr "به سقف واردات روزانه رسیدید"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "شما 2 واردات رایگان URL امروز خود را استفاده کرده‌اید. برای واردات نامحدود به VIP ارتقا دهید!"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "برای خروجی با FX، ابتدا Slowed + Reverb، Nightcore یا Bass Boost را انتخاب کنید."
 
 msgid "To Home"
 msgstr "بازگشت به خانه"
@@ -3565,4 +3580,3 @@ msgstr "یکی از مدیران نظر شما را در [entity] حذف کرد.
 
 msgid "Anonymous"
 msgstr "ناشناس"
-

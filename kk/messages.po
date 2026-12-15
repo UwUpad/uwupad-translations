@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2754,8 +2754,8 @@ msgstr "Кіру үшін түзетулерді сақтау және плей�
 msgid "No ads, FX export & ZIP"
 msgstr "Реклам жоқ, FX экспорт & ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "35★ бастап"
 
 msgid "Sounds / Memes"
 msgstr "Дыбыстар / Мемелер"
@@ -2778,8 +2778,8 @@ msgstr "Қазір ойналып жатыр"
 msgid "Select a track"
 msgstr "Трек таңдаңыз"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "VIPтен рекламды алып тастау →"
+msgid "Remove ads with VIP →"
+msgstr "VIPпен рекламады жою →"
 
 msgid "Next in Queue"
 msgstr "Кезектегі келесі"
@@ -2828,6 +2828,18 @@ msgstr "Дыбыссыз ету/Дыбыс қосу"
 
 msgid "Library"
 msgstr "Сұнд кітабы"
+
+msgid "Audio FX"
+msgstr "Audio эффекттері"
+
+msgid "Next track in"
+msgstr "Келесі трекке"
+
+msgid "Get VIP · from 35★"
+msgstr "VIP алу · 35★ бастап"
+
+msgid "Skip"
+msgstr "Өткізу"
 
 msgid "Liked Songs"
 msgstr "Ұнатылған әндер"
@@ -3035,6 +3047,9 @@ msgstr "Күндік импорт шектеуіне жеттіңіз"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "Сіз бүгін 2 тегін URL импортын пайдаландыңыз. Шексіз импорт үшін VIP-ге өтіңіз."
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "Экспортті FXмен жасау үшін алдымен Slowed + Reverb, Nightcore немесе Bass Boost таңдаңыз."
 
 msgid "To Home"
 msgstr "Үйге оралу"
@@ -3562,4 +3577,3 @@ msgstr "Әкімші сіздің [entity]-ге қалдырған пікірі�
 
 msgid "Anonymous"
 msgstr "Аноним"
-

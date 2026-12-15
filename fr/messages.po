@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: fr\n"
 "Language-Team: fr <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2750,8 +2750,8 @@ msgstr "Connecte-toi pour sauvegarder des sons et créer des playlists."
 msgid "No ads, FX export & ZIP"
 msgstr "Sans pub, export FX & ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "de 35★"
 
 msgid "Sounds / Memes"
 msgstr "Sons / Memes"
@@ -2774,8 +2774,8 @@ msgstr "Lecture en cours"
 msgid "Select a track"
 msgstr "Sélectionnez un titre"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "Supprimer la pub avec VIP →"
+msgid "Remove ads with VIP →"
+msgstr "Enlever les pubs avec VIP →"
 
 msgid "Next in Queue"
 msgstr "Prochain dans la file"
@@ -2824,6 +2824,18 @@ msgstr "Muet/Son"
 
 msgid "Library"
 msgstr "Bibliothèque"
+
+msgid "Audio FX"
+msgstr "Effets audio"
+
+msgid "Next track in"
+msgstr "Prochain morceau dans"
+
+msgid "Get VIP · from 35★"
+msgstr "Avoir VIP · de 35★"
+
+msgid "Skip"
+msgstr "Sauter"
 
 msgid "Liked Songs"
 msgstr "Titres aimés"
@@ -3031,6 +3043,9 @@ msgstr "Limite d'importation quotidienne atteinte"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "Vous avez utilisé vos 2 imports URL gratuits aujourd'hui. Passez à VIP pour des imports illimités !"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "Choisis Slowed + Réverb, Nightcore ou Bass Boost d'abord pour exporter avec FX."
 
 msgid "To Home"
 msgstr "Accueil"
@@ -3558,4 +3573,3 @@ msgstr "Un admin a supprimé votre commentaire sur [entity]."
 
 msgid "Anonymous"
 msgstr "Anonyme"
-

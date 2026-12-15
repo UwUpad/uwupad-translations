@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 01:00+0000\n"
+"POT-Creation-Date: 2026-12-15 13:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: pt\n"
 "Language-Team: pt <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2750,8 +2750,8 @@ msgstr "Entre para salvar faixas e criar playlists."
 msgid "No ads, FX export & ZIP"
 msgstr "Sem anúncios, exportação FX e ZIP"
 
-msgid "75★"
-msgstr "75★"
+msgid "from 35★"
+msgstr "a partir de 35★"
 
 msgid "Sounds / Memes"
 msgstr "Sons / Memes"
@@ -2774,8 +2774,8 @@ msgstr "Reproduzindo Agora"
 msgid "Select a track"
 msgstr "Selecione uma faixa"
 
-msgid "Убрать рекламу с VIP →"
-msgstr "Remover anúncios com VIP →"
+msgid "Remove ads with VIP →"
+msgstr "Remova os anúncios com VIP →"
 
 msgid "Next in Queue"
 msgstr "Próxima na Fila"
@@ -2824,6 +2824,18 @@ msgstr "Mudo/Som"
 
 msgid "Library"
 msgstr "Biblioteca"
+
+msgid "Audio FX"
+msgstr "Efeitos de áudio (FX)"
+
+msgid "Next track in"
+msgstr "Próxima faixa"
+
+msgid "Get VIP · from 35★"
+msgstr "Obtenha VIP · a partir de 35★"
+
+msgid "Skip"
+msgstr "Pular"
 
 msgid "Liked Songs"
 msgstr "Músicas Curtidas"
@@ -3031,6 +3043,9 @@ msgstr "Limite diário de importação atingido"
 
 msgid "You used your 2 free URL imports for today. Upgrade to VIP for unlimited imports!"
 msgstr "Você usou suas 2 importações gratuitas por URL de hoje. Assine o VIP para importações ilimitadas!"
+
+msgid "Select Slowed + Reverb, Nightcore, or Bass Boost first to export with FX."
+msgstr "Selecione primeiro Slowed + Reverb, Nightcore ou Bass Boost para exportar com FX."
 
 msgid "To Home"
 msgstr "Para o Início"
@@ -3558,4 +3573,3 @@ msgstr "Um administrador removeu seu comentário em [entity]."
 
 msgid "Anonymous"
 msgstr "Anônimo"
-
