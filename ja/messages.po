@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -1068,12 +1068,6 @@ msgstr "国を検索..."
 msgid "Failed to load sounds."
 msgstr "サウンドの読み込みに失敗しました。"
 
-msgid "Authentication Required"
-msgstr "認証が必要だよ"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "自分の好みに合わせたFor Youフィードを手に入れるには、ログインするか登録してね！"
-
 msgid "Trending"
 msgstr "トレンド"
 
@@ -1166,6 +1160,9 @@ msgstr "ログイン"
 
 msgid "OR"
 msgstr "または"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "Discordで登録済みですか？下のDiscordボタンからワンクリックでログイン。"
 
 msgid "Continue with Discord"
 msgstr "Discord で続行"
@@ -1863,6 +1860,15 @@ msgstr "キャンセル"
 msgid "Upload a Sound"
 msgstr "サウンドをアップロード"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "Discordからワンクリックでログインするか、アカウントにログインして音声を投稿してください。"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Войти"
+msgstr "ログイン"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "クリエイター挑戦：無料VIP"
 
@@ -1884,8 +1890,8 @@ msgstr "音声ファイルをここにドラッグ＆ドロップするか、ク
 msgid "Import from URL"
 msgstr "URLからインポート"
 
-msgid "Supports only audio files"
-msgstr "オーディオファイルのみ対応"
+msgid "Supports audio files"
+msgstr "音声ファイルに対応"
 
 msgid "Max file size:"
 msgstr "最大ファイルサイズ："
@@ -2378,9 +2384,6 @@ msgstr "利用規約"
 
 msgid "Links"
 msgstr "リンク"
-
-msgid "Discord"
-msgstr "Discord"
 
 msgid "Translations"
 msgstr "翻訳"
@@ -2886,6 +2889,9 @@ msgstr "プレイリストを検索..."
 msgid "No playlists found"
 msgstr "プレイリストは見つからなかったよ"
 
+msgid "Authentication Required"
+msgstr "認証が必要だよ"
+
 msgid "Register"
 msgstr "登録"
 
@@ -3158,6 +3164,9 @@ msgstr "ユーザー名は16文字未満にする必要があります。"
 msgid "Username already exists."
 msgstr "ユーザー名はすでに存在します。"
 
+msgid "Email already exists."
+msgstr "このメールアドレスは既に登録されています。"
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "バイオが長すぎます。最大250文字です。"
 
@@ -3166,6 +3175,9 @@ msgstr "bioにはHTMLタグを使用できません。"
 
 msgid "Invalid image."
 msgstr "無効な画像です。"
+
+msgid "Username or email already exists."
+msgstr "ユーザー名またはメールアドレスは既に使用されています。"
 
 msgid "Profile updated successfully"
 msgstr "プロフィールが正常に更新されました"
@@ -3206,23 +3218,23 @@ msgstr "セキュリティチェックを完了してください。"
 msgid "Could not get your IP."
 msgstr "IPアドレスを取得できませんでした。"
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "reCAPTCHAチェックをパスしてください (2)。"
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "このユーザー名のアカウントは存在しません。Discordで登録した場合は、Discordでログインをお試しください。"
 
-msgid "Could not verify reCAPTCHA."
-msgstr "reCAPTCHAを検証できませんでした。"
-
-msgid "Account with this username does not exist."
-msgstr "このユーザー名のアカウントは存在しないよ。"
-
-msgid "Account with this email does not exist."
-msgstr "このメールアドレスのアカウントは存在しません。"
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "このメールアドレスのアカウントは存在しません。Discordで登録した場合は、Discordでログインをお試しください。"
 
 msgid "Invalid password."
 msgstr "無効なパスワードです。"
 
 msgid "Email should be longer than 5 characters."
 msgstr "メールアドレスは5文字より長くする必要があります。"
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "reCAPTCHAチェックをパスしてください (2)。"
+
+msgid "Could not verify reCAPTCHA."
+msgstr "reCAPTCHAを検証できませんでした。"
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "パスワードが長すぎます (最大72バイト)。"
@@ -3500,6 +3512,9 @@ msgstr "壮大な戦車バトルを体験しよう。今すぐダウンロード
 
 msgid "Play Now"
 msgstr "今すぐプレイ"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "自分の好みに合わせたFor Youフィードを手に入れるには、ログインするか登録してね！"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "少額寄付で3日間VIPをゲット"

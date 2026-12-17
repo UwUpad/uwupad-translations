@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: es <LL@li.org>\n"
@@ -1061,12 +1061,6 @@ msgstr "Buscar país..."
 msgid "Failed to load sounds."
 msgstr "Error al cargar sonidos."
 
-msgid "Authentication Required"
-msgstr "Autenticación requerida"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "Inicia sesión o regístrate para obtener un feed personalizado para ti, basado en tus gustos."
-
 msgid "Trending"
 msgstr "Tendencias"
 
@@ -1159,6 +1153,9 @@ msgstr "Iniciar sesión"
 
 msgid "OR"
 msgstr "O"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "¿Te registraste con Discord? Inicia sesión con un clic usando Discord abajo."
 
 msgid "Continue with Discord"
 msgstr "Continuar con Discord"
@@ -1856,6 +1853,15 @@ msgstr "Cancelar"
 msgid "Upload a Sound"
 msgstr "Subir un sonido"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "Inicia sesión con Discord en un clic o entra en tu cuenta para publicar sonido."
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Войти"
+msgstr "Entrar"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Desafío de Creador: VIP gratis"
 
@@ -1877,8 +1883,8 @@ msgstr "Arrastra y suelta el archivo de audio aquí o haz clic para seleccionar"
 msgid "Import from URL"
 msgstr "Importar desde URL"
 
-msgid "Supports only audio files"
-msgstr "Solo archivos de audio"
+msgid "Supports audio files"
+msgstr "Admite archivos de audio."
 
 msgid "Max file size:"
 msgstr "Tamaño máx:"
@@ -2371,9 +2377,6 @@ msgstr "Términos de uso"
 
 msgid "Links"
 msgstr "Enlaces"
-
-msgid "Discord"
-msgstr "Discord"
 
 msgid "Translations"
 msgstr "Traducciones"
@@ -2879,6 +2882,9 @@ msgstr "Buscar listas de reproducción..."
 msgid "No playlists found"
 msgstr "No hay listas de reproducción"
 
+msgid "Authentication Required"
+msgstr "Autenticación requerida"
+
 msgid "Register"
 msgstr "Regístrate"
 
@@ -3151,6 +3157,9 @@ msgstr "Máximo 16 caracteres."
 msgid "Username already exists."
 msgstr "El usuario ya existe."
 
+msgid "Email already exists."
+msgstr "El email ya existe."
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "Bio muy larga (máx 250)."
 
@@ -3159,6 +3168,9 @@ msgstr "No permitas etiquetas HTML en la bio."
 
 msgid "Invalid image."
 msgstr "Imagen inválida."
+
+msgid "Username or email already exists."
+msgstr "El nombre de usuario o el email ya existe."
 
 msgid "Profile updated successfully"
 msgstr "Perfil actualizado"
@@ -3199,23 +3211,23 @@ msgstr "Por favor, pasa la verificación de seguridad."
 msgid "Could not get your IP."
 msgstr "Sin IP."
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "Pasa el reCAPTCHA (2)."
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "La cuenta con este nombre de usuario no existe. Si te registraste con Discord, inicia sesión con Discord."
 
-msgid "Could not verify reCAPTCHA."
-msgstr "Error reCAPTCHA."
-
-msgid "Account with this username does not exist."
-msgstr "La cuenta con este nombre de usuario no existe."
-
-msgid "Account with this email does not exist."
-msgstr "Cuenta no existe."
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "La cuenta con este email no existe. Si te registraste con Discord, inicia sesión con Discord."
 
 msgid "Invalid password."
 msgstr "Contraseña inválida."
 
 msgid "Email should be longer than 5 characters."
 msgstr "Email mín 5 car."
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "Pasa el reCAPTCHA (2)."
+
+msgid "Could not verify reCAPTCHA."
+msgstr "Error reCAPTCHA."
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "La contraseña es demasiado larga (máximo 72 bytes)."
@@ -3493,6 +3505,9 @@ msgstr "Vive batallas épicas de tanques. ¡Descárgalo ya y obtén un tanque gr
 
 msgid "Play Now"
 msgstr "Juega ahora"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "Inicia sesión o regístrate para obtener un feed personalizado para ti, basado en tus gustos."
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Dona una pequeña cantidad para 3 días de VIP"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -1068,12 +1068,6 @@ msgstr "جستجوی کشور..."
 msgid "Failed to load sounds."
 msgstr "بارگذاری صداها ناموفق بود."
 
-msgid "Authentication Required"
-msgstr "احراز هویت لازم است"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "وارد شو یا ثبت‌نام کن تا فید For You شخصی‌شده بر اساس سلیقه‌ت رو بهت بده."
-
 msgid "Trending"
 msgstr "ترند"
 
@@ -1166,6 +1160,9 @@ msgstr "ورود"
 
 msgid "OR"
 msgstr "یا"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "از طریق دیسکورد ثبت‌نام کرده‌ید؟ با یک کلیک از طریق دیسکورد در پایین وارد شوید."
 
 msgid "Continue with Discord"
 msgstr "ادامه با Discord"
@@ -1863,6 +1860,15 @@ msgstr "لغو"
 msgid "Upload a Sound"
 msgstr "آپلود صدا"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "با یک کلیک از طریق دیسکورد وارد شوید یا برای انتشار صدا در حساب کاربری خود وارد شوید."
+
+msgid "Discord"
+msgstr "دیسکورد"
+
+msgid "Войти"
+msgstr "ورود"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "چالش سازندگان: VIP رایگان"
 
@@ -1884,8 +1890,8 @@ msgstr "فایل صوتی را اینجا بکشید و رها کنید یا ب�
 msgid "Import from URL"
 msgstr "وارد کردن از URL"
 
-msgid "Supports only audio files"
-msgstr "فقط فایل‌های صوتی پشتیبانی می‌شوند."
+msgid "Supports audio files"
+msgstr "پشتیبانی از فایل‌های صوتی"
 
 msgid "Max file size:"
 msgstr "حداکثر اندازه فایل:"
@@ -2378,9 +2384,6 @@ msgstr "شرایط استفاده"
 
 msgid "Links"
 msgstr "لینک‌ها"
-
-msgid "Discord"
-msgstr "دیسکورد"
 
 msgid "Translations"
 msgstr "ترجمه‌ها"
@@ -2886,6 +2889,9 @@ msgstr "جستجو در فهرست‌های پخش..."
 msgid "No playlists found"
 msgstr "هیچ فهرست پخش یافت نشد"
 
+msgid "Authentication Required"
+msgstr "احراز هویت لازم است"
+
 msgid "Register"
 msgstr "ثبت نام"
 
@@ -3158,6 +3164,9 @@ msgstr "نام کاربری باید کمتر از ۱۶ کاراکتر باشد.
 msgid "Username already exists."
 msgstr "نام کاربری قبلاً وجود داشته است."
 
+msgid "Email already exists."
+msgstr "ایمیل قبلاً وجود دارد."
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "بیو خیلی طولانیه. حداکثر 250 کاراکتر."
 
@@ -3166,6 +3175,9 @@ msgstr "HTML تگ‌ها در بیو مجاز نیستند."
 
 msgid "Invalid image."
 msgstr "تصویر نامعتبر است."
+
+msgid "Username or email already exists."
+msgstr "نام کاربری یا ایمیل قبلاً وجود دارد."
 
 msgid "Profile updated successfully"
 msgstr "پروفایل با موفقیت به‌روز شد"
@@ -3206,23 +3218,23 @@ msgstr "لطفاً بررسی امنیتی را انجام دهید."
 msgid "Could not get your IP."
 msgstr "نمی‌توان IP شما را دریافت کرد."
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "لطفاً بررسی reCAPTCHA را انجام دهید (۲)."
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "حسابی با این نام کاربری وجود ندارد. اگر از طریق دیسکورد ثبت‌نام کرده‌ید، سعی کنید با دیسکورد وارد شوید."
 
-msgid "Could not verify reCAPTCHA."
-msgstr "نمی‌توان reCAPTCHA را تأیید کرد."
-
-msgid "Account with this username does not exist."
-msgstr "حساب با این نام کاربری وجود ندارد."
-
-msgid "Account with this email does not exist."
-msgstr "حسابی با این ایمیل وجود ندارد."
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "حسابی با این ایمیل وجود ندارد. اگر از طریق دیسکورد ثبت‌نام کرده‌ید، سعی کنید با دیسکورد وارد شوید."
 
 msgid "Invalid password."
 msgstr "رمز عبور نامعتبر است."
 
 msgid "Email should be longer than 5 characters."
 msgstr "ایمیل باید بیشتر از ۵ کاراکتر باشد."
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "لطفاً بررسی reCAPTCHA را انجام دهید (۲)."
+
+msgid "Could not verify reCAPTCHA."
+msgstr "نمی‌توان reCAPTCHA را تأیید کرد."
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "رمز عبور خیلی طولانی است (حداکثر 72 بایت)."
@@ -3500,6 +3512,9 @@ msgstr "در نبردهای تانکی حماسی شرکت کنید. هم‌اک
 
 msgid "Play Now"
 msgstr "اکنون بازی کن"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "وارد شو یا ثبت‌نام کن تا فید For You شخصی‌شده بر اساس سلیقه‌ت رو بهت بده."
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "برای دریافت ۳ روز VIP، مبلغ کوچکی اهدا کنید."

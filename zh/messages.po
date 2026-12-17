@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -1061,12 +1061,6 @@ msgstr "搜索国家..."
 msgid "Failed to load sounds."
 msgstr "加载声音失败。"
 
-msgid "Authentication Required"
-msgstr "需要身份验证"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "登录或注册，基于你的口味为你定制专属的 For You 信息流。"
-
 msgid "Trending"
 msgstr "热门"
 
@@ -1159,6 +1153,9 @@ msgstr "登录"
 
 msgid "OR"
 msgstr "或"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "通过 Discord 注册？点击下方 Discord 一键登录。"
 
 msgid "Continue with Discord"
 msgstr "使用 Discord 继续"
@@ -1856,6 +1853,15 @@ msgstr "取消"
 msgid "Upload a Sound"
 msgstr "上传声音"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "通过 Discord 一键登录，或登录账号以发布声音。"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Войти"
+msgstr "登录"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "创作者挑战：免费 VIP"
 
@@ -1877,8 +1883,8 @@ msgstr "这里拖放音频文件或点击选择"
 msgid "Import from URL"
 msgstr "从 URL 导入"
 
-msgid "Supports only audio files"
-msgstr "仅支持音频文件"
+msgid "Supports audio files"
+msgstr "支持音频文件"
 
 msgid "Max file size:"
 msgstr "最大文件限制："
@@ -2371,9 +2377,6 @@ msgstr "使用条款"
 
 msgid "Links"
 msgstr "链接"
-
-msgid "Discord"
-msgstr "Discord"
 
 msgid "Translations"
 msgstr "翻译"
@@ -2879,6 +2882,9 @@ msgstr "搜索播放列表..."
 msgid "No playlists found"
 msgstr "没有找到播放列表"
 
+msgid "Authentication Required"
+msgstr "需要身份验证"
+
 msgid "Register"
 msgstr "注册"
 
@@ -3151,6 +3157,9 @@ msgstr "用户名应短于 16 个字符。"
 msgid "Username already exists."
 msgstr "用户名已存在。"
 
+msgid "Email already exists."
+msgstr "邮箱已存在。"
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "个人简介过长。上限 250 个字符。"
 
@@ -3159,6 +3168,9 @@ msgstr "个人简介中不允许使用 HTML 标签。"
 
 msgid "Invalid image."
 msgstr "无效图片。"
+
+msgid "Username or email already exists."
+msgstr "用户名或邮箱已存在。"
 
 msgid "Profile updated successfully"
 msgstr "个人资料更新成功"
@@ -3199,23 +3211,23 @@ msgstr "请通过安全检查。"
 msgid "Could not get your IP."
 msgstr "无法获取你的 IP。"
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "请通过 reCAPTCHA 验证 (2)。"
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "该用户名的账号不存在。如果您通过 Discord 注册，请尝试使用 Discord 登录。"
 
-msgid "Could not verify reCAPTCHA."
-msgstr "无法验证 reCAPTCHA。"
-
-msgid "Account with this username does not exist."
-msgstr "使用此用户名的账户不存在。"
-
-msgid "Account with this email does not exist."
-msgstr "使用该电子邮箱的账号不存在。"
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "该邮箱的账号不存在。如果您通过 Discord 注册，请尝试使用 Discord 登录。"
 
 msgid "Invalid password."
 msgstr "无效密码。"
 
 msgid "Email should be longer than 5 characters."
 msgstr "电子邮件应长于 5 个字符。"
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "请通过 reCAPTCHA 验证 (2)。"
+
+msgid "Could not verify reCAPTCHA."
+msgstr "无法验证 reCAPTCHA。"
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "密码过长（最大 72 字节）。"
@@ -3493,6 +3505,9 @@ msgstr "体验史诗级坦克对战。现在就下载，送你一辆免费坦克
 
 msgid "Play Now"
 msgstr "现在就开玩"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "登录或注册，基于你的口味为你定制专属的 For You 信息流。"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "捐赠少量金额即可获得 3 天 VIP"

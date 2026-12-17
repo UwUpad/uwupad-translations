@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:40+0200\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -1068,12 +1068,6 @@ msgstr "Szukaj kraju..."
 msgid "Failed to load sounds."
 msgstr "Nie udało się załadować dźwięków."
 
-msgid "Authentication Required"
-msgstr "Wymagane uwierzytelnienie"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "Zaloguj się lub zarejestruj, aby uzyskać spersonalizowany feed For You dopasowany do Twoich upodobań."
-
 msgid "Trending"
 msgstr "Na topie"
 
@@ -1166,6 +1160,9 @@ msgstr "Zaloguj się"
 
 msgid "OR"
 msgstr "LUB"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "Zarejestrowałeś się przez Discord? Zaloguj się jednym kliknięciem Discorda poniżej."
 
 msgid "Continue with Discord"
 msgstr "Kontynuuj z Discord"
@@ -1863,6 +1860,15 @@ msgstr "Anuluj"
 msgid "Upload a Sound"
 msgstr "Prześlij dźwięk"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "Zaloguj się przez Discord w 1 kliknięciu lub zaloguj się na konto, by opublikować dźwięk"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Войти"
+msgstr "Zaloguj się"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Wyzwanie twórcy: Darmowy VIP"
 
@@ -1884,8 +1890,8 @@ msgstr "Przeciągnij i upuść plik audio tutaj lub kliknij, aby wybrać"
 msgid "Import from URL"
 msgstr "Importuj z adresu URL"
 
-msgid "Supports only audio files"
-msgstr "Obsługuje wyłącznie pliki audio"
+msgid "Supports audio files"
+msgstr "Obsługuje pliki audio"
 
 msgid "Max file size:"
 msgstr "Maksymalny rozmiar pliku:"
@@ -2378,9 +2384,6 @@ msgstr "Warunki użytkowania"
 
 msgid "Links"
 msgstr "Linki"
-
-msgid "Discord"
-msgstr "Discord"
 
 msgid "Translations"
 msgstr "Tłumaczenia"
@@ -2886,6 +2889,9 @@ msgstr "Wyszukaj playlisty..."
 msgid "No playlists found"
 msgstr "Nie znaleziono żadnych playlist."
 
+msgid "Authentication Required"
+msgstr "Wymagane uwierzytelnienie"
+
 msgid "Register"
 msgstr "Zarejestruj się"
 
@@ -3158,6 +3164,9 @@ msgstr "Nazwa użytkownika powinna być krótsza niż 16 znaków."
 msgid "Username already exists."
 msgstr "Nazwa użytkownika już istnieje."
 
+msgid "Email already exists."
+msgstr "Ten email już istnieje."
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "Bio jest zbyt długie. Maksymalnie 250 znaków."
 
@@ -3166,6 +3175,9 @@ msgstr "Tagi HTML nie są dozwolone w bio."
 
 msgid "Invalid image."
 msgstr "Nieprawidłowy obraz."
+
+msgid "Username or email already exists."
+msgstr "Nazwa użytkownika lub email już istnieje."
 
 msgid "Profile updated successfully"
 msgstr "Profil zaktualizowany pomyślnie"
@@ -3206,23 +3218,23 @@ msgstr "Proszę przejść weryfikację bezpieczeństwa."
 msgid "Could not get your IP."
 msgstr "Nie można pobrać Twojego adresu IP."
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "Proszę przejść weryfikację reCAPTCHA (2)."
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "Konto z tą nazwą użytkownika nie istnieje. Jeśli zarejestrowałeś się przez Discord, spróbuj zalogować się przez Discord."
 
-msgid "Could not verify reCAPTCHA."
-msgstr "Nie można zweryfikować reCAPTCHA."
-
-msgid "Account with this username does not exist."
-msgstr "Konto o tej nazwie użytkownika nie istnieje."
-
-msgid "Account with this email does not exist."
-msgstr "Konto z tym adresem e-mail nie istnieje."
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "Konto z tym emailem nie istnieje. Jeśli zarejestrowałeś się przez Discord, spróbuj zalogować się przez Discord."
 
 msgid "Invalid password."
 msgstr "Nieprawidłowe hasło."
 
 msgid "Email should be longer than 5 characters."
 msgstr "Adres e-mail powinien być dłuższy niż 5 znaków."
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "Proszę przejść weryfikację reCAPTCHA (2)."
+
+msgid "Could not verify reCAPTCHA."
+msgstr "Nie można zweryfikować reCAPTCHA."
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "Hasło jest za długie (maksymalnie 72 bajty)."
@@ -3500,6 +3512,9 @@ msgstr "Przeżyj epickie bitwy czołgów. Pobierz teraz i zdobądź darmowy czo�
 
 msgid "Play Now"
 msgstr "Zagraj teraz"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "Zaloguj się lub zarejestruj, aby uzyskać spersonalizowany feed For You dopasowany do Twoich upodobań."
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Wesprzyj drobną kwotą i zdobądź 3 dni VIP"

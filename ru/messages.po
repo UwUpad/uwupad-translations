@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: ru <LL@li.org>\n"
@@ -1061,12 +1061,6 @@ msgstr "Поиск страны..."
 msgid "Failed to load sounds."
 msgstr "Не удалось загрузить звуки."
 
-msgid "Authentication Required"
-msgstr "Требуется аутентификация"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "Войдите или зарегистрируйтесь, чтобы получить персонализированную ленту For You по твоему вкусу."
-
 msgid "Trending"
 msgstr "В тренде"
 
@@ -1159,6 +1153,9 @@ msgstr "Войти"
 
 msgid "OR"
 msgstr "ИЛИ"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "Регистрировался через Discord? Входи в один клик через Discord ниже."
 
 msgid "Continue with Discord"
 msgstr "Продолжить с Discord"
@@ -1856,6 +1853,15 @@ msgstr "Отмена"
 msgid "Upload a Sound"
 msgstr "Загрузить звук"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+
+msgid "Discord"
+msgstr "Дискорд"
+
+msgid "Войти"
+msgstr "Войти"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Квест для создателей: Бесплатный VIP"
 
@@ -1877,8 +1883,8 @@ msgstr "Перетащи аудиофайл сюда или кликни, что
 msgid "Import from URL"
 msgstr "Импорт из URL"
 
-msgid "Supports only audio files"
-msgstr "Поддерживаются только аудиофайлы"
+msgid "Supports audio files"
+msgstr "Поддерживает аудиофайлы"
 
 msgid "Max file size:"
 msgstr "Максимальный размер файла:"
@@ -2371,9 +2377,6 @@ msgstr "Условия использования"
 
 msgid "Links"
 msgstr "Ссылки"
-
-msgid "Discord"
-msgstr "Дискорд"
 
 msgid "Translations"
 msgstr "Переводы"
@@ -2879,6 +2882,9 @@ msgstr "Поиск плейлистов..."
 msgid "No playlists found"
 msgstr "Плейлисты не найдены"
 
+msgid "Authentication Required"
+msgstr "Требуется аутентификация"
+
 msgid "Register"
 msgstr "Зарегистрироваться"
 
@@ -3151,6 +3157,9 @@ msgstr "Имя пользователя должно быть короче 16 с
 msgid "Username already exists."
 msgstr "Имя пользователя уже существует."
 
+msgid "Email already exists."
+msgstr "Этот email уже занят."
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "Биография слишком длинная. Макс. 250 символов."
 
@@ -3159,6 +3168,9 @@ msgstr "HTML-теги в био запрещены."
 
 msgid "Invalid image."
 msgstr "Неверное изображение."
+
+msgid "Username or email already exists."
+msgstr "Этот ник или email уже занят."
 
 msgid "Profile updated successfully"
 msgstr "Профиль успешно обновлен"
@@ -3199,23 +3211,23 @@ msgstr "Пройди проверку."
 msgid "Could not get your IP."
 msgstr "Не удалось получить ваш IP."
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "Пожалуйста, пройдите проверку reCAPTCHA (2)."
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "Аккаунт с таким ником не найден. Если ты регистрировался через Discord, попробуй войти через Discord."
 
-msgid "Could not verify reCAPTCHA."
-msgstr "Не удалось проверить reCAPTCHA."
-
-msgid "Account with this username does not exist."
-msgstr "Аккаунт с этим никнеймом не существует."
-
-msgid "Account with this email does not exist."
-msgstr "Аккаунт с этим email не существует."
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "Аккаунт с таким email не найден. Если ты регистрировался через Discord, попробуй войти через Discord."
 
 msgid "Invalid password."
 msgstr "Неверный пароль."
 
 msgid "Email should be longer than 5 characters."
 msgstr "Email должен быть длиннее 5 символов."
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "Пожалуйста, пройдите проверку reCAPTCHA (2)."
+
+msgid "Could not verify reCAPTCHA."
+msgstr "Не удалось проверить reCAPTCHA."
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "Пароль слишком длинный (максимум 72 bytes)."
@@ -3493,6 +3505,9 @@ msgstr "Испытай эпичные танковые сражения. Ска�
 
 msgid "Play Now"
 msgstr "Играть сейчас"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "Войдите или зарегистрируйтесь, чтобы получить персонализированную ленту For You по твоему вкусу."
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Пожертвуй небольшую сумму, чтобы получить 3 дня VIP"

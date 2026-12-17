@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1060,12 +1060,6 @@ msgstr ""
 msgid "Failed to load sounds."
 msgstr ""
 
-msgid "Authentication Required"
-msgstr ""
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr ""
-
 msgid "Trending"
 msgstr ""
 
@@ -1157,6 +1151,9 @@ msgid "Log In"
 msgstr ""
 
 msgid "OR"
+msgstr ""
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr ""
 
 msgid "Continue with Discord"
@@ -1855,6 +1852,15 @@ msgstr ""
 msgid "Upload a Sound"
 msgstr ""
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr ""
+
+msgid "Discord"
+msgstr ""
+
+msgid "Войти"
+msgstr ""
+
 msgid "Creator Challenge: Free VIP"
 msgstr ""
 
@@ -1876,7 +1882,7 @@ msgstr ""
 msgid "Import from URL"
 msgstr ""
 
-msgid "Supports only audio files"
+msgid "Supports audio files"
 msgstr ""
 
 msgid "Max file size:"
@@ -2369,9 +2375,6 @@ msgid "Terms of use"
 msgstr ""
 
 msgid "Links"
-msgstr ""
-
-msgid "Discord"
 msgstr ""
 
 msgid "Translations"
@@ -2878,6 +2881,9 @@ msgstr ""
 msgid "No playlists found"
 msgstr ""
 
+msgid "Authentication Required"
+msgstr ""
+
 msgid "Register"
 msgstr ""
 
@@ -3150,6 +3156,9 @@ msgstr ""
 msgid "Username already exists."
 msgstr ""
 
+msgid "Email already exists."
+msgstr ""
+
 msgid "Bio is too long. Max 250 characters."
 msgstr ""
 
@@ -3157,6 +3166,9 @@ msgid "HTML tags are not allowed in bio."
 msgstr ""
 
 msgid "Invalid image."
+msgstr ""
+
+msgid "Username or email already exists."
 msgstr ""
 
 msgid "Profile updated successfully"
@@ -3198,22 +3210,22 @@ msgstr ""
 msgid "Could not get your IP."
 msgstr ""
 
-msgid "Please pass reCAPTCHA check (2)."
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
 msgstr ""
 
-msgid "Could not verify reCAPTCHA."
-msgstr ""
-
-msgid "Account with this username does not exist."
-msgstr ""
-
-msgid "Account with this email does not exist."
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
 msgstr ""
 
 msgid "Invalid password."
 msgstr ""
 
 msgid "Email should be longer than 5 characters."
+msgstr ""
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr ""
+
+msgid "Could not verify reCAPTCHA."
 msgstr ""
 
 msgid "Password is too long (maximum 72 bytes)."
@@ -3491,6 +3503,9 @@ msgid "Experience epic tank battles. Download now and get a free tank!"
 msgstr ""
 
 msgid "Play Now"
+msgstr ""
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr ""
 
 msgid "Donate small amount to get 3 days VIP"

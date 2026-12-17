@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 01:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -1065,12 +1065,6 @@ msgstr "Елді іздеу..."
 msgid "Failed to load sounds."
 msgstr "Дыбыстарды жүктеу мүмкін болмады."
 
-msgid "Authentication Required"
-msgstr "Кіру қажет"
-
-msgid "Log in or register to get a personalized For You feed based on your taste."
-msgstr "로그인하거나 회원가입해서 네 취향에 맞춘 나만의 For You 피드를 받아봐!"
-
 msgid "Trending"
 msgstr "Трендтер"
 
@@ -1163,6 +1157,9 @@ msgstr "Кіру"
 
 msgid "OR"
 msgstr "НЕМЕСЕ"
+
+msgid "Registered via Discord? Sign in with one click using Discord below."
+msgstr "Discord арқылы толықталды? Төмен Discord арқылы бір қалапта кіріңіз."
 
 msgid "Continue with Discord"
 msgstr "Discord арқылы жалғастыру"
@@ -1860,6 +1857,15 @@ msgstr "Бас тарту"
 msgid "Upload a Sound"
 msgstr "Дыбыс жүктеу"
 
+msgid "Войдите через Discord в 1 клик или войдите в аккаунт, чтобы опубликовать звук"
+msgstr "Discord арқылы 1 кликте кіріңіз немесе аккаунтқа кіріңіз, үнді жарықтау үчүн"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Войти"
+msgstr "Кіріңіз"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Құрастырушылар шақыруы: Тегін VIP"
 
@@ -1881,8 +1887,8 @@ msgstr "Аудиофайлды осында сүйреп апарыңыз нем
 msgid "Import from URL"
 msgstr "URL-дан импорттау"
 
-msgid "Supports only audio files"
-msgstr "Тек аудио файлдарын қолдайды"
+msgid "Supports audio files"
+msgstr "Аудио файлдарды қамсыз етеді"
 
 msgid "Max file size:"
 msgstr "Файлдың максималды өлшемі:"
@@ -2375,9 +2381,6 @@ msgstr "Пайдалану шарттары"
 
 msgid "Links"
 msgstr "Сілтемелер"
-
-msgid "Discord"
-msgstr "Discord"
 
 msgid "Translations"
 msgstr "Аудармалар"
@@ -2883,6 +2886,9 @@ msgstr "Плейлисттерді іздеу..."
 msgid "No playlists found"
 msgstr "Плейлисттер табылмады"
 
+msgid "Authentication Required"
+msgstr "Кіру қажет"
+
 msgid "Register"
 msgstr "Тіркелу"
 
@@ -3155,6 +3161,9 @@ msgstr "Пайдаланушы аты 16 таңбадан қысқа болуы 
 msgid "Username already exists."
 msgstr "Пайдаланушы аты қазірдің өзінде бар."
 
+msgid "Email already exists."
+msgstr "Бұл email адресі орналып тұр."
+
 msgid "Bio is too long. Max 250 characters."
 msgstr "Биография тым ұзақ. Максимум 250 таңба."
 
@@ -3163,6 +3172,9 @@ msgstr "HTML tags біога рұқсат етілмейді."
 
 msgid "Invalid image."
 msgstr "Жарамсыз сурет."
+
+msgid "Username or email already exists."
+msgstr "Бұл username немесе email орналып тұр."
 
 msgid "Profile updated successfully"
 msgstr "Профиль сәтті жаңартылды"
@@ -3203,23 +3215,23 @@ msgstr "Қауіпсіздік тексеруін өткізіңіз."
 msgid "Could not get your IP."
 msgstr "Сіздің IP-ді алу мүмкін болмады."
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "reCAPTCHA тексеруінен өтіңіз (2)."
+msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "Бұл username бірлікте аккаунт жоқ. Егер сіз Discord арқылы толықталдыға, Discord арқылы кіргіңізгі туле."
 
-msgid "Could not verify reCAPTCHA."
-msgstr "reCAPTCHA-ны тексеру мүмкін болмады."
-
-msgid "Account with this username does not exist."
-msgstr "Осы пайдаланушы атындағы есептік жазба жоқ."
-
-msgid "Account with this email does not exist."
-msgstr "Бұл электрондық поштамен аккаунт жоқ."
+msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
+msgstr "Бұл email бірлікте аккаунт жоқ. Егер сіз Discord арқылы толықталдыға, Discord арқылы кіргіңізгі туле."
 
 msgid "Invalid password."
 msgstr "Жарамсыз құпия сөз."
 
 msgid "Email should be longer than 5 characters."
 msgstr "Электрондық пошта 5 таңбадан ұзағырақ болуы керек."
+
+msgid "Please pass reCAPTCHA check (2)."
+msgstr "reCAPTCHA тексеруінен өтіңіз (2)."
+
+msgid "Could not verify reCAPTCHA."
+msgstr "reCAPTCHA-ны тексеру мүмкін болмады."
 
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "Пароль тым ұзын (максималды 72 байт)."
@@ -3497,6 +3509,9 @@ msgstr "Эпикалық танк шайқуларын сезініп көрің
 
 msgid "Play Now"
 msgstr "Қазір ойна"
+
+msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr "로그인하거나 회원가입해서 네 취향에 맞춘 나만의 For You 피드를 받아봐!"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "3 күндік VIP алу үшін аз ғана қайырымдылық жасаңыз."
