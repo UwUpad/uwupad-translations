@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-16 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: de\n"
 "Language-Team: de <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -3154,6 +3154,9 @@ msgstr "Nutzername existiert bereits."
 msgid "Bio is too long. Max 250 characters."
 msgstr "Bio ist zu lang (max. 250 Zeichen)."
 
+msgid "HTML tags are not allowed in bio."
+msgstr "HTML-Tags sind in der Bio nicht erlaubt."
+
 msgid "Invalid image."
 msgstr "Ungültiges Bild."
 
@@ -3579,4 +3582,3 @@ msgstr "Ein Administrator hat deinen Kommentar zu [entity] entfernt."
 
 msgid "Anonymous"
 msgstr "Anonym"
-

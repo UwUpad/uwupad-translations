@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-16 00:00+0000\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -3161,6 +3161,9 @@ msgstr "نام کاربری قبلاً وجود داشته است."
 msgid "Bio is too long. Max 250 characters."
 msgstr "بیو خیلی طولانیه. حداکثر 250 کاراکتر."
 
+msgid "HTML tags are not allowed in bio."
+msgstr "HTML تگ‌ها در بیو مجاز نیستند."
+
 msgid "Invalid image."
 msgstr "تصویر نامعتبر است."
 
@@ -3586,4 +3589,3 @@ msgstr "یکی از مدیران نظر شما را در [entity] حذف کرد.
 
 msgid "Anonymous"
 msgstr "ناشناس"
-
