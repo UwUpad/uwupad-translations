@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1879,16 +1879,13 @@ msgstr ""
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr ""
 
-msgid "Unlimited with VIP (from 75★)"
+msgid "Unlimited with VIP (from 35★)"
 msgstr ""
 
 msgid "Import"
 msgstr ""
 
 msgid "VIP Feature"
-msgstr ""
-
-msgid "Get VIP — from 75★"
 msgstr ""
 
 msgid "Drop file here"
@@ -2131,7 +2128,7 @@ msgstr ""
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr ""
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
 msgstr ""
 
 msgid "Import error ("
@@ -2146,7 +2143,7 @@ msgstr ""
 msgid "Import failed:"
 msgstr ""
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
 msgstr ""
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
@@ -3687,13 +3684,7 @@ msgstr ""
 msgid "Could not get your IP."
 msgstr ""
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr ""
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr ""
-
-msgid "Invalid password."
+msgid "Invalid username or password."
 msgstr ""
 
 msgid "Email should be longer than 5 characters."

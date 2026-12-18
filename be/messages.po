@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: be\n"
 "Language-Team: be <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: be\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1884,17 +1884,14 @@ msgstr "VIP: Бясконцавы імпарт TikTok і URL"
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr "Бясплатна: 2 імпарты TikTok/URL у дзень •"
 
-msgid "Unlimited with VIP (from 75★)"
-msgstr "Бясконцава з VIP (ад 75★)"
+msgid "Unlimited with VIP (from 35★)"
+msgstr "Безліміт з VIP (ад 35★)"
 
 msgid "Import"
 msgstr "Імпарт"
 
 msgid "VIP Feature"
 msgstr "Функцыя VIP"
-
-msgid "Get VIP — from 75★"
-msgstr "Атрымаць VIP — ад 75★"
 
 msgid "Drop file here"
 msgstr "Перацягніце файл сюды"
@@ -2136,8 +2133,8 @@ msgstr "Калі ласка, увядзіце URL."
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr "Досягнуты дзённы ліміт імпарту TikTok / URL"
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr "Ты выкарыстоўваў свае 2 бясплатныя імпарты TikTok/URL на сёння. Абнові да VIP (ад 75★) для бясконцавых імпартаў!"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
+msgstr "Ты выкарыстаў свае 2 бясплатныя імпарты з TikTok/URL на сёння. Пераходзь на VIP (ад 35★) для безліміту!"
 
 msgid "Import error ("
 msgstr "Памылка імпарту ("
@@ -2151,8 +2148,8 @@ msgstr "Імпартаванне:"
 msgid "Import failed:"
 msgstr "Памылка імпарту:"
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr "Абнові да VIP (ад 75★), каб адключыць гэтую функцыю."
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
+msgstr "Пераходзь на VIP (ад 35★), каб адкрыць гэтую функцыю."
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API не падтрымліваецца. Немагчыма выкарыстоўваць аўдыё ўтыліты."
@@ -3692,14 +3689,8 @@ msgstr "Калі ласка, прайдзі праверку бяспекі."
 msgid "Could not get your IP."
 msgstr "Не атрымалася атрымаць ваш IP."
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "Аккаунту з таким імям карыстальніка не існуюе. Калі рэгістраваліся через Discord, спробуй увайсці через Discord."
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "Аккаунту з таким email не існуюе. Калі рэгістраваліся через Discord, спробуй увайсці через Discord."
-
-msgid "Invalid password."
-msgstr "Несапраўдны пароль."
+msgid "Invalid username or password."
+msgstr "Няправільны карыстальнік або пароль."
 
 msgid "Email should be longer than 5 characters."
 msgstr "Email павінен быць даўжэй за 5 сімвалаў."
@@ -4087,4 +4078,3 @@ msgstr "Адміністратар выдаліў ваш каментарый д
 
 msgid "Anonymous"
 msgstr "Ананімны"
-

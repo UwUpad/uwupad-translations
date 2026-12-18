@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1884,17 +1884,14 @@ msgstr "VIP: Шексіз TikTok және URL импорттары"
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr "Тегін: күніне 2 TikTok/URL импорты •"
 
-msgid "Unlimited with VIP (from 75★)"
-msgstr "VIP арқылы шексіз (75★-дан бастап)"
+msgid "Unlimited with VIP (from 35★)"
+msgstr "VIP-пен шексіз (35★-ден бастап)"
 
 msgid "Import"
 msgstr "Импорттау"
 
 msgid "VIP Feature"
 msgstr "VIP мүмкіндігі"
-
-msgid "Get VIP — from 75★"
-msgstr "VIP алу — 75★-дан бастап"
 
 msgid "Drop file here"
 msgstr "Файлды осы жерге тастаңыз"
@@ -2136,8 +2133,8 @@ msgstr "URL мекенжайын енгізіңіз."
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr "Күнделікті TikTok / URL импорт шегіне жеттіңіз"
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr "Бүгінгі тегін 2 TikTok/URL импортыңызды пайдаланып қойдыңыз. Шексіз импорт үшін VIP-ке жаңартыңыз (75★-дан бастап)!"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
+msgstr "Бүгінгі 2 тегін TikTok/URL импортты пайдаландыңыз. Шексіз импорт үшін VIP-қа ауысыңыз (35★-ден бастап)!"
 
 msgid "Import error ("
 msgstr "Импорт қатесі ("
@@ -2151,8 +2148,8 @@ msgstr "Импорттау:"
 msgid "Import failed:"
 msgstr "Импорт қатесі:"
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr "Бұл мүмкіндікті ашу үшін VIP-ке жаңартыңыз (75★-дан бастап)."
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
+msgstr "Осы функцияны ашу үшін VIP-қа көтеріліңіз (35★-тан бастап)."
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API қолдау көрсетілмейді. Аудио утилиттерді қолдану мүмкін емес."
@@ -3692,14 +3689,8 @@ msgstr "Қауіпсіздік тексеруін өткізіңіз."
 msgid "Could not get your IP."
 msgstr "Сіздің IP-ді алу мүмкін болмады."
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "Бұл username бірлікте аккаунт жоқ. Егер сіз Discord арқылы толықталдыға, Discord арқылы кіргіңізгі туле."
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "Бұл email бірлікте аккаунт жоқ. Егер сіз Discord арқылы толықталдыға, Discord арқылы кіргіңізгі туле."
-
-msgid "Invalid password."
-msgstr "Жарамсыз құпия сөз."
+msgid "Invalid username or password."
+msgstr "Пайдаланушы аты немесе құпия сөз қате."
 
 msgid "Email should be longer than 5 characters."
 msgstr "Электрондық пошта 5 таңбадан ұзағырақ болуы керек."
@@ -4087,4 +4078,3 @@ msgstr "Әкімші сіздің [entity]-ге қалдырған пікірі�
 
 msgid "Anonymous"
 msgstr "Аноним"
-

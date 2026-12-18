@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1887,17 +1887,14 @@ msgstr "VIP: TikTokとURLのインポート無制限"
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr "無料: 1日2回までTikTok/URLインポート •"
 
-msgid "Unlimited with VIP (from 75★)"
-msgstr "VIPで無制限 (75★から)"
+msgid "Unlimited with VIP (from 35★)"
+msgstr "VIPなら無制限 (35★〜)"
 
 msgid "Import"
 msgstr "インポート"
 
 msgid "VIP Feature"
 msgstr "VIP機能"
-
-msgid "Get VIP — from 75★"
-msgstr "VIPを取得 — 75★から"
 
 msgid "Drop file here"
 msgstr "ここにファイルをドロップ"
@@ -2139,8 +2136,8 @@ msgstr "URLを入力してください。"
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr "1日のTikTok / URLインポート上限に達しました"
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr "本日の無料TikTok/URLインポート2回を使い切りました。VIP (75★から) にアップグレードして無制限にインポートしましょう！"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
+msgstr ""
 
 msgid "Import error ("
 msgstr "インポートエラー（"
@@ -2154,8 +2151,8 @@ msgstr "インポート中："
 msgid "Import failed:"
 msgstr "インポートに失敗しました："
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr "この機能を使うにはVIP (75★から) にアップグレードしてください。"
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
+msgstr "VIPにアップグレード（35★〜）して、この機能を利用しましょう。"
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio APIはサポートされていません。音声ツールは使えません。"
@@ -3695,14 +3692,8 @@ msgstr "セキュリティチェックを完了してください。"
 msgid "Could not get your IP."
 msgstr "IPアドレスを取得できませんでした。"
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "このユーザー名のアカウントは存在しません。Discordで登録した場合は、Discordでログインをお試しください。"
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "このメールアドレスのアカウントは存在しません。Discordで登録した場合は、Discordでログインをお試しください。"
-
-msgid "Invalid password."
-msgstr "無効なパスワードです。"
+msgid "Invalid username or password."
+msgstr "ユーザー名またはパスワードが正しくありません。"
 
 msgid "Email should be longer than 5 characters."
 msgstr "メールアドレスは5文字より長くする必要があります。"
@@ -4090,4 +4081,3 @@ msgstr "管理者が [entity] に対するあなたのコメントを削除し�
 
 msgid "Anonymous"
 msgstr "匿名"
-

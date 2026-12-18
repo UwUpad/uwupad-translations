@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1880,17 +1880,14 @@ msgstr "VIP: 无限 TikTok & URL 导入"
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr "免费: 每日 2 次 TikTok/URL 导入 •"
 
-msgid "Unlimited with VIP (from 75★)"
-msgstr "VIP 无限 (从 75★)"
+msgid "Unlimited with VIP (from 35★)"
+msgstr "VIP 会员无限使用 (35★ 起)"
 
 msgid "Import"
 msgstr "导入"
 
 msgid "VIP Feature"
 msgstr "VIP 功能"
-
-msgid "Get VIP — from 75★"
-msgstr "获取 VIP — 从 75★"
 
 msgid "Drop file here"
 msgstr "拖放文件到此处"
@@ -2132,8 +2129,8 @@ msgstr "请输入 URL。"
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr "每日 TikTok / URL 导入次数已达上限"
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr "您今日已使用 2 次免费 TikTok/URL 导入。升级 VIP (从 75★) 即可无限导入！"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
+msgstr "您今日的 2 次 TikTok/URL 免费导入额度已用完。升级至 VIP (35★ 起) 即可享受无限导入！"
 
 msgid "Import error ("
 msgstr "导入错误 ("
@@ -2147,8 +2144,8 @@ msgstr "正在导入："
 msgid "Import failed:"
 msgstr "导入失败："
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr "升级 VIP (从 75★) 即可解锁此功能。"
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
+msgstr "升级至 VIP (35★ 起) 以解锁此功能。"
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "不支持 Web Audio API。无法使用音频工具。"
@@ -3688,14 +3685,8 @@ msgstr "请通过安全检查。"
 msgid "Could not get your IP."
 msgstr "无法获取你的 IP。"
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "该用户名的账号不存在。如果您通过 Discord 注册，请尝试使用 Discord 登录。"
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "该邮箱的账号不存在。如果您通过 Discord 注册，请尝试使用 Discord 登录。"
-
-msgid "Invalid password."
-msgstr "无效密码。"
+msgid "Invalid username or password."
+msgstr "用户名或密码错误。"
 
 msgid "Email should be longer than 5 characters."
 msgstr "电子邮件应长于 5 个字符。"
@@ -4083,4 +4074,3 @@ msgstr "管理员移除了你在 [entity] 下的评论。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

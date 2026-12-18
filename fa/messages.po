@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1887,17 +1887,14 @@ msgstr "VIP: وارد کردن نامحدود TikTok و URL"
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr "رایگان: روزانه 2 ایمپورت TikTok/URL •"
 
-msgid "Unlimited with VIP (from 75★)"
-msgstr "نامحدود با VIP (از 75★)"
+msgid "Unlimited with VIP (from 35★)"
+msgstr "نامحدود با VIP (از ۳۵★)"
 
 msgid "Import"
 msgstr "وارد کردن"
 
 msgid "VIP Feature"
 msgstr "ویژگی VIP"
-
-msgid "Get VIP — from 75★"
-msgstr "دریافت VIP — از 75★"
 
 msgid "Drop file here"
 msgstr "فایل را اینجا رها کنید"
@@ -2139,8 +2136,8 @@ msgstr "لطفاً یک URL وارد کنید."
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr "سقف روزانه ایمپورت TikTok / URL تکمیل شد"
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr "2 ایمپورت رایگان TikTok/URL امروزتان را استفاده کردید. برای ایمپورت نامحدود به VIP ارتقا دهید (از 75★)!"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
+msgstr "شما از ۲ مورد وارد کردن رایگان TikTok/URL برای امروز استفاده کردید. برای وارد کردن نامحدود، به VIP ارتقا دهید (از ۳۵★)!"
 
 msgid "Import error ("
 msgstr "خطای ایمپورت ("
@@ -2154,8 +2151,8 @@ msgstr "در حال ایمپورت:"
 msgid "Import failed:"
 msgstr "ایمپورت ناموفق بود:"
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr "برای دسترسی به این ویژگی به VIP ارتقا دهید (از 75★)."
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
+msgstr "برای باز کردن این قابلیت، به VIP ارتقا دهید (از ۳۵★)."
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API پشتیبانی نمی‌شود. نمی‌توان از ابزارهای صوتی استفاده کرد."
@@ -3695,14 +3692,8 @@ msgstr "لطفاً بررسی امنیتی را انجام دهید."
 msgid "Could not get your IP."
 msgstr "نمی‌توان IP شما را دریافت کرد."
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "حسابی با این نام کاربری وجود ندارد. اگر از طریق دیسکورد ثبت‌نام کرده‌ید، سعی کنید با دیسکورد وارد شوید."
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "حسابی با این ایمیل وجود ندارد. اگر از طریق دیسکورد ثبت‌نام کرده‌ید، سعی کنید با دیسکورد وارد شوید."
-
-msgid "Invalid password."
-msgstr "رمز عبور نامعتبر است."
+msgid "Invalid username or password."
+msgstr "نام کاربری یا رمز عبور اشتباه است."
 
 msgid "Email should be longer than 5 characters."
 msgstr "ایمیل باید بیشتر از ۵ کاراکتر باشد."
@@ -4090,4 +4081,3 @@ msgstr "یکی از مدیران نظر شما را در [entity] حذف کرد.
 
 msgid "Anonymous"
 msgstr "ناشناس"
-

@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 06:00+0000\n"
+"POT-Creation-Date: 2026-12-18 13:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: fr\n"
 "Language-Team: fr <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1880,17 +1880,14 @@ msgstr "VIP : imports TikTok et URL illimités"
 msgid "Free: 2 TikTok/URL imports per day •"
 msgstr "Gratuit : 2 imports TikTok/URL par jour •"
 
-msgid "Unlimited with VIP (from 75★)"
-msgstr "Illimité avec VIP (à partir de 75★)"
+msgid "Unlimited with VIP (from 35★)"
+msgstr "Illimité avec VIP (dès 35★)"
 
 msgid "Import"
 msgstr "Importer"
 
 msgid "VIP Feature"
 msgstr "Fonctionnalité VIP"
-
-msgid "Get VIP — from 75★"
-msgstr "Obtenir VIP — à partir de 75★"
 
 msgid "Drop file here"
 msgstr "Déposez le fichier ici"
@@ -2132,8 +2129,8 @@ msgstr "Veuillez entrer une URL."
 msgid "Daily TikTok / URL Import Limit Reached"
 msgstr "Limite quotidienne d'imports TikTok / URL atteinte"
 
-msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 75★) for unlimited imports!"
-msgstr "Vous avez utilisé vos 2 imports TikTok/URL gratuits aujourd'hui. Passez à VIP (à partir de 75★) pour des imports illimités !"
+msgid "You used your 2 free TikTok/URL imports for today. Upgrade to VIP (from 35★) for unlimited imports!"
+msgstr "Tu as utilisé tes 2 imports TikTok/URL gratuits pour aujourd'hui. Passe au VIP (dès 35★) pour des imports illimités !"
 
 msgid "Import error ("
 msgstr "Erreur d'importation ("
@@ -2147,8 +2144,8 @@ msgstr "Importation :"
 msgid "Import failed:"
 msgstr "Échec de l'import :"
 
-msgid "Upgrade to VIP (from 75★) to unlock this feature."
-msgstr "Passez à VIP (à partir de 75★) pour débloquer cette fonctionnalité."
+msgid "Upgrade to VIP (from 35★) to unlock this feature."
+msgstr "Passe au VIP (dès 35★) pour débloquer cette fonctionnalité."
 
 msgid "Web Audio API not supported. Cannot use audio utilities."
 msgstr "Web Audio API non supportée."
@@ -3688,14 +3685,8 @@ msgstr "Veuillez passer le contrôle de sécurité."
 msgid "Could not get your IP."
 msgstr "Impossible d'obtenir l'IP."
 
-msgid "Account with this username does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "Aucun compte avec ce nom d'utilisateur n'existe. Si tu t'es inscrit via Discord, essaie de te connecter avec Discord."
-
-msgid "Account with this email does not exist. If you registered via Discord, try logging in with Discord."
-msgstr "Aucun compte avec cet e-mail n'existe. Si tu t'es inscrit via Discord, essaie de te connecter avec Discord."
-
-msgid "Invalid password."
-msgstr "Mot de passe invalide."
+msgid "Invalid username or password."
+msgstr "Nom d'utilisateur ou mot de passe invalide."
 
 msgid "Email should be longer than 5 characters."
 msgstr "E-mail trop court."
@@ -4083,4 +4074,3 @@ msgstr "Un admin a supprimé votre commentaire sur [entity]."
 
 msgid "Anonymous"
 msgstr "Anonyme"
-
