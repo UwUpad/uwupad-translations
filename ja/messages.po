@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 02:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1639,8 +1639,29 @@ msgstr "このIDのサウンドが見つかりません。入力データを確�
 msgid "Download"
 msgstr "ダウンロード"
 
+msgid "Versions"
+msgstr "バージョン"
+
 msgid "Edit sound"
 msgstr "サウンドを編集"
+
+msgid "Versions & trimmed clips"
+msgstr "バージョンとトリミング済みクリップ"
+
+msgid "Open all"
+msgstr "すべて開く"
+
+msgid "Shortest"
+msgstr "最短"
+
+msgid "Longest"
+msgstr "最長"
+
+msgid "Search versions..."
+msgstr "バージョンを検索..."
+
+msgid "Load more"
+msgstr "さらに読み込む"
 
 msgid "Add a comment..."
 msgstr "コメントを追加..."
@@ -3230,12 +3251,6 @@ msgstr "無効なパスワードです。"
 msgid "Email should be longer than 5 characters."
 msgstr "メールアドレスは5文字より長くする必要があります。"
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "reCAPTCHAチェックをパスしてください (2)。"
-
-msgid "Could not verify reCAPTCHA."
-msgstr "reCAPTCHAを検証できませんでした。"
-
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "パスワードが長すぎます (最大72バイト)。"
 
@@ -3537,6 +3552,9 @@ msgstr "月額VIPサブスクリプションを入手"
 msgid "Unlocks all packs, playlists and removes ads."
 msgstr "すべてのパックとプレイリストを解放して、広告を非表示にします。"
 
+msgid "milestone"
+msgstr "マイルストーン"
+
 msgid "Style is too long."
 msgstr "スタイルが長すぎるぞ。"
 
@@ -3604,4 +3622,3 @@ msgstr "管理者が [entity] に対するあなたのコメントを削除し�
 
 msgid "Anonymous"
 msgstr "匿名"
-

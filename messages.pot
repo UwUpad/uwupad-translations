@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 02:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1631,7 +1631,28 @@ msgstr ""
 msgid "Download"
 msgstr ""
 
+msgid "Versions"
+msgstr ""
+
 msgid "Edit sound"
+msgstr ""
+
+msgid "Versions & trimmed clips"
+msgstr ""
+
+msgid "Open all"
+msgstr ""
+
+msgid "Shortest"
+msgstr ""
+
+msgid "Longest"
+msgstr ""
+
+msgid "Search versions..."
+msgstr ""
+
+msgid "Load more"
 msgstr ""
 
 msgid "Add a comment..."
@@ -3222,12 +3243,6 @@ msgstr ""
 msgid "Email should be longer than 5 characters."
 msgstr ""
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr ""
-
-msgid "Could not verify reCAPTCHA."
-msgstr ""
-
 msgid "Password is too long (maximum 72 bytes)."
 msgstr ""
 
@@ -3527,6 +3542,9 @@ msgid "Get Monthly VIP Subscription"
 msgstr ""
 
 msgid "Unlocks all packs, playlists and removes ads."
+msgstr ""
+
+msgid "milestone"
 msgstr ""
 
 msgid "Style is too long."

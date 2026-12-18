@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 02:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: es\n"
 "Language-Team: es <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1632,8 +1632,29 @@ msgstr "No hay sonido con ese ID. Revisa los datos."
 msgid "Download"
 msgstr "Descargar"
 
+msgid "Versions"
+msgstr "Versiones"
+
 msgid "Edit sound"
 msgstr "Editar sonido"
+
+msgid "Versions & trimmed clips"
+msgstr "Versiones y clips recortados"
+
+msgid "Open all"
+msgstr "Abrir todo"
+
+msgid "Shortest"
+msgstr "Más corto"
+
+msgid "Longest"
+msgstr "Más largo"
+
+msgid "Search versions..."
+msgstr "Buscar versiones..."
+
+msgid "Load more"
+msgstr "Cargar más"
 
 msgid "Add a comment..."
 msgstr "Añadir un comentario..."
@@ -3223,12 +3244,6 @@ msgstr "Contraseña inválida."
 msgid "Email should be longer than 5 characters."
 msgstr "Email mín 5 car."
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "Pasa el reCAPTCHA (2)."
-
-msgid "Could not verify reCAPTCHA."
-msgstr "Error reCAPTCHA."
-
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "La contraseña es demasiado larga (máximo 72 bytes)."
 
@@ -3530,6 +3545,9 @@ msgstr "Obtener suscripción VIP mensual"
 msgid "Unlocks all packs, playlists and removes ads."
 msgstr "Desbloquea todos los packs, listas y quita anuncios."
 
+msgid "milestone"
+msgstr "Hito"
+
 msgid "Style is too long."
 msgstr "Estilo muy largo."
 
@@ -3597,4 +3615,3 @@ msgstr "Admin eliminó tu comentario en [entity]."
 
 msgid "Anonymous"
 msgstr "Anónimo"
-

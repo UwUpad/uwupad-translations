@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-17 02:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1632,8 +1632,29 @@ msgstr "未找到该 ID 的声音。请检查输入的数据。"
 msgid "Download"
 msgstr "下载"
 
+msgid "Versions"
+msgstr "版本"
+
 msgid "Edit sound"
 msgstr "编辑声音"
+
+msgid "Versions & trimmed clips"
+msgstr "版本与裁剪片段"
+
+msgid "Open all"
+msgstr "全部展开"
+
+msgid "Shortest"
+msgstr "最短"
+
+msgid "Longest"
+msgstr "最长"
+
+msgid "Search versions..."
+msgstr "搜索版本..."
+
+msgid "Load more"
+msgstr "加载更多"
 
 msgid "Add a comment..."
 msgstr "添加评论..."
@@ -3223,12 +3244,6 @@ msgstr "无效密码。"
 msgid "Email should be longer than 5 characters."
 msgstr "电子邮件应长于 5 个字符。"
 
-msgid "Please pass reCAPTCHA check (2)."
-msgstr "请通过 reCAPTCHA 验证 (2)。"
-
-msgid "Could not verify reCAPTCHA."
-msgstr "无法验证 reCAPTCHA。"
-
 msgid "Password is too long (maximum 72 bytes)."
 msgstr "密码过长（最大 72 字节）。"
 
@@ -3530,6 +3545,9 @@ msgstr "获取月度 VIP 订阅"
 msgid "Unlocks all packs, playlists and removes ads."
 msgstr "解锁所有资源包、播放列表并移除广告。"
 
+msgid "milestone"
+msgstr "里程碑"
+
 msgid "Style is too long."
 msgstr "样式内容过长。"
 
@@ -3597,4 +3615,3 @@ msgstr "管理员移除了你在 [entity] 下的评论。"
 
 msgid "Anonymous"
 msgstr "匿名"
-
