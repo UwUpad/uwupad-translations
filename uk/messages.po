@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 04:00+0000\n"
+"POT-Creation-Date: 2026-12-18 05:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: uk <LL@li.org>\n"
@@ -2079,7 +2079,7 @@ msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive to
 msgstr "Треба обрізати звук? Наш вбудований інструмент доступний лише для VIP."
 
 msgid "You can upload this sound under a different title. Copies stay out of recommendations."
-msgstr ""
+msgstr "Ти можеш завантажити цей звук під іншою назвою. Копії не потраплятимуть у рекомендації."
 
 msgid "You can upload this version. It will be linked to the matching sound."
 msgstr "Ти можеш завантажити цю версію. Вона буде прив'язана до відповідного звуку."
