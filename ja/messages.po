@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -936,14 +936,14 @@ msgstr "為替レート"
 msgid "Small help"
 msgstr "小さな手助け"
 
-msgid "Coffee treat ☕"
-msgstr "コーヒー一杯のご褒美 ☕"
+msgid "Coffee treat"
+msgstr "コーヒー一杯分"
 
 msgid "Server costs"
 msgstr "サーバー費用"
 
-msgid "Big support 💖"
-msgstr "大きなサポート 💖"
+msgid "Big support"
+msgstr "全力サポート"
 
 msgid "Or enter custom amount"
 msgstr "任意の金額を入力"
@@ -1050,6 +1050,12 @@ msgstr "今日"
 msgid "Global"
 msgstr "グローバル"
 
+msgid "More"
+msgstr "もっと見る"
+
+msgid "Search country..."
+msgstr "国を検索..."
+
 msgid "Lang Filter: ON"
 msgstr "言語フィルター: オン"
 
@@ -1058,12 +1064,6 @@ msgstr "言語フィルター: オフ"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "コンテンツの言語フィルターを切り替えます。サウンドが少なすぎる場合はオフにしてね。"
-
-msgid "More"
-msgstr "もっと見る"
-
-msgid "Search country..."
-msgstr "国を検索..."
 
 msgid "Failed to load sounds."
 msgstr "サウンドの読み込みに失敗しました。"
@@ -2001,6 +2001,15 @@ msgstr "タグ。各タグは最大"
 msgid "characters."
 msgstr "文字。"
 
+msgid "Category"
+msgstr "カテゴリー"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "ビデオ編集にはエフェクトタグが必要です。最大15秒まで。Memeおよびmusicタグは除外されます。"
+
 msgid "Description (Optional)"
 msgstr "説明（任意）"
 
@@ -2162,9 +2171,6 @@ msgstr "トリミング操作がキャンセルされました。"
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "カバー画像が大きすぎます（最大2MB）。"
-
-msgid "This is a VIP-exclusive feature."
-msgstr "これはVIP専用機能です。"
 
 msgid "sounds recommended"
 msgstr "おすすめのサウンド"
@@ -2543,9 +2549,6 @@ msgstr "サウンドをリクエスト"
 
 msgid "Give Feedback"
 msgstr "フィードバック"
-
-msgid "Information"
-msgstr "情報"
 
 msgid "Contacts"
 msgstr "連絡先"
@@ -3135,8 +3138,11 @@ msgstr "長い順"
 msgid "Clean first"
 msgstr "クリーンな音を優先"
 
+msgid "Max Duration"
+msgstr "最大再生時間"
+
 msgid "max s"
-msgstr ""
+msgstr "秒"
 
 msgid "Not loud"
 msgstr "音量が大きくない"
@@ -3152,6 +3158,9 @@ msgstr "すべての場所で過激な表現/罵倒音を非表示にする"
 
 msgid "No Explicit"
 msgstr "過激な表現なし"
+
+msgid "Toggle BETA personalization"
+msgstr "ベータパーソナライズを切り替える"
 
 msgid "Auto-play sound preview on hover"
 msgstr "ホバー時にサウンドを自動再生"
@@ -3171,8 +3180,11 @@ msgstr "URLからサウンドをインポート (TikTok, 音声)"
 msgid "Import URL"
 msgstr "URLインポート"
 
-msgid "Toggle BETA personalization"
-msgstr "ベータパーソナライズを切り替える"
+msgid "🚫 No Explicit"
+msgstr "🚫 露骨な表現禁止"
+
+msgid "✕ Reset"
+msgstr "✕ リセット"
 
 msgid "My Library"
 msgstr "マイライブラリ"
@@ -3963,8 +3975,17 @@ msgstr "壮大な戦車バトルを体験しよう。今すぐダウンロード
 msgid "Play Now"
 msgstr "今すぐプレイ"
 
+msgid "Coffee treat ☕"
+msgstr "コーヒー一杯のご褒美 ☕"
+
+msgid "Big support 💖"
+msgstr "大きなサポート 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "自分の好みに合わせたFor Youフィードを手に入れるには、ログインするか登録してね！"
+
+msgid "Information"
+msgstr "情報"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "少額寄付で3日間VIPをゲット"

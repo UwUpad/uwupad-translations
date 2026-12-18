@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: uk <LL@li.org>\n"
@@ -929,14 +929,14 @@ msgstr "Курс обміну"
 msgid "Small help"
 msgstr "Маленький хелп"
 
-msgid "Coffee treat ☕"
-msgstr "Кофе-брейк ☕"
+msgid "Coffee treat"
+msgstr "Кава для мене"
 
 msgid "Server costs"
 msgstr "Серверні витрати"
 
-msgid "Big support 💖"
-msgstr "Велика підтримка 💖"
+msgid "Big support"
+msgstr "Велика підтримка"
 
 msgid "Or enter custom amount"
 msgstr "Або введіть власну суму"
@@ -1043,6 +1043,12 @@ msgstr "Сьогодні"
 msgid "Global"
 msgstr "Глобальний"
 
+msgid "More"
+msgstr "Більше"
+
+msgid "Search country..."
+msgstr "Пошук країни..."
+
 msgid "Lang Filter: ON"
 msgstr "Мовний фільтр: Увімкнено"
 
@@ -1051,12 +1057,6 @@ msgstr "Мовний фільтр: Вимкнено"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Переключи мовний фільтр контенту. Вимкни, якщо звуків занадто мало."
-
-msgid "More"
-msgstr "Більше"
-
-msgid "Search country..."
-msgstr "Пошук країни..."
 
 msgid "Failed to load sounds."
 msgstr "Не вдалося завантажити звуки."
@@ -1994,6 +1994,15 @@ msgstr "тегів. Кожен тег до"
 msgid "characters."
 msgstr "символів."
 
+msgid "Category"
+msgstr "Категорія"
+
+msgid "Automatic"
+msgstr "Автоматично"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "Для монтажу відео потрібен тег ефекту та максимум 15 секунд. Теги мемів та музики не підходять."
+
 msgid "Description (Optional)"
 msgstr "Опис (опціонально)"
 
@@ -2155,9 +2164,6 @@ msgstr "Операцію обрізки скасовано."
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "Обкладинка занадто велика (макс. 2МБ)."
-
-msgid "This is a VIP-exclusive feature."
-msgstr "Це ексклюзивна функція VIP."
 
 msgid "sounds recommended"
 msgstr "звуків в рекомендаціях"
@@ -2536,9 +2542,6 @@ msgstr "Запросити звук"
 
 msgid "Give Feedback"
 msgstr "Залишити відгук"
-
-msgid "Information"
-msgstr "Інформація"
 
 msgid "Contacts"
 msgstr "Контакти"
@@ -3128,6 +3131,9 @@ msgstr "Довгі спочатку"
 msgid "Clean first"
 msgstr "Чисті спочатку"
 
+msgid "Max Duration"
+msgstr "Макс. тривалість"
+
 msgid "max s"
 msgstr "максимум s"
 
@@ -3145,6 +3151,9 @@ msgstr "Приховувати звуки з експліцитом/обсцен
 
 msgid "No Explicit"
 msgstr "Без експліциту"
+
+msgid "Toggle BETA personalization"
+msgstr "Ввімкнути BETA персоналізацію"
 
 msgid "Auto-play sound preview on hover"
 msgstr "Автовоспрощення звуку при наведенні"
@@ -3164,8 +3173,11 @@ msgstr "Імпортувати звук з URL (TikTok, аудіо)"
 msgid "Import URL"
 msgstr "Імпорт URL"
 
-msgid "Toggle BETA personalization"
-msgstr "Ввімкнути BETA персоналізацію"
+msgid "🚫 No Explicit"
+msgstr "🚫 Без мату"
+
+msgid "✕ Reset"
+msgstr "✕ Скинути"
 
 msgid "My Library"
 msgstr "Моя бібліотека"
@@ -3956,8 +3968,17 @@ msgstr "Відчуйте епічні танкові битви. Заванта�
 msgid "Play Now"
 msgstr "Грай зараз"
 
+msgid "Coffee treat ☕"
+msgstr "Кофе-брейк ☕"
+
+msgid "Big support 💖"
+msgstr "Велика підтримка 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "Увійди або зареєструйся, щоб отримати персоналізований фід For You за твоїми смаками."
+
+msgid "Information"
+msgstr "Інформація"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Пожертвуй невелику суму, щоб отримати 3 дні VIP"
@@ -4050,12 +4071,3 @@ msgstr "Адміністратор видалив ваш коментар до [
 
 msgid "Anonymous"
 msgstr "Анонім"
-
-msgid "Max Duration"
-msgstr "Макс. тривалість"
-
-msgid "🚫 No Explicit"
-msgstr "🚫 Без мату"
-
-msgid "✕ Reset"
-msgstr "✕ Скинути"

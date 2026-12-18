@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: be <LL@li.org>\n"
@@ -933,14 +933,14 @@ msgstr "Курс валюты"
 msgid "Small help"
 msgstr "Невялікая дапамога"
 
-msgid "Coffee treat ☕"
-msgstr "Кававы падарунак ☕"
+msgid "Coffee treat"
+msgstr "Кава з дэсертам"
 
 msgid "Server costs"
 msgstr "Выдаткі на серверы"
 
-msgid "Big support 💖"
-msgstr "Вялікая падтрымка 💖"
+msgid "Big support"
+msgstr "Вялікая падтрымка"
 
 msgid "Or enter custom amount"
 msgstr "Або ўвядзіце сваю суму"
@@ -1047,6 +1047,12 @@ msgstr "Сёння"
 msgid "Global"
 msgstr "Сусветны"
 
+msgid "More"
+msgstr "Больш"
+
+msgid "Search country..."
+msgstr "Пошук краіны..."
+
 msgid "Lang Filter: ON"
 msgstr "Фільтр мовы: Уключана"
 
@@ -1055,12 +1061,6 @@ msgstr "Фільтр мовы: Выключана"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Пераключы фільтр мовы кантэнту. Выключы, калі бачыш занадта мала гукаў."
-
-msgid "More"
-msgstr "Больш"
-
-msgid "Search country..."
-msgstr "Пошук краіны..."
 
 msgid "Failed to load sounds."
 msgstr "Не атрымалася загрузіць гукі."
@@ -1998,6 +1998,15 @@ msgstr "тэгаў. Кожны тэг да"
 msgid "characters."
 msgstr "сімвалаў."
 
+msgid "Category"
+msgstr "Катэгорыя"
+
+msgid "Automatic"
+msgstr "Аўтаматычна"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "Для відэамантажу патрэбны тэг эфекту і максімум 15 секунд. Тэгі meme і music не лічацца."
+
 msgid "Description (Optional)"
 msgstr "Апісанне (па жаданні)"
 
@@ -2159,9 +2168,6 @@ msgstr "Аперацыя абразання адменена."
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "Выява вокладкі занадта вялікая (макс 2 МБ)."
-
-msgid "This is a VIP-exclusive feature."
-msgstr "Гэта функцыя даступная толькі для VIP-карыстальнікаў."
 
 msgid "sounds recommended"
 msgstr "гукі рэкамендаваныя"
@@ -2540,9 +2546,6 @@ msgstr "Запытаць гук"
 
 msgid "Give Feedback"
 msgstr "Зьявіць адгук"
-
-msgid "Information"
-msgstr "Інфармацыя"
 
 msgid "Contacts"
 msgstr "Кантакты"
@@ -3132,6 +3135,9 @@ msgstr "Спочатку доўгія"
 msgid "Clean first"
 msgstr "Спочатку чыстыя"
 
+msgid "Max Duration"
+msgstr "Макс. працягласць"
+
 msgid "max s"
 msgstr "макс с"
 
@@ -3149,6 +3155,9 @@ msgstr "Хаваць нецензурныя гукі ўсюды"
 
 msgid "No Explicit"
 msgstr "Без нецензурнай"
+
+msgid "Toggle BETA personalization"
+msgstr "Пераключыць БЕТА персаналізацыю"
 
 msgid "Auto-play sound preview on hover"
 msgstr "Аўтавупрацоўка перадпросматра гуку пры наведзенні"
@@ -3168,8 +3177,11 @@ msgstr "Імпартаваць гук з URL (TikTok, аўдыё)"
 msgid "Import URL"
 msgstr "Імпорт URL"
 
-msgid "Toggle BETA personalization"
-msgstr "Пераключыць БЕТА персаналізацыю"
+msgid "🚫 No Explicit"
+msgstr "🚫 Без матэрыялу 18+"
+
+msgid "✕ Reset"
+msgstr "✕ Скінуць"
 
 msgid "My Library"
 msgstr "Мая бібліятэка"
@@ -3960,8 +3972,17 @@ msgstr "Спазнайце эпічныя танкавыя баі. Загруз�
 msgid "Play Now"
 msgstr "Гуляць зараз"
 
+msgid "Coffee treat ☕"
+msgstr "Кававы падарунак ☕"
+
+msgid "Big support 💖"
+msgstr "Вялікая падтрымка 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "Увайдзіце ў сістэму або зарэгіструйцеся, каб атрымаць персаналізаваную стужку «Для Вас» на аснове вашых упадабанняў."
+
+msgid "Information"
+msgstr "Інфармацыя"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Падарыце невялікую суму, каб атрымаць 3 дні VIP"

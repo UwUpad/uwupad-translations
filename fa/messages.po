@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -936,14 +936,14 @@ msgstr "نرخ ارز"
 msgid "Small help"
 msgstr "کمک کوچک"
 
-msgid "Coffee treat ☕"
-msgstr "هدیه قهوه ☕"
+msgid "Coffee treat"
+msgstr "یک قهوه مهمون کن"
 
 msgid "Server costs"
 msgstr "هزینه‌های سرور"
 
-msgid "Big support 💖"
-msgstr "حمایت بزرگ 💖"
+msgid "Big support"
+msgstr "حمایت بزرگ"
 
 msgid "Or enter custom amount"
 msgstr "یا مقدار دلخواه را وارد کنید"
@@ -1050,6 +1050,12 @@ msgstr "امروز"
 msgid "Global"
 msgstr "جهانی"
 
+msgid "More"
+msgstr "بیشتر"
+
+msgid "Search country..."
+msgstr "جستجوی کشور..."
+
 msgid "Lang Filter: ON"
 msgstr "فیلتر زبان: روشن"
 
@@ -1058,12 +1064,6 @@ msgstr "فیلتر زبان: خاموش"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "فیلتر زبان محتوا را روشن یا خاموش کن. اگر تعداد صداها خیلی کم شد، خاموشش کن."
-
-msgid "More"
-msgstr "بیشتر"
-
-msgid "Search country..."
-msgstr "جستجوی کشور..."
 
 msgid "Failed to load sounds."
 msgstr "بارگذاری صداها ناموفق بود."
@@ -2001,6 +2001,15 @@ msgstr "برچسب‌ها. هر برچسب تا"
 msgid "characters."
 msgstr "کاراکتر"
 
+msgid "Category"
+msgstr "دسته‌بندی"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "ویرایش ویدیو نیازمند تگ افکت و حداکثر ۱۵ ثانیه است. تگ‌های Meme و music شامل این مورد نمی‌شوند."
+
 msgid "Description (Optional)"
 msgstr "توضیحات (اختیاری)"
 
@@ -2162,9 +2171,6 @@ msgstr "عملیات برش لغو شد."
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "تصویر کاور خیلی بزرگ است (حداکثر 2 مگابایت)."
-
-msgid "This is a VIP-exclusive feature."
-msgstr "این ویژگی فقط برای کاربران VIP است."
 
 msgid "sounds recommended"
 msgstr "صداها پیشنهاد می‌شوند."
@@ -2543,9 +2549,6 @@ msgstr "درخواست صدا"
 
 msgid "Give Feedback"
 msgstr "ارسال بازخورد"
-
-msgid "Information"
-msgstr "اطلاعات"
 
 msgid "Contacts"
 msgstr "تماس با ما"
@@ -3135,8 +3138,11 @@ msgstr "طولانی‌ترین اول"
 msgid "Clean first"
 msgstr "پاک/بدون فحاشی اول"
 
+msgid "Max Duration"
+msgstr "حداکثر مدت زمان"
+
 msgid "max s"
-msgstr ""
+msgstr "ثانیه حداکثر"
 
 msgid "Not loud"
 msgstr "کم‌صدا"
@@ -3152,6 +3158,9 @@ msgstr "مخفی‌سازی صداهای رکیک/فحاشی در همه جا"
 
 msgid "No Explicit"
 msgstr "بدون محتوای رکیک"
+
+msgid "Toggle BETA personalization"
+msgstr "فعال/غیرفعال کردن شخصی‌سازی بتا"
 
 msgid "Auto-play sound preview on hover"
 msgstr "پخش خودکار پیش‌نمایش صدا هنگام نگه داشتن موس"
@@ -3171,8 +3180,11 @@ msgstr "وارد کردن صدا از URL (TikTok، فایل صوتی)"
 msgid "Import URL"
 msgstr "آدرس وارد کردن"
 
-msgid "Toggle BETA personalization"
-msgstr "فعال/غیرفعال کردن شخصی‌سازی بتا"
+msgid "🚫 No Explicit"
+msgstr "🚫 بدون محتوای نامناسب"
+
+msgid "✕ Reset"
+msgstr "✕ بازنشانی"
 
 msgid "My Library"
 msgstr "کتابخانه من"
@@ -3963,8 +3975,17 @@ msgstr "در نبردهای تانکی حماسی شرکت کنید. هم‌اک
 msgid "Play Now"
 msgstr "اکنون بازی کن"
 
+msgid "Coffee treat ☕"
+msgstr "هدیه قهوه ☕"
+
+msgid "Big support 💖"
+msgstr "حمایت بزرگ 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "وارد شو یا ثبت‌نام کن تا فید For You شخصی‌شده بر اساس سلیقه‌ت رو بهت بده."
+
+msgid "Information"
+msgstr "اطلاعات"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "برای دریافت ۳ روز VIP، مبلغ کوچکی اهدا کنید."

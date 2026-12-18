@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: de <LL@li.org>\n"
@@ -929,14 +929,14 @@ msgstr "Wechselkurs"
 msgid "Small help"
 msgstr "Kleine Hilfe"
 
-msgid "Coffee treat ☕"
-msgstr "Einen Kaffee spendieren ☕"
+msgid "Coffee treat"
+msgstr "Kaffee spendieren"
 
 msgid "Server costs"
 msgstr "Serverkosten decken"
 
-msgid "Big support 💖"
-msgstr "Große Unterstützung 💖"
+msgid "Big support"
+msgstr "Großer Support"
 
 msgid "Or enter custom amount"
 msgstr "Oder Wunschbetrag eingeben"
@@ -1043,6 +1043,12 @@ msgstr "Heute"
 msgid "Global"
 msgstr "Global"
 
+msgid "More"
+msgstr "Mehr"
+
+msgid "Search country..."
+msgstr "Land suchen..."
+
 msgid "Lang Filter: ON"
 msgstr "Sprachfilter: AN"
 
@@ -1051,12 +1057,6 @@ msgstr "Sprachfilter: AUS"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Schalte den Inhalts-Sprachfilter um. Deaktiviere ihn, wenn zu wenige Sounds angezeigt werden."
-
-msgid "More"
-msgstr "Mehr"
-
-msgid "Search country..."
-msgstr "Land suchen..."
 
 msgid "Failed to load sounds."
 msgstr "Sounds konnten nicht geladen werden."
@@ -1994,6 +1994,15 @@ msgstr "Tags hinzu. Jeder Tag bis"
 msgid "characters."
 msgstr "Zeichen."
 
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "Videobearbeitung benötigt einen Effekt-Tag und maximal 15 Sekunden. Meme- und Musik-Tags sind ausgeschlossen."
+
 msgid "Description (Optional)"
 msgstr "Beschreibung (Optional)"
 
@@ -2155,9 +2164,6 @@ msgstr "Vorgang abgebrochen."
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "Cover-Bild ist zu groß (max. 2MB)."
-
-msgid "This is a VIP-exclusive feature."
-msgstr "Dies ist ein exklusives VIP-Feature."
 
 msgid "sounds recommended"
 msgstr "empfohlene Sounds"
@@ -2536,9 +2542,6 @@ msgstr "Sound anfragen"
 
 msgid "Give Feedback"
 msgstr "Feedback geben"
-
-msgid "Information"
-msgstr "Informationen"
 
 msgid "Contacts"
 msgstr "Kontakte"
@@ -3128,6 +3131,9 @@ msgstr "Längste zuerst"
 msgid "Clean first"
 msgstr "Rein zuerst"
 
+msgid "Max Duration"
+msgstr "Max. Dauer"
+
 msgid "max s"
 msgstr "max s"
 
@@ -3145,6 +3151,9 @@ msgstr "Verstecke explizite und profane Sounds überall"
 
 msgid "No Explicit"
 msgstr "Keine expliziten Sounds"
+
+msgid "Toggle BETA personalization"
+msgstr "BETA-Personalisierung umschalten"
 
 msgid "Auto-play sound preview on hover"
 msgstr "Autoplay beim Hover"
@@ -3164,8 +3173,11 @@ msgstr "Sound aus einer URL importieren (TikTok, Audio)"
 msgid "Import URL"
 msgstr "Import-URL"
 
-msgid "Toggle BETA personalization"
-msgstr "BETA-Personalisierung umschalten"
+msgid "🚫 No Explicit"
+msgstr "🚫 Keine expliziten Inhalte"
+
+msgid "✕ Reset"
+msgstr "✕ Zurücksetzen"
 
 msgid "My Library"
 msgstr "Meine Bibliothek"
@@ -3956,8 +3968,17 @@ msgstr "Erlebe epische Panzerduelle. Jetzt herunterladen und einen kostenlosen P
 msgid "Play Now"
 msgstr "Jetzt spielen"
 
+msgid "Coffee treat ☕"
+msgstr "Einen Kaffee spendieren ☕"
+
+msgid "Big support 💖"
+msgstr "Große Unterstützung 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "Melde dich an oder registriere dich, um einen personalisierten Feed 'Für dich' zu bekommen, der auf deinem Geschmack basiert."
+
+msgid "Information"
+msgstr "Informationen"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Kleine Spende für 3 Tage VIP"

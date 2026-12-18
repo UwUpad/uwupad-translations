@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -933,14 +933,14 @@ msgstr "Алмасу бағамы"
 msgid "Small help"
 msgstr "Кішкене көмек"
 
-msgid "Coffee treat ☕"
-msgstr "Кофе сыйлығы ☕"
+msgid "Coffee treat"
+msgstr "Кофе ішу"
 
 msgid "Server costs"
 msgstr "Серверлердің шығындары"
 
-msgid "Big support 💖"
-msgstr "Үлкен қолдау 💖"
+msgid "Big support"
+msgstr "Үлкен қолдау"
 
 msgid "Or enter custom amount"
 msgstr "Немесе теңшелетін соманы енгізіңіз"
@@ -1047,6 +1047,12 @@ msgstr "Бүгін"
 msgid "Global"
 msgstr "Дүниежүзілік"
 
+msgid "More"
+msgstr "Тағы"
+
+msgid "Search country..."
+msgstr "Елді іздеу..."
+
 msgid "Lang Filter: ON"
 msgstr "Тіл фильтрі: қосулы"
 
@@ -1055,12 +1061,6 @@ msgstr "Тіл фильтрі: өшірілген"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Мазмұн тілін сүзгісін қосу/өшіру. Дыбыстар тым аз болса, оны өшіріңіз."
-
-msgid "More"
-msgstr "Тағы"
-
-msgid "Search country..."
-msgstr "Елді іздеу..."
 
 msgid "Failed to load sounds."
 msgstr "Дыбыстарды жүктеу мүмкін болмады."
@@ -1998,6 +1998,15 @@ msgstr "Тегтер. Әр тегтің максимумы"
 msgid "characters."
 msgstr "таңбаға дейін."
 
+msgid "Category"
+msgstr "Санат"
+
+msgid "Automatic"
+msgstr "Автоматты"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "Видео өңдеу үшін эффект тегі және максимум 15 секунд қажет. Meme және music тегтері есептелмейді."
+
 msgid "Description (Optional)"
 msgstr "Сипаттамасы (қажет емес)"
 
@@ -2159,9 +2168,6 @@ msgstr "Кесу операциясы тоқтатылды."
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "Cover суреті тым үлкен (макс 2MB)."
-
-msgid "This is a VIP-exclusive feature."
-msgstr "Бұл тек VIP-ке арналған мүмкіндік."
 
 msgid "sounds recommended"
 msgstr "ұсынылатын дыбыстар"
@@ -2540,9 +2546,6 @@ msgstr "Дыбыс сұрау"
 
 msgid "Give Feedback"
 msgstr "Күнім беру"
-
-msgid "Information"
-msgstr "Хабарлама"
 
 msgid "Contacts"
 msgstr "Байланыстар"
@@ -3132,6 +3135,9 @@ msgstr "Алдымен ұзындары"
 msgid "Clean first"
 msgstr "Алдымен тазалары"
 
+msgid "Max Duration"
+msgstr "Макс. ұзақтығы"
+
 msgid "max s"
 msgstr "max с"
 
@@ -3149,6 +3155,9 @@ msgstr "Әдепсіз/сөзбұзақы дыбыстарды барлық же
 
 msgid "No Explicit"
 msgstr "Әдепсіз контентсіз"
+
+msgid "Toggle BETA personalization"
+msgstr "BETA персонализациясын қосыңыз"
 
 msgid "Auto-play sound preview on hover"
 msgstr "Тінтуірді үстіне апару арқылы дыбысты автоматты түрде қосу"
@@ -3168,8 +3177,11 @@ msgstr "URL арқылы дыбыс импорттау (TikTok, аудио)"
 msgid "Import URL"
 msgstr "URL импорттау"
 
-msgid "Toggle BETA personalization"
-msgstr "BETA персонализациясын қосыңыз"
+msgid "🚫 No Explicit"
+msgstr "🚫 Тікелей мазмұнсыз"
+
+msgid "✕ Reset"
+msgstr "✕ Тазарту"
 
 msgid "My Library"
 msgstr "Менің кітапханам"
@@ -3960,8 +3972,17 @@ msgstr "Эпикалық танк шайқуларын сезініп көрің
 msgid "Play Now"
 msgstr "Қазір ойна"
 
+msgid "Coffee treat ☕"
+msgstr "Кофе сыйлығы ☕"
+
+msgid "Big support 💖"
+msgstr "Үлкен қолдау 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "로그인하거나 회원가입해서 네 취향에 맞춘 나만의 For You 피드를 받아봐!"
+
+msgid "Information"
+msgstr "Хабарлама"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "3 күндік VIP алу үшін аз ғана қайырымдылық жасаңыз."

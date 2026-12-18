@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -928,13 +928,13 @@ msgstr ""
 msgid "Small help"
 msgstr ""
 
-msgid "Coffee treat ☕"
+msgid "Coffee treat"
 msgstr ""
 
 msgid "Server costs"
 msgstr ""
 
-msgid "Big support 💖"
+msgid "Big support"
 msgstr ""
 
 msgid "Or enter custom amount"
@@ -1042,6 +1042,12 @@ msgstr ""
 msgid "Global"
 msgstr ""
 
+msgid "More"
+msgstr ""
+
+msgid "Search country..."
+msgstr ""
+
 msgid "Lang Filter: ON"
 msgstr ""
 
@@ -1049,12 +1055,6 @@ msgid "Lang Filter: OFF"
 msgstr ""
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
-msgstr ""
-
-msgid "More"
-msgstr ""
-
-msgid "Search country..."
 msgstr ""
 
 msgid "Failed to load sounds."
@@ -1993,6 +1993,15 @@ msgstr ""
 msgid "characters."
 msgstr ""
 
+msgid "Category"
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr ""
+
 msgid "Description (Optional)"
 msgstr ""
 
@@ -2153,9 +2162,6 @@ msgid "Trim operation cancelled."
 msgstr ""
 
 msgid "Cover image is too large (max 2MB)."
-msgstr ""
-
-msgid "This is a VIP-exclusive feature."
 msgstr ""
 
 msgid "sounds recommended"
@@ -2534,9 +2540,6 @@ msgid "Request a sound"
 msgstr ""
 
 msgid "Give Feedback"
-msgstr ""
-
-msgid "Information"
 msgstr ""
 
 msgid "Contacts"
@@ -3127,6 +3130,9 @@ msgstr ""
 msgid "Clean first"
 msgstr ""
 
+msgid "Max Duration"
+msgstr ""
+
 msgid "max s"
 msgstr ""
 
@@ -3143,6 +3149,9 @@ msgid "Hide explicit/profanity sounds everywhere"
 msgstr ""
 
 msgid "No Explicit"
+msgstr ""
+
+msgid "Toggle BETA personalization"
 msgstr ""
 
 msgid "Auto-play sound preview on hover"
@@ -3163,7 +3172,10 @@ msgstr ""
 msgid "Import URL"
 msgstr ""
 
-msgid "Toggle BETA personalization"
+msgid "🚫 No Explicit"
+msgstr ""
+
+msgid "✕ Reset"
 msgstr ""
 
 msgid "My Library"
@@ -3955,7 +3967,16 @@ msgstr ""
 msgid "Play Now"
 msgstr ""
 
+msgid "Coffee treat ☕"
+msgstr ""
+
+msgid "Big support 💖"
+msgstr ""
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
+msgstr ""
+
+msgid "Information"
 msgstr ""
 
 msgid "Donate small amount to get 3 days VIP"

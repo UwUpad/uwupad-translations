@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:39+0000\n"
+"POT-Creation-Date: 2026-12-18 03:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: ru <LL@li.org>\n"
@@ -929,14 +929,14 @@ msgstr "Курс обмена"
 msgid "Small help"
 msgstr "Небольшая помощь"
 
-msgid "Coffee treat ☕"
-msgstr "На кофе разработчику ☕"
+msgid "Coffee treat"
+msgstr "Кофе с собой"
 
 msgid "Server costs"
 msgstr "На оплату серверов"
 
-msgid "Big support 💖"
-msgstr "Щедрая поддержка 💖"
+msgid "Big support"
+msgstr "Жирная поддержка"
 
 msgid "Or enter custom amount"
 msgstr "Или введите свою сумму"
@@ -1043,6 +1043,12 @@ msgstr "Сегодня"
 msgid "Global"
 msgstr "Глобал"
 
+msgid "More"
+msgstr "Еще"
+
+msgid "Search country..."
+msgstr "Поиск страны..."
+
 msgid "Lang Filter: ON"
 msgstr "Фильтр языка: ВКЛ"
 
@@ -1051,12 +1057,6 @@ msgstr "Фильтр языка: ВЫКЛ"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Переключи фильтр языка контента. Отключи его, если видишь слишком мало звуков."
-
-msgid "More"
-msgstr "Еще"
-
-msgid "Search country..."
-msgstr "Поиск страны..."
 
 msgid "Failed to load sounds."
 msgstr "Не удалось загрузить звуки."
@@ -1994,6 +1994,15 @@ msgstr "тегов. Каждый тег до"
 msgid "characters."
 msgstr "символов."
 
+msgid "Category"
+msgstr "Категория"
+
+msgid "Automatic"
+msgstr "Определить автоматически"
+
+msgid "Video Editing requires an effect tag and a maximum of 15 seconds. Meme and music tags are excluded."
+msgstr "Для видеомонтажа нужен тег эффекта и звук до 15 секунд включительно. Теги мемов и музыки исключают звук из подборки."
+
 msgid "Description (Optional)"
 msgstr "Описание (Необязательно)"
 
@@ -2155,9 +2164,6 @@ msgstr "Операция обрезки отменена."
 
 msgid "Cover image is too large (max 2MB)."
 msgstr "Изображение обложки слишком большое (макс. 2МБ)."
-
-msgid "This is a VIP-exclusive feature."
-msgstr "Это функция только для VIP."
 
 msgid "sounds recommended"
 msgstr "рекомендуемых звуков"
@@ -2536,9 +2542,6 @@ msgstr "Запросить звук"
 
 msgid "Give Feedback"
 msgstr "Отправить фидбек"
-
-msgid "Information"
-msgstr "Информация"
 
 msgid "Contacts"
 msgstr "Контакты"
@@ -3081,7 +3084,7 @@ msgid "Memes"
 msgstr "Мемы"
 
 msgid "Gaming"
-msgstr "Гейминг"
+msgstr "Игры"
 
 msgid "Reactions"
 msgstr "Реакции"
@@ -3093,31 +3096,31 @@ msgid "Anime"
 msgstr "Аниме"
 
 msgid "Screams / Jump Scares"
-msgstr "Скрим / Врывы"
+msgstr "Крики / Скримеры"
 
 msgid "Dialogues / Quotes"
-msgstr "Диалоги / Цитаты"
+msgstr "Цитаты / Диалоги"
 
 msgid "Brainrot / Post-irony"
-msgstr "Брейнрот / Пост-ирония"
+msgstr "Брейнрот"
 
 msgid "Nature / Ambience"
-msgstr "Природа / Амбиенс"
+msgstr "Природа / Атмосфера"
 
 msgid "Horror / Mystery"
-msgstr "Ужасы / Мистика"
+msgstr "Хоррор"
 
 msgid "Retro 8-bit"
 msgstr "Ретро 8-bit"
 
 msgid "Weapons / Warfare"
-msgstr "Оружие / Война"
+msgstr "Оружие / Взрывы"
 
 msgid "Profanity / Aggression"
-msgstr "Нецензур / Агрессия"
+msgstr "Мат / Агрессия"
 
 msgid "Relevance"
-msgstr "Актуальность"
+msgstr "По релевантности"
 
 msgid "Shortest first"
 msgstr "Сначала короткие"
@@ -3126,13 +3129,16 @@ msgid "Longest first"
 msgstr "Сначала длинные"
 
 msgid "Clean first"
-msgstr "Сначала чистые"
+msgstr "Сначала без мата"
+
+msgid "Max Duration"
+msgstr "Макс. длительность"
 
 msgid "max s"
-msgstr "макс. с"
+msgstr "до сек"
 
 msgid "Not loud"
-msgstr "Не громко"
+msgstr "Не громкие"
 
 msgid "Very popular (100-500 downloads)"
 msgstr "Очень популярный (100-500 скачиваний)"
@@ -3141,31 +3147,37 @@ msgid "Extremely popular (>500 downloads)"
 msgstr "Чрезвычайно популярный (>500 скачиваний)"
 
 msgid "Hide explicit/profanity sounds everywhere"
-msgstr "Скрывать explícit везде"
+msgstr "Больше не показывать нецензурную брань (18+) везде на сайте"
 
 msgid "No Explicit"
-msgstr "Без explícita"
-
-msgid "Auto-play sound preview on hover"
-msgstr "Автовоспроигрывание превью на наведении"
-
-msgid "Hover to Play"
-msgstr "Наведение для воспроизведения"
-
-msgid "Download all sounds on this page as a .ZIP pack"
-msgstr "Скачать все звуки с этой страницы как .ZIP"
-
-msgid "Download Pack (.ZIP)"
-msgstr "Скачать Pack (.ZIP)"
-
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "Импорт звука из URL (TikTok, аудио)"
-
-msgid "Import URL"
-msgstr "Импорт по URL"
+msgstr "Без мата"
 
 msgid "Toggle BETA personalization"
 msgstr "Включить BETA персонализацию"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Автоматически воспроизводить звук при наведении курсора"
+
+msgid "Hover to Play"
+msgstr "Навести = играть"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "Скачать все звуки со страницы одним .ZIP архивом"
+
+msgid "Download Pack (.ZIP)"
+msgstr "Скачать паком (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Импорт звука по ссылке (TikTok, аудио)"
+
+msgid "Import URL"
+msgstr "Импорт URL"
+
+msgid "🚫 No Explicit"
+msgstr "🚫 Без мата"
+
+msgid "✕ Reset"
+msgstr "✕ Сбросить"
 
 msgid "My Library"
 msgstr "Моя библиотека"
@@ -3312,7 +3324,7 @@ msgid "Search playlists..."
 msgstr "Поиск плейлистов..."
 
 msgid "No playlists found"
-msgstr "Плейлисты не найдены"
+msgstr "Плейлистов пока нет"
 
 msgid "Authentication Required"
 msgstr "Требуется аутентификация"
@@ -3956,8 +3968,17 @@ msgstr "Испытай эпичные танковые сражения. Ска�
 msgid "Play Now"
 msgstr "Играть сейчас"
 
+msgid "Coffee treat ☕"
+msgstr "На кофе разработчику ☕"
+
+msgid "Big support 💖"
+msgstr "Щедрая поддержка 💖"
+
 msgid "Log in or register to get a personalized For You feed based on your taste."
 msgstr "Войдите или зарегистрируйтесь, чтобы получить персонализированную ленту For You по твоему вкусу."
+
+msgid "Information"
+msgstr "Информация"
 
 msgid "Donate small amount to get 3 days VIP"
 msgstr "Пожертвуй небольшую сумму, чтобы получить 3 дня VIP"
@@ -4051,11 +4072,14 @@ msgstr "Администратор удалил ваш комментарий н
 msgid "Anonymous"
 msgstr "Аноним"
 
-msgid "Max Duration"
-msgstr "Макс. длительность"
+msgid "Checking for matching sounds…"
+msgstr "Ищем совпадения…"
 
-msgid "🚫 No Explicit"
-msgstr "🚫 Без мата"
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "Этот звук уже есть. Его можно загрузить под другим названием. Копия не попадёт в рекомендации."
 
-msgid "✕ Reset"
-msgstr "✕ Сбросить"
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "Эту версию можно загрузить. Она появится среди похожих звуков."
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "Этот звук уже есть с таким названием. Укажите другое."
