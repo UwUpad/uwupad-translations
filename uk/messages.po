@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: uk <LL@li.org>\n"
@@ -1605,6 +1605,9 @@ msgstr "Цей користувач ще не залишав коментарі�
 msgid "Failed to load comments."
 msgstr "Не вдалося завантажити коментарі."
 
+msgid "No playlists found"
+msgstr "Плейлісти не знайдено"
+
 msgid "Remove from blacklist"
 msgstr "Видалити з чорного списку"
 
@@ -1964,6 +1967,9 @@ msgstr "Підтримує аудіофайли"
 msgid "Max file size:"
 msgstr "Макс. розмір:"
 
+msgid "Checking for matching sounds…"
+msgstr "Шукаємо схожі звуки…"
+
 msgid "Sound Quality Analysis"
 msgstr "Аналіз якості звуку"
 
@@ -1978,6 +1984,9 @@ msgstr "Тиша на початку:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "Приклад: \"Давай ще раз, Міша\" (Уникайте \"meme_funny_123\")"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "Аудіо з такою назвою вже існує. Обери іншу назву."
 
 msgid "rust, loud, funny"
 msgstr "раст, гучно, смішно"
@@ -2068,6 +2077,12 @@ msgstr "Інструменти звуку"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "Треба обрізати звук? Наш вбудований інструмент доступний лише для VIP."
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr ""
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "Ти можеш завантажити цю версію. Вона буде прив'язана до відповідного звуку."
 
 msgid "Remove tag:"
 msgstr "Видалити тег:"
@@ -3155,11 +3170,11 @@ msgstr "Без експліциту"
 msgid "Toggle BETA personalization"
 msgstr "Ввімкнути BETA персоналізацію"
 
-msgid "Auto-play sound preview on hover"
-msgstr "Автовоспрощення звуку при наведенні"
-
 msgid "Hover to Play"
 msgstr "Наведіть, щоб відтворити"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Автовоспрощення звуку при наведенні"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "Завантажити всі звуки на цій сторінці як пакет .ZIP"
@@ -3167,11 +3182,11 @@ msgstr "Завантажити всі звуки на цій сторінці я
 msgid "Download Pack (.ZIP)"
 msgstr "Завантажити пакет (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "Імпортувати звук з URL (TikTok, аудіо)"
-
 msgid "Import URL"
 msgstr "Імпорт URL"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Імпортувати звук з URL (TikTok, аудіо)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 Без мату"
@@ -3322,9 +3337,6 @@ msgstr "Видалено з плейлиста"
 
 msgid "Search playlists..."
 msgstr "Пошук плейлістів..."
-
-msgid "No playlists found"
-msgstr "Плейлісти не знайдено"
 
 msgid "Authentication Required"
 msgstr "Потрібна авторизація"

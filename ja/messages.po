@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -1612,6 +1612,9 @@ msgstr "このユーザーはまだコメントを投稿していません。"
 msgid "Failed to load comments."
 msgstr "コメントの読み込みに失敗しました。"
 
+msgid "No playlists found"
+msgstr "プレイリストは見つからなかったよ"
+
 msgid "Remove from blacklist"
 msgstr "ブラックリストから削除"
 
@@ -1971,6 +1974,9 @@ msgstr "音声ファイルに対応"
 msgid "Max file size:"
 msgstr "最大ファイルサイズ："
 
+msgid "Checking for matching sounds…"
+msgstr "一致するサウンドを確認中…"
+
 msgid "Sound Quality Analysis"
 msgstr "音声品質分析"
 
@@ -1985,6 +1991,9 @@ msgstr "冒頭の無音:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "例: \"さあミーシャ、もう一度やろう\" (\"meme_funny_123\" は避けてください)"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "このタイトルは既に存在します。別のタイトルを入力してください。"
 
 msgid "rust, loud, funny"
 msgstr "rust, loud, funny (タグ例)"
@@ -2075,6 +2084,12 @@ msgstr "サウンド機能"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "音声をトリミングする必要がありますか？ 内蔵のサウンドトリマーはVIP専用ツールです。"
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "別のタイトルでアップロード可能です。コピーとして扱われ、おすすめには表示されません。"
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "このバージョンをアップロードできます。一致するサウンドとリンクされます。"
 
 msgid "Remove tag:"
 msgstr "タグを削除："
@@ -3162,11 +3177,11 @@ msgstr "過激な表現なし"
 msgid "Toggle BETA personalization"
 msgstr "ベータパーソナライズを切り替える"
 
-msgid "Auto-play sound preview on hover"
-msgstr "ホバー時にサウンドを自動再生"
-
 msgid "Hover to Play"
 msgstr "ホバーで再生"
+
+msgid "Auto-play sound preview on hover"
+msgstr "ホバー時にサウンドを自動再生"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "このページのすべてのサウンドを .ZIP パックとしてダウンロード"
@@ -3174,11 +3189,11 @@ msgstr "このページのすべてのサウンドを .ZIP パックとしてダ
 msgid "Download Pack (.ZIP)"
 msgstr "パックをダウンロード (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "URLからサウンドをインポート (TikTok, 音声)"
-
 msgid "Import URL"
 msgstr "URLインポート"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "URLからサウンドをインポート (TikTok, 音声)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 露骨な表現禁止"
@@ -3329,9 +3344,6 @@ msgstr "プレイリストから削除しました"
 
 msgid "Search playlists..."
 msgstr "プレイリストを検索..."
-
-msgid "No playlists found"
-msgstr "プレイリストは見つからなかったよ"
 
 msgid "Authentication Required"
 msgstr "認証が必要だよ"

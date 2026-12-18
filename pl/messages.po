@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:40+0200\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -1612,6 +1612,9 @@ msgstr "Użytkownik nie napisał jeszcze żadnych komentarzy."
 msgid "Failed to load comments."
 msgstr "Nie udało się załadować komentarzy."
 
+msgid "No playlists found"
+msgstr "Nie znaleziono żadnych playlist."
+
 msgid "Remove from blacklist"
 msgstr "Usuń z czarnej listy"
 
@@ -1971,6 +1974,9 @@ msgstr "Obsługuje pliki audio"
 msgid "Max file size:"
 msgstr "Maksymalny rozmiar pliku:"
 
+msgid "Checking for matching sounds…"
+msgstr "Sprawdzanie dopasowanych dźwięków..."
+
 msgid "Sound Quality Analysis"
 msgstr "Analiza jakości dźwięku"
 
@@ -1985,6 +1991,9 @@ msgstr "Cisza na początku:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "Przykład: \"Come on, Misha, let's do it again\" (Unikaj \"meme_funny_123\")"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "Ten dźwięk istnieje już pod tym tytułem. Wybierz inny tytuł."
 
 msgid "rust, loud, funny"
 msgstr "rust, głośny, śmieszny"
@@ -2075,6 +2084,12 @@ msgstr "Narzędzia dźwiękowe"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "Potrzebujesz przyciąć dźwięk? Nasz wbudowany Trimmer dźwięku to ekskluzywne narzędzie VIP."
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "Możesz przesłać ten dźwięk pod innym tytułem. Duplikaty nie będą wyświetlane w rekomendacjach."
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "Możesz przesłać tę wersję. Zostanie ona powiązana z pasującym dźwiękiem."
 
 msgid "Remove tag:"
 msgstr "Usuń tag:"
@@ -3162,11 +3177,11 @@ msgstr "Bez wulgaryzmów"
 msgid "Toggle BETA personalization"
 msgstr "Przełącz personalizację BETA"
 
-msgid "Auto-play sound preview on hover"
-msgstr "Automatyczny podgląd dźwięku po najechaniu"
-
 msgid "Hover to Play"
 msgstr "Najedź, aby odtworzyć"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Automatyczny podgląd dźwięku po najechaniu"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "Pobierz wszystkie dźwięki z tej strony jako paczkę .ZIP"
@@ -3174,11 +3189,11 @@ msgstr "Pobierz wszystkie dźwięki z tej strony jako paczkę .ZIP"
 msgid "Download Pack (.ZIP)"
 msgstr "Pobierz paczkę (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "Importuj dźwięk z URL (TikTok, audio)"
-
 msgid "Import URL"
 msgstr "Importuj URL"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Importuj dźwięk z URL (TikTok, audio)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 Bez treści explicit"
@@ -3329,9 +3344,6 @@ msgstr "Usunięto z playlisty"
 
 msgid "Search playlists..."
 msgstr "Wyszukaj playlisty..."
-
-msgid "No playlists found"
-msgstr "Nie znaleziono żadnych playlist."
 
 msgid "Authentication Required"
 msgstr "Wymagane uwierzytelnienie"

@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language-Team: ru <LL@li.org>\n"
 "Language: ru\n"
+"Language-Team: ru <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1605,6 +1605,9 @@ msgstr "Этот пользователь пока не оставил ни од
 msgid "Failed to load comments."
 msgstr "Не удалось загрузить комментарии."
 
+msgid "No playlists found"
+msgstr "Плейлистов пока нет"
+
 msgid "Remove from blacklist"
 msgstr "Удалить из чёрного списка"
 
@@ -1964,6 +1967,9 @@ msgstr "Поддерживает аудиофайлы"
 msgid "Max file size:"
 msgstr "Максимальный размер файла:"
 
+msgid "Checking for matching sounds…"
+msgstr "Ищем совпадения…"
+
 msgid "Sound Quality Analysis"
 msgstr "Анализ качества звука"
 
@@ -1978,6 +1984,9 @@ msgstr "Тишина в начале:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "Пример: \"Давай, Миша, сделаем это ещё раз\" (Избегай \"meme_funny_123\")"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "Этот звук уже есть с таким названием. Укажите другое."
 
 msgid "rust, loud, funny"
 msgstr "раст, громко, смешно"
@@ -2068,6 +2077,12 @@ msgstr "Утилиты звука"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "Нужно обрезать аудио? Наш встроенный обрезчик звука — это эксклюзивный инструмент для VIP."
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "Этот звук уже есть. Его можно загрузить под другим названием. Копия не попадёт в рекомендации."
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "Эту версию можно загрузить. Она появится среди похожих звуков."
 
 msgid "Remove tag:"
 msgstr "Удалить тег:"
@@ -3155,11 +3170,11 @@ msgstr "Без мата"
 msgid "Toggle BETA personalization"
 msgstr "Включить BETA персонализацию"
 
-msgid "Auto-play sound preview on hover"
-msgstr "Автоматически воспроизводить звук при наведении курсора"
-
 msgid "Hover to Play"
 msgstr "Навести = играть"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Автоматически воспроизводить звук при наведении курсора"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "Скачать все звуки со страницы одним .ZIP архивом"
@@ -3167,11 +3182,11 @@ msgstr "Скачать все звуки со страницы одним .ZIP �
 msgid "Download Pack (.ZIP)"
 msgstr "Скачать паком (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "Импорт звука по ссылке (TikTok, аудио)"
-
 msgid "Import URL"
 msgstr "Импорт URL"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Импорт звука по ссылке (TikTok, аудио)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 Без мата"
@@ -3322,9 +3337,6 @@ msgstr "Удалено из плейлиста"
 
 msgid "Search playlists..."
 msgstr "Поиск плейлистов..."
-
-msgid "No playlists found"
-msgstr "Плейлистов пока нет"
 
 msgid "Authentication Required"
 msgstr "Требуется аутентификация"
@@ -4072,14 +4084,3 @@ msgstr "Администратор удалил ваш комментарий н
 msgid "Anonymous"
 msgstr "Аноним"
 
-msgid "Checking for matching sounds…"
-msgstr "Ищем совпадения…"
-
-msgid "You can upload this sound under a different title. Copies stay out of recommendations."
-msgstr "Этот звук уже есть. Его можно загрузить под другим названием. Копия не попадёт в рекомендации."
-
-msgid "You can upload this version. It will be linked to the matching sound."
-msgstr "Эту версию можно загрузить. Она появится среди похожих звуков."
-
-msgid "This audio already exists with this title. Choose a different title."
-msgstr "Этот звук уже есть с таким названием. Укажите другое."

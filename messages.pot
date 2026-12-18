@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1604,6 +1604,9 @@ msgstr ""
 msgid "Failed to load comments."
 msgstr ""
 
+msgid "No playlists found"
+msgstr ""
+
 msgid "Remove from blacklist"
 msgstr ""
 
@@ -1963,6 +1966,9 @@ msgstr ""
 msgid "Max file size:"
 msgstr ""
 
+msgid "Checking for matching sounds…"
+msgstr ""
+
 msgid "Sound Quality Analysis"
 msgstr ""
 
@@ -1976,6 +1982,9 @@ msgid "Silence at Start:"
 msgstr ""
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
+msgstr ""
+
+msgid "This audio already exists with this title. Choose a different title."
 msgstr ""
 
 msgid "rust, loud, funny"
@@ -2066,6 +2075,12 @@ msgid "Sound Utilities"
 msgstr ""
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
+msgstr ""
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr ""
+
+msgid "You can upload this version. It will be linked to the matching sound."
 msgstr ""
 
 msgid "Remove tag:"
@@ -3154,10 +3169,10 @@ msgstr ""
 msgid "Toggle BETA personalization"
 msgstr ""
 
-msgid "Auto-play sound preview on hover"
+msgid "Hover to Play"
 msgstr ""
 
-msgid "Hover to Play"
+msgid "Auto-play sound preview on hover"
 msgstr ""
 
 msgid "Download all sounds on this page as a .ZIP pack"
@@ -3166,10 +3181,10 @@ msgstr ""
 msgid "Download Pack (.ZIP)"
 msgstr ""
 
-msgid "Import sound from URL (TikTok, audio)"
+msgid "Import URL"
 msgstr ""
 
-msgid "Import URL"
+msgid "Import sound from URL (TikTok, audio)"
 msgstr ""
 
 msgid "🚫 No Explicit"
@@ -3320,9 +3335,6 @@ msgid "Removed from playlist"
 msgstr ""
 
 msgid "Search playlists..."
-msgstr ""
-
-msgid "No playlists found"
 msgstr ""
 
 msgid "Authentication Required"

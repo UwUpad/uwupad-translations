@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -1609,6 +1609,9 @@ msgstr "Бұл пайдаланушы әлі ешқандай пікір жаз�
 msgid "Failed to load comments."
 msgstr "Пікірлерді жүктеу сәтсіз аяқталды."
 
+msgid "No playlists found"
+msgstr "Плейлисттер табылмады"
+
 msgid "Remove from blacklist"
 msgstr "Қара тізімнен шығару"
 
@@ -1968,6 +1971,9 @@ msgstr "Аудио файлдарды қамсыз етеді"
 msgid "Max file size:"
 msgstr "Файлдың максималды өлшемі:"
 
+msgid "Checking for matching sounds…"
+msgstr "Сәйкес дыбыстар ізделуде..."
+
 msgid "Sound Quality Analysis"
 msgstr "Дыбыс сапасын талдау"
 
@@ -1982,6 +1988,9 @@ msgstr "Басындағы үнсіздік:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "Мысал: \"Кел, Миша, тағы да жасайық\" (\"meme_funny_123\" қолданбаңыз)"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "Бұл аудио осы атаумен бұрын жүктелген. Басқа атау таңдаңыз."
 
 msgid "rust, loud, funny"
 msgstr "тот, қатты, күлкілі"
@@ -2072,6 +2081,12 @@ msgstr "Дыбыс құралдары"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "Аудиоңызды қысқартуға мұқтажсыз ба? Біздің кірістірілген Sound Trimmer VIP эксклюзив құралы."
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "Бұл дыбысты басқа атаумен жүктей аласыз. Көшірмелер ұсыныстар тізіміне шықпайды."
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "Сіз бұл нұсқаны жүктей аласыз. Ол сәйкес келетін дыбыспен байланыстырылады."
 
 msgid "Remove tag:"
 msgstr "Тегті жою:"
@@ -3159,11 +3174,11 @@ msgstr "Әдепсіз контентсіз"
 msgid "Toggle BETA personalization"
 msgstr "BETA персонализациясын қосыңыз"
 
-msgid "Auto-play sound preview on hover"
-msgstr "Тінтуірді үстіне апару арқылы дыбысты автоматты түрде қосу"
-
 msgid "Hover to Play"
 msgstr "Ойнату үшін үстіне апару"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Тінтуірді үстіне апару арқылы дыбысты автоматты түрде қосу"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "Осы беттегі барлық дыбыстарды .ZIP пакет ретінде жүктеу"
@@ -3171,11 +3186,11 @@ msgstr "Осы беттегі барлық дыбыстарды .ZIP пакет 
 msgid "Download Pack (.ZIP)"
 msgstr "Пакетті жүктеу (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "URL арқылы дыбыс импорттау (TikTok, аудио)"
-
 msgid "Import URL"
 msgstr "URL импорттау"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "URL арқылы дыбыс импорттау (TikTok, аудио)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 Тікелей мазмұнсыз"
@@ -3326,9 +3341,6 @@ msgstr "Плейлисттан жойылды"
 
 msgid "Search playlists..."
 msgstr "Плейлисттерді іздеу..."
-
-msgid "No playlists found"
-msgstr "Плейлисттер табылмады"
 
 msgid "Authentication Required"
 msgstr "Кіру қажет"

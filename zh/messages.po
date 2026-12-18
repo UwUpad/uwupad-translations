@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -1605,6 +1605,9 @@ msgstr "该用户尚未发表过任何评论。"
 msgid "Failed to load comments."
 msgstr "加载评论失败。"
 
+msgid "No playlists found"
+msgstr "没有找到播放列表"
+
 msgid "Remove from blacklist"
 msgstr "移出黑名单"
 
@@ -1964,6 +1967,9 @@ msgstr "支持音频文件"
 msgid "Max file size:"
 msgstr "最大文件限制："
 
+msgid "Checking for matching sounds…"
+msgstr "正在检查匹配的声音…"
+
 msgid "Sound Quality Analysis"
 msgstr "音质分析"
 
@@ -1978,6 +1984,9 @@ msgstr "开头静音:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "示例: \"Come on, Misha, let's do it again\" (避免 \"meme_funny_123\")"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "该音频已存在同名文件。请选择其他标题。"
 
 msgid "rust, loud, funny"
 msgstr "rust, 高能, 搞笑"
@@ -2068,6 +2077,12 @@ msgstr "声音工具箱"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "需要修剪音频吗？我们的内置剪辑器是 VIP 专属工具。"
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "您可以使用不同的标题上传此声音。副本不会出现在推荐列表中。"
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "您可以上传此版本。它将与匹配的声音关联。"
 
 msgid "Remove tag:"
 msgstr "移除标签："
@@ -3155,11 +3170,11 @@ msgstr "无粗口"
 msgid "Toggle BETA personalization"
 msgstr "切换 BETA 个性化设置"
 
-msgid "Auto-play sound preview on hover"
-msgstr "悬停自动播放声音预览"
-
 msgid "Hover to Play"
 msgstr "悬停播放"
+
+msgid "Auto-play sound preview on hover"
+msgstr "悬停自动播放声音预览"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "下载本页所有声音为 .ZIP 包"
@@ -3167,11 +3182,11 @@ msgstr "下载本页所有声音为 .ZIP 包"
 msgid "Download Pack (.ZIP)"
 msgstr "下载包 (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "从 URL 导入声音 (TikTok, audio)"
-
 msgid "Import URL"
 msgstr "导入 URL"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "从 URL 导入声音 (TikTok, audio)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 禁止露骨内容"
@@ -3322,9 +3337,6 @@ msgstr "已从播放列表移除"
 
 msgid "Search playlists..."
 msgstr "搜索播放列表..."
-
-msgid "No playlists found"
-msgstr "没有找到播放列表"
 
 msgid "Authentication Required"
 msgstr "需要身份验证"

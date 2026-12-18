@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 03:00+0000\n"
+"POT-Creation-Date: 2026-12-18 04:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: be <LL@li.org>\n"
@@ -1609,6 +1609,9 @@ msgstr "У гэтага карыстальніка пакуль няма кам�
 msgid "Failed to load comments."
 msgstr "Не атрымалася загрузіць каментарыі."
 
+msgid "No playlists found"
+msgstr "Плэйлісты не знойдзены."
+
 msgid "Remove from blacklist"
 msgstr "Выдаліць з чорнага спісу"
 
@@ -1968,6 +1971,9 @@ msgstr "Підтрымліваюцца адуёфныя файлы"
 msgid "Max file size:"
 msgstr "Максімальны памер файла:"
 
+msgid "Checking for matching sounds…"
+msgstr "Шукаем падобныя гукі…"
+
 msgid "Sound Quality Analysis"
 msgstr "Аналіз якасці звуку"
 
@@ -1982,6 +1988,9 @@ msgstr "Ціша на пачатку:"
 
 msgid "Example: \"Come on, Misha, let's do it again\" (Avoid \"meme_funny_123\")"
 msgstr "Прыклад: \"Давай, Міша, зробім яшчэ раз\" (Уникай \"meme_funny_123\")"
+
+msgid "This audio already exists with this title. Choose a different title."
+msgstr "Гэты аўдыяфайл з такой назвай ужо ёсць. Выберы іншую назву."
 
 msgid "rust, loud, funny"
 msgstr "руст, гучна, смешна"
@@ -2072,6 +2081,12 @@ msgstr "Гукавыя утыліты"
 
 msgid "Need to trim your audio? Our built-in Sound Trimmer is a VIP exclusive tool."
 msgstr "Патрэбна абрэзаць аўдыё? Наш убудаваны інструмент абразання гуку — VIP-эксклюзіўны інструмент."
+
+msgid "You can upload this sound under a different title. Copies stay out of recommendations."
+msgstr "Ты можаш загрузіць гэты гук з іншай назвай. Дублікаты не будуць трапляць у рэкамендацыі."
+
+msgid "You can upload this version. It will be linked to the matching sound."
+msgstr "Ты можаш загрузіць гэтую версію. Яна будзе прывязана да падобнага гуку."
 
 msgid "Remove tag:"
 msgstr "Выдаліць тэг:"
@@ -3159,11 +3174,11 @@ msgstr "Без нецензурнай"
 msgid "Toggle BETA personalization"
 msgstr "Пераключыць БЕТА персаналізацыю"
 
-msgid "Auto-play sound preview on hover"
-msgstr "Аўтавупрацоўка перадпросматра гуку пры наведзенні"
-
 msgid "Hover to Play"
 msgstr "Наведзі, каб гучыць"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Аўтавупрацоўка перадпросматра гуку пры наведзенні"
 
 msgid "Download all sounds on this page as a .ZIP pack"
 msgstr "Спампаваць усе гукі на старонцы як .ZIP-архів"
@@ -3171,11 +3186,11 @@ msgstr "Спампаваць усе гукі на старонцы як .ZIP-а�
 msgid "Download Pack (.ZIP)"
 msgstr "Спампаваць пак (.ZIP)"
 
-msgid "Import sound from URL (TikTok, audio)"
-msgstr "Імпартаваць гук з URL (TikTok, аўдыё)"
-
 msgid "Import URL"
 msgstr "Імпорт URL"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Імпартаваць гук з URL (TikTok, аўдыё)"
 
 msgid "🚫 No Explicit"
 msgstr "🚫 Без матэрыялу 18+"
@@ -3326,9 +3341,6 @@ msgstr "Выдалена з плэйліста"
 
 msgid "Search playlists..."
 msgstr "Шукаць плэйлісты..."
-
-msgid "No playlists found"
-msgstr "Плэйлісты не знойдзены."
 
 msgid "Authentication Required"
 msgstr "Патрабуецца аўтэнтыфікацыя"
