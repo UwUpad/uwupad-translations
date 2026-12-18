@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:25+0000\n"
+"POT-Creation-Date: 2026-12-18 01:39+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -1635,8 +1635,26 @@ msgstr "在 UwUpad 注册"
 msgid "Create Account"
 msgstr "注册账号"
 
+msgid "Date of Birth"
+msgstr "出生日期"
+
+msgid "Please enter your real date of birth — required by our Terms of Use and cannot be changed later."
+msgstr "请输入您的真实出生日期 — 根据我们的服务条款要求，且之后无法更改。"
+
+msgid "I confirm that I entered my honest date of birth and accept the"
+msgstr "我确认我输入了真实的出生日期并接受"
+
+msgid "Terms of Use"
+msgstr "服务条款"
+
 msgid "Already have an account?"
 msgstr "已有账号？"
+
+msgid "Please enter your date of birth."
+msgstr "请输入您的出生日期。"
+
+msgid "Please confirm your honest date of birth and accept our Terms of Use."
+msgstr "请确认您的真实出生日期并接受我们的服务条款。"
 
 msgid "Account created!"
 msgstr "账户创建成功！"
@@ -1964,6 +1982,9 @@ msgstr "示例: \"Come on, Misha, let's do it again\" (避免 \"meme_funny_123\"
 msgid "rust, loud, funny"
 msgstr "rust, 高能, 搞笑"
 
+msgid "Популярные теги:"
+msgstr "热门标签："
+
 msgid "Add up to"
 msgstr "最多添加"
 
@@ -2240,6 +2261,228 @@ msgstr "成功解封用户。"
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Back to main"
+msgstr "返回主页"
+
+msgid "Welcome, VIP Dominator!"
+msgstr "欢迎，VIP Dominator！"
+
+msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
+msgstr "您的精英状态已激活。一键获取 .ZIP 包，零延迟、零广告。"
+
+msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgstr "一键 .ZIP 包，专为 Soundpad 设计"
+
+msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgstr "将整个声音页面打包为一个 .ZIP 压缩包，即时下载，零延迟，无限 FX 导出且零广告。"
+
+msgid "1-Click .ZIP Packs"
+msgstr "一键 .ZIP 包"
+
+msgid "Instant Downloads"
+msgstr "即时下载"
+
+msgid "Unlimited FX & TikTok"
+msgstr "无限 FX 与 TikTok"
+
+msgid "100% Ad-Free"
+msgstr "100% 无广告"
+
+msgid "Active Dominator Mode"
+msgstr "已激活 Dominator 模式"
+
+msgid "Active in this browser without registration."
+msgstr "在此浏览器中激活，无需注册。"
+
+msgid "Expires:"
+msgstr "过期时间："
+
+msgid "Extend 7 days"
+msgstr "延长 7 天"
+
+msgid "Extend 30 days"
+msgstr "延长 30 天"
+
+msgid "Upgrade Lifetime"
+msgstr "升级终身版"
+
+msgid "You unlocked lifetime dominance."
+msgstr "您已解锁终身统治权。"
+
+msgid "INSTANT • NO SIGNUP"
+msgstr "即时 • 无需注册"
+
+msgid "Pay in 1 click from PC (QR) or mobile via"
+msgstr "从电脑（二维码）或手机一键支付，通过"
+
+msgid "or"
+msgstr "或"
+
+msgid "7 DAYS"
+msgstr "7 天"
+
+msgid "Weekly"
+msgstr "每周"
+
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr "完整 VIP 权限，畅享一周的突袭、Discord 大厅和 TikTok 导入。"
+
+msgid "7 days • ~10.7★/day"
+msgstr "7 天 • 约 10.7★/天"
+
+msgid "Get 7 Days"
+msgstr "获取 7 天"
+
+msgid "POPULAR"
+msgstr "热门"
+
+msgid "Monthly"
+msgstr "按月订阅"
+
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr "每天性价比最高。无限 FX 导出、.ZIP 播放列表和 TikTok 导入。"
+
+msgid "30 days • ~5.8★/day — 2x better value!"
+msgstr "30 天 • 约 5.8★/天 — 性价比高 2 倍！"
+
+msgid "Get Month"
+msgstr "获取月度"
+
+msgid "FOREVER"
+msgstr "永久"
+
+msgid "Lifetime"
+msgstr "终身"
+
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr "一次付费，永久统治。无循环扣费，永不过期。"
+
+msgid "Pays off in 3.5 mo"
+msgstr "3.5 个月回本"
+
+msgid "Get Lifetime"
+msgstr "获取终身版"
+
+msgid "Try • 3 Days"
+msgstr "试用 • 3 天"
+
+msgid "Just want to test it out? 3-Day Trial VIP —"
+msgstr "只是想试一试？3 天 VIP 试用 —"
+
+msgid "Try 3 Days"
+msgstr "试用 3 天"
+
+msgid "Have a VIP Promo Code?"
+msgstr "有 VIP 兑换码？"
+
+msgid "Purchased VIP as a guest via Telegram Stars or CryptoBot? Paste your UWU-... code below — activates instantly even without an account."
+msgstr "作为访客通过 Telegram Stars 或 CryptoBot 购买了 VIP？在下方粘贴您的 UWU-... 代码 — 即使没有账户也能即时激活。"
+
+msgid "Activate"
+msgstr "激活"
+
+msgid "Compare the reality"
+msgstr "对比实际情况"
+
+msgid "Feature"
+msgstr "功能"
+
+msgid "Free"
+msgstr "免费"
+
+msgid "Download whole soundboards & playlists as one Soundpad-ready archive"
+msgstr "一键下载整个音板和播放列表为 Soundpad 兼容的压缩包"
+
+msgid "1 by 1 only"
+msgstr "仅限逐个下载"
+
+msgid "Full pack .ZIP in 1 click"
+msgstr "一键下载完整 .ZIP 包"
+
+msgid "Instant Sound Downloads"
+msgstr "即时下载音频"
+
+msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgstr "游客每日 3 次、登录用户每日 6 次后零倒计时延迟"
+
+msgid "Delay after 3–6/day"
+msgstr "每日 3-6 次后延迟"
+
+msgid "Instant & Unlimited"
+msgstr "即时且无限制"
+
+msgid "Ad-Free Experience"
+msgstr "无广告体验"
+
+msgid "Zero banners or native ad cards anywhere on the site"
+msgstr "全站零横幅或原生广告卡片"
+
+msgid "Ads & banners"
+msgstr "广告和横幅"
+
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr "音频特效导出 (低音增强 / 爆耳 / 变速)"
+
+msgid "Preview is free for all; export modified WAVs"
+msgstr "所有人免费试听；导出修改后的 WAV"
+
+msgid "50 PAW per export"
+msgstr "每次导出 50 PAW"
+
+msgid "Unlimited free exports"
+msgstr "无限免费导出"
+
+msgid "TikTok & URL Sound Import"
+msgstr "TikTok 和 URL 音频导入"
+
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr "从 TikTok 或直接链接提取并上传音频"
+
+msgid "2 imports per day"
+msgstr "每日 2 次导入"
+
+msgid "Unlimited imports + Audio Trimmer"
+msgstr "无限导入 + 音频裁剪"
+
+msgid "Playlists & Sound Capacity"
+msgstr "播放列表与音频容量"
+
+msgid "Keep your tactical audio arsenal organized"
+msgstr "让你的战术音频库井井有条"
+
+msgid "2 playlists (20 sounds max)"
+msgstr "2 个播放列表 (最多 20 个音频)"
+
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr "无限播放列表和 10,000 个音频"
+
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr "大厅状态 / 昵称与视觉装扮"
+
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr "在评论、评分、头像和封面中的显示"
+
+msgid "Static avatar & default nick"
+msgstr "静态头像和默认昵称"
+
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr "GIF 头像、自定义封面和发光昵称"
+
+msgid "Claim VIP Status"
+msgstr "领取 VIP 状态"
+
+msgid "Extend VIP Access"
+msgstr "延长 VIP 访问"
+
+msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ 或 CryptoBot (USDT, TON, BTC)"
+
+msgid "Activation failed."
+msgstr "激活失败。"
+
+msgid "Network error. Please try again."
+msgstr "网络错误，请重试。"
+
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "已触发 VIP 锁定。你的订阅已过期。"
 
@@ -2314,6 +2557,30 @@ msgstr "Steam 组"
 
 msgid "Total sounds"
 msgstr "声音总数"
+
+msgid "Required Step"
+msgstr "必填步骤"
+
+msgid "Verify Your Date of Birth"
+msgstr "验证您的出生日期"
+
+msgid "Per our"
+msgstr "根据我们的"
+
+msgid "you must enter your real date of birth (13+ requirement) to continue using UwUpad. Otherwise, you cannot use the site."
+msgstr "您必须填写真实出生日期（需年满 13 岁）才能继续使用 UwUpad。否则无法使用本站。"
+
+msgid "I confirm that I entered my honest date of birth and agree to the"
+msgstr "我确认我填写的出生日期真实有效，并同意"
+
+msgid "Save & Continue"
+msgstr "保存并继续"
+
+msgid "Please select your date of birth."
+msgstr "请选择您的出生日期。"
+
+msgid "Could not save date of birth."
+msgstr "无法保存出生日期。"
 
 msgid "Notifications"
 msgstr "通知"
@@ -2531,12 +2798,6 @@ msgstr "下载现成的 Soundpad 音效合集"
 msgid "Daily"
 msgstr "每日"
 
-msgid "Weekly"
-msgstr "每周"
-
-msgid "Monthly"
-msgstr "按月订阅"
-
 msgid "Download Top 50 Sounds"
 msgstr "下载 Top 50 声音"
 
@@ -2545,6 +2806,18 @@ msgstr "该资源包包含了本阶段最热门的 50 个声音"
 
 msgid "ready for Soundpad."
 msgstr "已为 Soundpad 准备就绪。"
+
+msgid "Quick Start • No Signup Needed"
+msgstr "快速开始 • 无需注册"
+
+msgid "3 Days of VIP: all .ZIP packs, 100% Ad-Free, and instant downloads."
+msgstr "3 天 VIP：所有 .ZIP 包、100% 无广告、即时下载。"
+
+msgid "Get VIP from 35★"
+msgstr "35★ 起获取 VIP"
+
+msgid "Pay via Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "通过 Telegram Stars ★ 或 CryptoBot (USDT, TON, BTC) 支付"
 
 msgid "No sound playing"
 msgstr "暂无播放"
@@ -2569,9 +2842,6 @@ msgstr "点击浏览器右上角的扩展图标（拼图形状）。"
 
 msgid "Find in the list"
 msgstr "在列表中找到"
-
-msgid "or"
-msgstr "或"
 
 msgid "Click on the extension and press"
 msgstr "点击该扩展并按下"
@@ -2804,11 +3074,95 @@ msgstr "支持团队"
 msgid "Return to site"
 msgstr "返回网站"
 
+msgid "Video Editing (SFX)"
+msgstr "视频剪辑 (SFX)"
+
+msgid "Memes"
+msgstr "梗"
+
+msgid "Gaming"
+msgstr "游戏"
+
+msgid "Reactions"
+msgstr "反应"
+
+msgid "More topics..."
+msgstr "更多话题..."
+
+msgid "Anime"
+msgstr "动漫"
+
+msgid "Screams / Jump Scares"
+msgstr "尖叫 / 跳跃惊吓"
+
+msgid "Dialogues / Quotes"
+msgstr "对白 / 名言"
+
+msgid "Brainrot / Post-irony"
+msgstr "脑洞 / 后铁"
+
+msgid "Nature / Ambience"
+msgstr "自然 / 环境音"
+
+msgid "Horror / Mystery"
+msgstr "恐怖 / 悬疑"
+
+msgid "Retro 8-bit"
+msgstr "复古 8-bit"
+
+msgid "Weapons / Warfare"
+msgstr "武器 / 战争"
+
+msgid "Profanity / Aggression"
+msgstr "粗口 / 攻击"
+
+msgid "Relevance"
+msgstr "相关性"
+
+msgid "Shortest first"
+msgstr "最短优先"
+
+msgid "Longest first"
+msgstr "最长优先"
+
+msgid "Clean first"
+msgstr "纯净优先"
+
+msgid "max s"
+msgstr "最大 s"
+
+msgid "Not loud"
+msgstr "音量不大"
+
 msgid "Very popular (100-500 downloads)"
 msgstr "非常热门 (100-500 次下载)"
 
 msgid "Extremely popular (>500 downloads)"
 msgstr "极度火爆 (>500 次下载)"
+
+msgid "Hide explicit/profanity sounds everywhere"
+msgstr "全站隐藏明确/粗口声音"
+
+msgid "No Explicit"
+msgstr "无粗口"
+
+msgid "Auto-play sound preview on hover"
+msgstr "悬停自动播放声音预览"
+
+msgid "Hover to Play"
+msgstr "悬停播放"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "下载本页所有声音为 .ZIP 包"
+
+msgid "Download Pack (.ZIP)"
+msgstr "下载包 (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "从 URL 导入声音 (TikTok, audio)"
+
+msgid "Import URL"
+msgstr "导入 URL"
 
 msgid "Toggle BETA personalization"
 msgstr "切换 BETA 个性化设置"
@@ -2845,9 +3199,6 @@ msgstr "你想听什么？"
 
 msgid "Get VIP"
 msgstr "获取 VIP"
-
-msgid "Import URL"
-msgstr "导入 URL"
 
 msgid "My Music Profile"
 msgstr "我的音乐主页"
@@ -3201,6 +3552,27 @@ msgstr "感谢你的支持！这对我们意义重大。"
 
 msgid "Your Order ID is:"
 msgstr "你的订单 ID 是："
+
+msgid "Your VIP promo code is ready!"
+msgstr "您的 VIP 促销码已就绪!"
+
+msgid "Copy the code or activate VIP in 1 click (no signup required):"
+msgstr "复制代码或1 点击激活VIP (无需注册):"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Activate VIP in 1 Click"
+msgstr "1 点击激活VIP"
+
+msgid "Confirming payment & generating your VIP code..."
+msgstr "正在确认支付 & 生成您的 VIP 代码..."
+
+msgid "Copied!"
+msgstr "已复制!"
+
+msgid "VIP activated!"
+msgstr "VIP激活!"
 
 msgid "Empty URL"
 msgstr "空 URL"

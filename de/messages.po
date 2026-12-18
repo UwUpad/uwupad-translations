@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:25+0000\n"
+"POT-Creation-Date: 2026-12-18 01:39+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: de <LL@li.org>\n"
@@ -1635,8 +1635,26 @@ msgstr "Bei UwUpad registrieren"
 msgid "Create Account"
 msgstr "Konto erstellen"
 
+msgid "Date of Birth"
+msgstr "Geburtsdatum"
+
+msgid "Please enter your real date of birth — required by our Terms of Use and cannot be changed later."
+msgstr "Bitte gib dein echtes Geburtsdatum ein — später nicht mehr änderbar."
+
+msgid "I confirm that I entered my honest date of birth and accept the"
+msgstr "Ich bestätige ehrliches Geburtsdatum und akzeptiere"
+
+msgid "Terms of Use"
+msgstr "Nutzungsbedingungen"
+
 msgid "Already have an account?"
 msgstr "Schon ein Konto?"
+
+msgid "Please enter your date of birth."
+msgstr "Bitte gib dein Geburtsdatum ein."
+
+msgid "Please confirm your honest date of birth and accept our Terms of Use."
+msgstr "Bestätige ehrliches Geburtsdatum und akzeptiere Nutzungsbedingungen."
 
 msgid "Account created!"
 msgstr "Konto erstellt!"
@@ -1964,6 +1982,9 @@ msgstr "Beispiel: \"Komm schon, Misha, lass es uns noch einmal tun\" (Vermeide \
 msgid "rust, loud, funny"
 msgstr "rust, laut, lustig"
 
+msgid "Популярные теги:"
+msgstr "Beliebte Tags:"
+
 msgid "Add up to"
 msgstr "Füge bis zu"
 
@@ -2240,6 +2261,228 @@ msgstr "Nutzer erfolgreich entsperrt."
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Back to main"
+msgstr "Zurück"
+
+msgid "Welcome, VIP Dominator!"
+msgstr "Willkommen, VIP-Dominator!"
+
+msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
+msgstr "Dein Elite-Status ist aktiv. Hol dir 1-Klick .ZIP-Packs mit null Verzögerungen und null Werbung."
+
+msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgstr "1-Klick .ZIP Packs für SOUNDPAD"
+
+msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgstr "Hole ganze Sound-Seiten als .ZIP-Archiv, sofortigen Download mit null Verzögerung, unbegrenzte FX-Exporte & null Werbung."
+
+msgid "1-Click .ZIP Packs"
+msgstr "1-Klick .ZIP Packs"
+
+msgid "Instant Downloads"
+msgstr "Sofort-Download"
+
+msgid "Unlimited FX & TikTok"
+msgstr "Unbegrenzte FX & TikTok"
+
+msgid "100% Ad-Free"
+msgstr "100% werbefrei"
+
+msgid "Active Dominator Mode"
+msgstr "Aktiver Dominator-Modus"
+
+msgid "Active in this browser without registration."
+msgstr "Aktiv in diesem Browser ohne Anmeldung."
+
+msgid "Expires:"
+msgstr "Ablauf:"
+
+msgid "Extend 7 days"
+msgstr "7 Tage verlängern"
+
+msgid "Extend 30 days"
+msgstr "30 Tage verlängern"
+
+msgid "Upgrade Lifetime"
+msgstr "Lifetime-Upgrade"
+
+msgid "You unlocked lifetime dominance."
+msgstr "Du hast lifetime Dominierung freigeschaltet."
+
+msgid "INSTANT • NO SIGNUP"
+msgstr "SOFORT • KEINE ANMELDUNG"
+
+msgid "Pay in 1 click from PC (QR) or mobile via"
+msgstr "Zahle in 1 Klick von PC (QR) oder mobil via"
+
+msgid "or"
+msgstr "oder"
+
+msgid "7 DAYS"
+msgstr "7 Tage"
+
+msgid "Weekly"
+msgstr "Wöchentlich"
+
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr "Vollständiger VIP-Zugang für eine Woche Raids, Discord-Lobbys und TikTok-Imports."
+
+msgid "7 days • ~10.7★/day"
+msgstr "7 Tage • ~10.7★/Tag"
+
+msgid "Get 7 Days"
+msgstr "7 Tage sichern"
+
+msgid "POPULAR"
+msgstr "Beliebt"
+
+msgid "Monthly"
+msgstr "Monatlich"
+
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr "Bestes Tageswert. Unbegrenzte FX-Exporte, .ZIP-Playlists und TikTok-Imports."
+
+msgid "30 days • ~5.8★/day — 2x better value!"
+msgstr "30 Tage • ~5.8★/Tag — 2x besserer Wert!"
+
+msgid "Get Month"
+msgstr "Monat sichern"
+
+msgid "FOREVER"
+msgstr "Für immer"
+
+msgid "Lifetime"
+msgstr "Lifetime"
+
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr "Einmal zahlen, ewig dominieren. Keine wiederkehrenden Zahlungen, läuft nie ab."
+
+msgid "Pays off in 3.5 mo"
+msgstr "Lohnt sich in 3,5 mo"
+
+msgid "Get Lifetime"
+msgstr "Lifetime sichern"
+
+msgid "Try • 3 Days"
+msgstr "Test • 3 Tage"
+
+msgid "Just want to test it out? 3-Day Trial VIP —"
+msgstr "Nur testen? 3-Tage-VIP-Test —"
+
+msgid "Try 3 Days"
+msgstr "3 Tage testen"
+
+msgid "Have a VIP Promo Code?"
+msgstr "Hast du einen VIP-Promo-Code?"
+
+msgid "Purchased VIP as a guest via Telegram Stars or CryptoBot? Paste your UWU-... code below — activates instantly even without an account."
+msgstr "VIP als Gast über Telegram Stars oder CryptoBot gekauft? Füge deinen UWU-... Code unten ein — aktiviert sich sofort auch ohne Account."
+
+msgid "Activate"
+msgstr "Aktivieren"
+
+msgid "Compare the reality"
+msgstr "Realität vergleichen"
+
+msgid "Feature"
+msgstr "Funktion"
+
+msgid "Free"
+msgstr "Kostenlos"
+
+msgid "Download whole soundboards & playlists as one Soundpad-ready archive"
+msgstr "Ganze Soundboards & Playlists als Soundpad-fertiges Archiv"
+
+msgid "1 by 1 only"
+msgstr "Nur einzeln"
+
+msgid "Full pack .ZIP in 1 click"
+msgstr "Volles .ZIP-Paket in 1 Klick"
+
+msgid "Instant Sound Downloads"
+msgstr "Sofort-Sound-Downloads"
+
+msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgstr "Kein Countdown nach 3/Tag Gästen oder 6/Tag eingeloggt"
+
+msgid "Delay after 3–6/day"
+msgstr "Verzögerung nach 3–6/Tag"
+
+msgid "Instant & Unlimited"
+msgstr "Sofort & Unbegrenzt"
+
+msgid "Ad-Free Experience"
+msgstr "Werbefrei"
+
+msgid "Zero banners or native ad cards anywhere on the site"
+msgstr "Keine Banner oder native Anzeigenkarten überall"
+
+msgid "Ads & banners"
+msgstr "Werbung & Banner"
+
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+
+msgid "Preview is free for all; export modified WAVs"
+msgstr "Vorschau ist für alle kostenlos; exportiere modifizierte WAVs"
+
+msgid "50 PAW per export"
+msgstr "50 PAW pro Export"
+
+msgid "Unlimited free exports"
+msgstr "Unbegrenzte kostenlose Exporte"
+
+msgid "TikTok & URL Sound Import"
+msgstr "TikTok & URL Sound Import"
+
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr "Extrahiere & lade Töne von TikTok oder direkten URLs hoch"
+
+msgid "2 imports per day"
+msgstr "2 Importe pro Tag"
+
+msgid "Unlimited imports + Audio Trimmer"
+msgstr "Unbegrenzte Importe + Audio Trimmer"
+
+msgid "Playlists & Sound Capacity"
+msgstr "Playlists & Sound Capacity"
+
+msgid "Keep your tactical audio arsenal organized"
+msgstr "Halte dein taktisches Audio-Arsenal organisiert"
+
+msgid "2 playlists (20 sounds max)"
+msgstr "2 playlists (20 Sounds max)"
+
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr "Unbegrenzte Playlists & 10,000 Sounds"
+
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr "Lobby-Status / Spitzname & visuelle Flexibilität"
+
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr "Erscheinung in Kommentaren, Bewertungen, Avataren & Cover"
+
+msgid "Static avatar & default nick"
+msgstr "Statisches Avatar & Standard-Nick"
+
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr "GIF-Avatars, individuelle Cover & leuchtender Nick"
+
+msgid "Claim VIP Status"
+msgstr "VIP-Status beanspruchen"
+
+msgid "Extend VIP Access"
+msgstr "VIP-Zugang verlängern"
+
+msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ oder CryptoBot (USDT, TON, BTC)"
+
+msgid "Activation failed."
+msgstr "Aktivierung fehlgeschlagen."
+
+msgid "Network error. Please try again."
+msgstr "Netzwerk-Fehler. Bitte erneut versuchen."
+
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "VIP-Sperre aktiv. Dein Abo ist abgelaufen."
 
@@ -2314,6 +2557,30 @@ msgstr "Steam Gruppe"
 
 msgid "Total sounds"
 msgstr "Sounds gesamt"
+
+msgid "Required Step"
+msgstr "Erforderlicher Schritt"
+
+msgid "Verify Your Date of Birth"
+msgstr "Geburtsdatum verifizieren"
+
+msgid "Per our"
+msgstr "Nach unserer"
+
+msgid "you must enter your real date of birth (13+ requirement) to continue using UwUpad. Otherwise, you cannot use the site."
+msgstr "Du musst dein echtes Geburtsdatum (13+ Pflicht) eingeben, um UwUpad zu nutzen. Andernfalls kannst du die Seite nicht nutzen."
+
+msgid "I confirm that I entered my honest date of birth and agree to the"
+msgstr "Ich bestätige, dass ich mein ehrliches Geburtsdatum eingegeben habe und der Nutzung der Website zustimme."
+
+msgid "Save & Continue"
+msgstr "Speichern & Weiter"
+
+msgid "Please select your date of birth."
+msgstr "Bitte wähle dein Geburtsdatum."
+
+msgid "Could not save date of birth."
+msgstr "Geburtsdatum konnte nicht gespeichert werden."
 
 msgid "Notifications"
 msgstr "Benachrichtigungen"
@@ -2531,12 +2798,6 @@ msgstr "Lade fertige Sammlungen für Soundpad herunter"
 msgid "Daily"
 msgstr "Täglich"
 
-msgid "Weekly"
-msgstr "Wöchentlich"
-
-msgid "Monthly"
-msgstr "Monatlich"
-
 msgid "Download Top 50 Sounds"
 msgstr "Top 50 Sounds herunterladen"
 
@@ -2545,6 +2806,18 @@ msgstr "Dieses Pack enthält die 50 beliebtesten Sounds für"
 
 msgid "ready for Soundpad."
 msgstr "bereit für Soundpad."
+
+msgid "Quick Start • No Signup Needed"
+msgstr "Schneller Start • Keine Anmeldung nötig"
+
+msgid "3 Days of VIP: all .ZIP packs, 100% Ad-Free, and instant downloads."
+msgstr "3 Tage VIP: alle .ZIP-Packs, 100% werbefrei und Sofort-Downloads"
+
+msgid "Get VIP from 35★"
+msgstr "VIP ab 35★ holen"
+
+msgid "Pay via Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Zahlung per Telegram Stars ★ oder CryptoBot (USDT, TON, BTC)"
 
 msgid "No sound playing"
 msgstr "Kein Sound läuft."
@@ -2569,9 +2842,6 @@ msgstr "Klicke auf das Erweiterungs-Icon (Puzzleteil) oben rechts."
 
 msgid "Find in the list"
 msgstr "In der Liste finden"
-
-msgid "or"
-msgstr "oder"
 
 msgid "Click on the extension and press"
 msgstr "Klicke auf die Erweiterung und drücke"
@@ -2804,11 +3074,95 @@ msgstr "Support"
 msgid "Return to site"
 msgstr "Zurück zur Seite"
 
+msgid "Video Editing (SFX)"
+msgstr "Videobearbeitung (SFX)"
+
+msgid "Memes"
+msgstr "Memes"
+
+msgid "Gaming"
+msgstr "Spiele"
+
+msgid "Reactions"
+msgstr "Reaktionen"
+
+msgid "More topics..."
+msgstr "Weitere Themen..."
+
+msgid "Anime"
+msgstr "Anime"
+
+msgid "Screams / Jump Scares"
+msgstr "Schreie / Überraschungen"
+
+msgid "Dialogues / Quotes"
+msgstr "Dialoge / Zitate"
+
+msgid "Brainrot / Post-irony"
+msgstr "Brainrot / Post-Ironie"
+
+msgid "Nature / Ambience"
+msgstr "Natur / Atmosphäre"
+
+msgid "Horror / Mystery"
+msgstr "Horror / Geheimnis"
+
+msgid "Retro 8-bit"
+msgstr "Retro 8-Bit"
+
+msgid "Weapons / Warfare"
+msgstr "Waffen / Krieg"
+
+msgid "Profanity / Aggression"
+msgstr "Beleidigungen / Aggression"
+
+msgid "Relevance"
+msgstr "Relevanz"
+
+msgid "Shortest first"
+msgstr "Kurz zuerst"
+
+msgid "Longest first"
+msgstr "Längste zuerst"
+
+msgid "Clean first"
+msgstr "Rein zuerst"
+
+msgid "max s"
+msgstr "max s"
+
+msgid "Not loud"
+msgstr "Leise"
+
 msgid "Very popular (100-500 downloads)"
 msgstr "Sehr beliebt (100-500 Downloads)"
 
 msgid "Extremely popular (>500 downloads)"
 msgstr "Extrem beliebt (>500 Downloads)"
+
+msgid "Hide explicit/profanity sounds everywhere"
+msgstr "Verstecke explizite und profane Sounds überall"
+
+msgid "No Explicit"
+msgstr "Keine expliziten Sounds"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Autoplay beim Hover"
+
+msgid "Hover to Play"
+msgstr "Hover zum Spielen"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "Alle Sounds auf dieser Seite als .ZIP-Paket herunterladen"
+
+msgid "Download Pack (.ZIP)"
+msgstr "Pack-Download (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Sound aus einer URL importieren (TikTok, Audio)"
+
+msgid "Import URL"
+msgstr "Import-URL"
 
 msgid "Toggle BETA personalization"
 msgstr "BETA-Personalisierung umschalten"
@@ -2845,9 +3199,6 @@ msgstr "Was möchtest du hören?"
 
 msgid "Get VIP"
 msgstr "VIP erhalten"
-
-msgid "Import URL"
-msgstr "Import-URL"
 
 msgid "My Music Profile"
 msgstr "Mein Musikprofil"
@@ -3201,6 +3552,27 @@ msgstr "Danke für deine Unterstützung! Das bedeutet uns viel."
 
 msgid "Your Order ID is:"
 msgstr "Deine Bestellnummer:"
+
+msgid "Your VIP promo code is ready!"
+msgstr "Dein VIP-Promo-Code ist bereit!"
+
+msgid "Copy the code or activate VIP in 1 click (no signup required):"
+msgstr "Kopiere den Code oder aktiviere VIP mit einem Klick (keine Anmeldung nötig):"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Activate VIP in 1 Click"
+msgstr "VIP mit einem Klick aktivieren"
+
+msgid "Confirming payment & generating your VIP code..."
+msgstr "Zahlung bestätigen & deinen VIP-Code generieren..."
+
+msgid "Copied!"
+msgstr "Kopiert!"
+
+msgid "VIP activated!"
+msgstr "VIP aktiviert!"
 
 msgid "Empty URL"
 msgstr "Leere URL"

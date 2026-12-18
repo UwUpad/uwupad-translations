@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:25+0000\n"
+"POT-Creation-Date: 2026-12-18 01:39+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -1639,8 +1639,26 @@ msgstr "UwUpad-те тіркеліңіз"
 msgid "Create Account"
 msgstr "Аккаунт жасау"
 
+msgid "Date of Birth"
+msgstr "Туған күніңіз"
+
+msgid "Please enter your real date of birth — required by our Terms of Use and cannot be changed later."
+msgstr "Нақты туған күніңізді енгізіңіз — бұл Пайдалану шарттары бойынша талап етіледі және кейінірек өзгертілмейді."
+
+msgid "I confirm that I entered my honest date of birth and accept the"
+msgstr "Мен туған күнімді дұрыс енгізгенімді растаймын және келесіні қабылдаймын:"
+
+msgid "Terms of Use"
+msgstr "Пайдалану шарттары"
+
 msgid "Already have an account?"
 msgstr "Аккаунтыңыз бар ма?"
+
+msgid "Please enter your date of birth."
+msgstr "Туған күніңізді енгізіңіз."
+
+msgid "Please confirm your honest date of birth and accept our Terms of Use."
+msgstr "Туған күніңізді растап, Пайдалану шарттарын қабылдаңыз."
 
 msgid "Account created!"
 msgstr "Тіркелгі жасалды!"
@@ -1968,6 +1986,9 @@ msgstr "Мысал: \"Кел, Миша, тағы да жасайық\" (\"meme_f
 msgid "rust, loud, funny"
 msgstr "тот, қатты, күлкілі"
 
+msgid "Популярные теги:"
+msgstr "Танымал тегтер:"
+
 msgid "Add up to"
 msgstr "Қосу"
 
@@ -2244,6 +2265,228 @@ msgstr "Пайдаланушы бұғаттаудан сәтті шығарыл�
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Back to main"
+msgstr "Басты бетке қайту"
+
+msgid "Welcome, VIP Dominator!"
+msgstr "Қош келдіңіз, VIP Dominator!"
+
+msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
+msgstr "Элиталық мәртебеңіз белсенді. .ZIP пакеттерін бір кликпен, кідіріссіз және жарнамасыз алыңыз."
+
+msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgstr "SOUNDPAD ҮШІН 1-КЛИКТІ .ZIP ПАКЕТТЕРІ"
+
+msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgstr "Дыбыс беттерін толықтай бір .ZIP архив ретінде жүктеп алыңыз, кідіріссіз жүктеу, шексіз FX экспорты және жарнамасыз қолжетімділік."
+
+msgid "1-Click .ZIP Packs"
+msgstr "1-клик .ZIP пакеттері"
+
+msgid "Instant Downloads"
+msgstr "Лезде жүктеу"
+
+msgid "Unlimited FX & TikTok"
+msgstr "Шексіз FX және TikTok"
+
+msgid "100% Ad-Free"
+msgstr "100% жарнамасыз"
+
+msgid "Active Dominator Mode"
+msgstr "Белсенді Dominator режимі"
+
+msgid "Active in this browser without registration."
+msgstr "Тіркелусіз осы браузерде белсенді."
+
+msgid "Expires:"
+msgstr "Мерзімі аяқталуы:"
+
+msgid "Extend 7 days"
+msgstr "7 күнге ұзарту"
+
+msgid "Extend 30 days"
+msgstr "30 күнге ұзарту"
+
+msgid "Upgrade Lifetime"
+msgstr "Өмірлікке жаңарту"
+
+msgid "You unlocked lifetime dominance."
+msgstr "Сіз өмірлік үстемдікті аштыңыз."
+
+msgid "INSTANT • NO SIGNUP"
+msgstr "ЛЕЗДЕ • ТІРКЕЛУСІЗ"
+
+msgid "Pay in 1 click from PC (QR) or mobile via"
+msgstr "ПК-ден (QR) немесе мобильді құрылғыдан 1 кликпен төлеңіз:"
+
+msgid "or"
+msgstr "немесе"
+
+msgid "7 DAYS"
+msgstr "7 КҮН"
+
+msgid "Weekly"
+msgstr "Апталық"
+
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr "Рейдтер, Discord лоббилері және TikTok импорты үшін бір апталық толық VIP қолжетімділік."
+
+msgid "7 days • ~10.7★/day"
+msgstr "7 күн • ~10.7★/күн"
+
+msgid "Get 7 Days"
+msgstr "7 күн алу"
+
+msgid "POPULAR"
+msgstr "ТАНЫМАЛ"
+
+msgid "Monthly"
+msgstr "Ай сайын"
+
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr "Күн сайынғы ең тиімді баға. Шексіз FX экспорты, .ZIP плейлисттері және TikTok импорты."
+
+msgid "30 days • ~5.8★/day — 2x better value!"
+msgstr "30 күн • ~5.8★/күн — 2 есе тиімдірек!"
+
+msgid "Get Month"
+msgstr "Ай алу"
+
+msgid "FOREVER"
+msgstr "МӘҢГІЛІК"
+
+msgid "Lifetime"
+msgstr "Өмірлік"
+
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr "Бір рет төлеңіз, мәңгілікке үстем болыңыз. Қайталанатын төлемдер жоқ, мерзімі бітпейді."
+
+msgid "Pays off in 3.5 mo"
+msgstr "3.5 айда өтейді"
+
+msgid "Get Lifetime"
+msgstr "Өмірлік алу"
+
+msgid "Try • 3 Days"
+msgstr "Сынап көріңіз • 3 күн"
+
+msgid "Just want to test it out? 3-Day Trial VIP —"
+msgstr "Тек тексеріп көргіңіз келе ме? 3 күндік VIP сынақ мерзімі —"
+
+msgid "Try 3 Days"
+msgstr "3 күн сынау"
+
+msgid "Have a VIP Promo Code?"
+msgstr "VIP промокодыңыз бар ма?"
+
+msgid "Purchased VIP as a guest via Telegram Stars or CryptoBot? Paste your UWU-... code below — activates instantly even without an account."
+msgstr "VIP-ті Telegram Stars немесе CryptoBot арқылы қонақ ретінде сатып алдыңыз ба? UWU-... кодыңызды төменге қойыңыз — аккаунтсыз-ақ лезде белсендіріледі."
+
+msgid "Activate"
+msgstr "Белсендіру"
+
+msgid "Compare the reality"
+msgstr "Шындықты салыстыру"
+
+msgid "Feature"
+msgstr "Функция"
+
+msgid "Free"
+msgstr "Тегін"
+
+msgid "Download whole soundboards & playlists as one Soundpad-ready archive"
+msgstr "Барлық саундбордтар мен плейлисттерді Soundpad-қа дайын бір архив ретінде жүктеу"
+
+msgid "1 by 1 only"
+msgstr "Тек біртіндеп"
+
+msgid "Full pack .ZIP in 1 click"
+msgstr "Бір ретпен толық .ZIP пакеті"
+
+msgid "Instant Sound Downloads"
+msgstr "Дереу дыбыстарды жүктеу"
+
+msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgstr "Күту уақыты жоқ (күніне 3 қонақ немесе 6 тіркелген пайдаланушы үшін)"
+
+msgid "Delay after 3–6/day"
+msgstr "Күту уақыты (күніне 3–6 реттен кейін)"
+
+msgid "Instant & Unlimited"
+msgstr "Дереу және шексіз"
+
+msgid "Ad-Free Experience"
+msgstr "Жарнамасыз қолдану"
+
+msgid "Zero banners or native ad cards anywhere on the site"
+msgstr "Сайттың еш жерінде баннерлер мен жарнамалық карталар жоқ"
+
+msgid "Ads & banners"
+msgstr "Жарнамалар мен баннерлер"
+
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr "Аудио FX экспорт (Bass Boost / Ear-Rape / Speed)"
+
+msgid "Preview is free for all; export modified WAVs"
+msgstr "Алдын ала тыңдау тегін; өзгертілген WAV файлдарын экспорттау"
+
+msgid "50 PAW per export"
+msgstr "Әр экспорт үшін 50 PAW"
+
+msgid "Unlimited free exports"
+msgstr "Шексіз тегін экспорт"
+
+msgid "TikTok & URL Sound Import"
+msgstr "TikTok және URL арқылы дыбыс жүктеу"
+
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr "TikTok немесе тікелей URL-ден дыбыстарды алу және жүктеу"
+
+msgid "2 imports per day"
+msgstr "Күніне 2 рет жүктеу"
+
+msgid "Unlimited imports + Audio Trimmer"
+msgstr "Шексіз жүктеу + Аудио триммер"
+
+msgid "Playlists & Sound Capacity"
+msgstr "Плейлисттер мен дыбыс сыйымдылығы"
+
+msgid "Keep your tactical audio arsenal organized"
+msgstr "Өзіңіздің тактикалық аудио арсеналыңызды реттеңіз"
+
+msgid "2 playlists (20 sounds max)"
+msgstr "2 плейлист (максимум 20 дыбыс)"
+
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr "Шексіз плейлисттер және 10 000 дыбыс"
+
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr "Лобби мәртебесі / Никнейм және визуалды безендіру"
+
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr "Пікірлерде, рейтингтерде, аватарлар мен мұқабаларда көріну"
+
+msgid "Static avatar & default nick"
+msgstr "Статикалық аватар және стандартты никнейм"
+
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr "GIF аватарлар, арнайы мұқабалар және жарқыраған никнейм"
+
+msgid "Claim VIP Status"
+msgstr "VIP мәртебесін алу"
+
+msgid "Extend VIP Access"
+msgstr "VIP қолданысын ұзарту"
+
+msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ немесе CryptoBot (USDT, TON, BTC)"
+
+msgid "Activation failed."
+msgstr "Белсендіру сәтсіз аяқталды."
+
+msgid "Network error. Please try again."
+msgstr "Желілік қате. Қайтадан көріңіз."
+
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "VIP-блок іске қосылды. Жазылымыңыздың мерзімі аяқталды."
 
@@ -2318,6 +2561,30 @@ msgstr "Steam тобы"
 
 msgid "Total sounds"
 msgstr "Барлық дыбыстар"
+
+msgid "Required Step"
+msgstr "Міндетті қадам"
+
+msgid "Verify Your Date of Birth"
+msgstr "Туған күніңізді растаңыз"
+
+msgid "Per our"
+msgstr "Біздің"
+
+msgid "you must enter your real date of birth (13+ requirement) to continue using UwUpad. Otherwise, you cannot use the site."
+msgstr "UwUpad-ты пайдалануды жалғастыру үшін нақты туған күніңізді енгізуіңіз керек (13+ талабы). Әйтпесе, сайтты пайдалана алмайсыз."
+
+msgid "I confirm that I entered my honest date of birth and agree to the"
+msgstr "Мен туған күнімді шынымен енгізгенімді растаймын және келесіге келісемін:"
+
+msgid "Save & Continue"
+msgstr "Сақтау және жалғастыру"
+
+msgid "Please select your date of birth."
+msgstr "Өтінеміз, туған күніңізді таңдаңыз."
+
+msgid "Could not save date of birth."
+msgstr "Туған күнді сақтау мүмкін болмады."
 
 msgid "Notifications"
 msgstr "Хабарландырулар"
@@ -2535,12 +2802,6 @@ msgstr "Soundpad үшін дайын жинақтарды жүктеңіз"
 msgid "Daily"
 msgstr "Күнделікті"
 
-msgid "Weekly"
-msgstr "Апталық"
-
-msgid "Monthly"
-msgstr "Ай сайын"
-
 msgid "Download Top 50 Sounds"
 msgstr "Ең танымал 50 дыбысты жүктеу"
 
@@ -2549,6 +2810,18 @@ msgstr "Бұл пакетте ең танымал 50 дыбыс бар."
 
 msgid "ready for Soundpad."
 msgstr "Soundpad-қа дайын."
+
+msgid "Quick Start • No Signup Needed"
+msgstr "Тез бастау • Тіркелудің қажеті жоқ"
+
+msgid "3 Days of VIP: all .ZIP packs, 100% Ad-Free, and instant downloads."
+msgstr "3 күндік VIP: барлық .ZIP пакеттері, 100% жарнамасыз және дереу жүктеу."
+
+msgid "Get VIP from 35★"
+msgstr "VIP-ті 35★ арқылы алыңыз"
+
+msgid "Pay via Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ немесе CryptoBot (USDT, TON, BTC) арқылы төлеу"
 
 msgid "No sound playing"
 msgstr "Дыбыс ойнатылмай жатыр"
@@ -2573,9 +2846,6 @@ msgstr "Браузердің оң жақ жоғарғы бұрышындағы �
 
 msgid "Find in the list"
 msgstr "Тізімнен табыңыз"
-
-msgid "or"
-msgstr "немесе"
 
 msgid "Click on the extension and press"
 msgstr "Кеңейткішке шертіп, басыңыз"
@@ -2808,11 +3078,95 @@ msgstr "қолдау"
 msgid "Return to site"
 msgstr "Сайтқа қайтыңыз"
 
+msgid "Video Editing (SFX)"
+msgstr "Видео монтаждау (SFX)"
+
+msgid "Memes"
+msgstr "Мемдер"
+
+msgid "Gaming"
+msgstr "Ойындар"
+
+msgid "Reactions"
+msgstr "Реакциялар"
+
+msgid "More topics..."
+msgstr "Басқа тақырыптар..."
+
+msgid "Anime"
+msgstr "Аниме"
+
+msgid "Screams / Jump Scares"
+msgstr "Ұрыс / Қорқынышты дыбыстар"
+
+msgid "Dialogues / Quotes"
+msgstr "Диалогтар / Цитаталар"
+
+msgid "Brainrot / Post-irony"
+msgstr "Brainrot / Пост-ирония"
+
+msgid "Nature / Ambience"
+msgstr "Табиғат / Амбиент"
+
+msgid "Horror / Mystery"
+msgstr "Қорқынышты / Мистика"
+
+msgid "Retro 8-bit"
+msgstr "Ретро 8-бит"
+
+msgid "Weapons / Warfare"
+msgstr "Қ무 / Соғыс"
+
+msgid "Profanity / Aggression"
+msgstr "Сөзбұзақылық / Агрессия"
+
+msgid "Relevance"
+msgstr "Өзектілігі"
+
+msgid "Shortest first"
+msgstr "Алдымен қысқалары"
+
+msgid "Longest first"
+msgstr "Алдымен ұзындары"
+
+msgid "Clean first"
+msgstr "Алдымен тазалары"
+
+msgid "max s"
+msgstr "max с"
+
+msgid "Not loud"
+msgstr "Қатты емес"
+
 msgid "Very popular (100-500 downloads)"
 msgstr "Өте танымал (100-500 жүктеу)"
 
 msgid "Extremely popular (>500 downloads)"
 msgstr "Өте танымал (>500 жүктеу)"
+
+msgid "Hide explicit/profanity sounds everywhere"
+msgstr "Әдепсіз/сөзбұзақы дыбыстарды барлық жерде жасыру"
+
+msgid "No Explicit"
+msgstr "Әдепсіз контентсіз"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Тінтуірді үстіне апару арқылы дыбысты автоматты түрде қосу"
+
+msgid "Hover to Play"
+msgstr "Ойнату үшін үстіне апару"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "Осы беттегі барлық дыбыстарды .ZIP пакет ретінде жүктеу"
+
+msgid "Download Pack (.ZIP)"
+msgstr "Пакетті жүктеу (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "URL арқылы дыбыс импорттау (TikTok, аудио)"
+
+msgid "Import URL"
+msgstr "URL импорттау"
 
 msgid "Toggle BETA personalization"
 msgstr "BETA персонализациясын қосыңыз"
@@ -2849,9 +3203,6 @@ msgstr "Не тыңдағың келеді?"
 
 msgid "Get VIP"
 msgstr "VIP алу"
-
-msgid "Import URL"
-msgstr "URL импорттау"
 
 msgid "My Music Profile"
 msgstr "Сіздің музыкалық профиль"
@@ -3205,6 +3556,27 @@ msgstr "Қолдауыңыз үшін рахмет! Бұл біз үшін өт�
 
 msgid "Your Order ID is:"
 msgstr "Сіздің тапсырыс ID:"
+
+msgid "Your VIP promo code is ready!"
+msgstr "Сіздің VIP промокодыңыз дайын!"
+
+msgid "Copy the code or activate VIP in 1 click (no signup required):"
+msgstr "Кодты көшіріңіз немесе 1 рет басу арқылы VIP-ты белсендіріңіз (тіркелудің қажеті жоқ):"
+
+msgid "Copy"
+msgstr "Көшіру"
+
+msgid "Activate VIP in 1 Click"
+msgstr "VIP-ты 1 рет басумен белсендіру"
+
+msgid "Confirming payment & generating your VIP code..."
+msgstr "Төлем расталуда және VIP кодын жасауда..."
+
+msgid "Copied!"
+msgstr "Көшірілді!"
+
+msgid "VIP activated!"
+msgstr "VIP белсендірілді!"
 
 msgid "Empty URL"
 msgstr "Бос URL"

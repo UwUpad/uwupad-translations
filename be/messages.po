@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:25+0000\n"
+"POT-Creation-Date: 2026-12-18 01:39+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: be <LL@li.org>\n"
@@ -1639,8 +1639,26 @@ msgstr "Зарэгіструйцеся на UwUpad"
 msgid "Create Account"
 msgstr "Стварыць уліковы запіс"
 
+msgid "Date of Birth"
+msgstr "Дата нараджэння"
+
+msgid "Please enter your real date of birth — required by our Terms of Use and cannot be changed later."
+msgstr "Увесьце, унесіце сябе сапраўдную дату нараджэння — яна патрэбная для нашых Условаў выкарыстання і не можа змяніцца пазней."
+
+msgid "I confirm that I entered my honest date of birth and accept the"
+msgstr "Я падтверджваю, што ўнёс сябе ўжоўную дату нараджэння і прымаю"
+
+msgid "Terms of Use"
+msgstr "Условы выкарыстання"
+
 msgid "Already have an account?"
 msgstr "Ужо ёсць уліковы запіс?"
+
+msgid "Please enter your date of birth."
+msgstr "Увесьце, унесіце дату нараджэння."
+
+msgid "Please confirm your honest date of birth and accept our Terms of Use."
+msgstr "Увесьце, падтверджіце сябе ўжоўную дату нараджэння і прымяніце нашыя Условы выкарыстання."
 
 msgid "Account created!"
 msgstr "Акаўнт створаны!"
@@ -1968,6 +1986,9 @@ msgstr "Прыклад: \"Давай, Міша, зробім яшчэ раз\" (
 msgid "rust, loud, funny"
 msgstr "руст, гучна, смешна"
 
+msgid "Популярные теги:"
+msgstr "Папулярныя тэгі,"
+
 msgid "Add up to"
 msgstr "Дадаць да"
 
@@ -2244,6 +2265,228 @@ msgstr "Карыстальнік паспяхова разблакаваны."
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Back to main"
+msgstr "Назад да галоўнай"
+
+msgid "Welcome, VIP Dominator!"
+msgstr "Добры дзень, VIP Домінатар!"
+
+msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
+msgstr "Ваша еліта статус актыўны. Заберіце 1-клак .ZIP пакеты з нуля заўсёдыўных затягіў і нуляга рэклам."
+
+msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgstr "1-КЛІК .ZIP ПАКЕТЫ ДЛЯ SOUNDPAD"
+
+msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgstr "Заберіце цялыя старыя старыя як адзін .ZIP архів, скачайте адразу з нуля заўсёдыўных затягіў, нескаеннага экспарту FX & нуляга рэклам."
+
+msgid "1-Click .ZIP Packs"
+msgstr "1-клак .ZIP пакеты"
+
+msgid "Instant Downloads"
+msgstr "Імгненныя дадзенні"
+
+msgid "Unlimited FX & TikTok"
+msgstr "Неконечныя FX & TikTok"
+
+msgid "100% Ad-Free"
+msgstr "100% без рэклам"
+
+msgid "Active Dominator Mode"
+msgstr "Активны рэжым Домінатар"
+
+msgid "Active in this browser without registration."
+msgstr "Активна ў гэтым браузэрэ без рэгістрацыі."
+
+msgid "Expires:"
+msgstr "Застаіцца:"
+
+msgid "Extend 7 days"
+msgstr "Працягнуць на 7 дзн."
+
+msgid "Extend 30 days"
+msgstr "Працягнуць на 30 дзн."
+
+msgid "Upgrade Lifetime"
+msgstr "Аглядзіць на вечныя"
+
+msgid "You unlocked lifetime dominance."
+msgstr "Вы разбалавалі вечныя домінацыю."
+
+msgid "INSTANT • NO SIGNUP"
+msgstr "ІМГНЕННАЯ • БЕЗ РЭГІСТРАЦЫІ"
+
+msgid "Pay in 1 click from PC (QR) or mobile via"
+msgstr "Аплацівайце ў 1 клак з ПК (QR) або з мабілету праз"
+
+msgid "or"
+msgstr "або"
+
+msgid "7 DAYS"
+msgstr "7 ДНІВ"
+
+msgid "Weekly"
+msgstr "Штотыдзень"
+
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr "Поўны доступ VIP на ту 7 дзн. з рэйдыў, лоббі Discord і імпартам TikTok."
+
+msgid "7 days • ~10.7★/day"
+msgstr "7 дзн. • ~10.7★/дзн."
+
+msgid "Get 7 Days"
+msgstr "Аб'язнейце 7 дзн."
+
+msgid "POPULAR"
+msgstr "ПАПУЛЯРНЫ"
+
+msgid "Monthly"
+msgstr "Штомесяц"
+
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr "Найкінівае за дзн. Неконечныя FX экспарты, .ZIP плейлісты і імпарты TikTok."
+
+msgid "30 days • ~5.8★/day — 2x better value!"
+msgstr "30 дзн. • ~5.8★/дзн. — 2x кінівае!"
+
+msgid "Get Month"
+msgstr "Аб'язнейце месяц"
+
+msgid "FOREVER"
+msgstr "ДАВЕДЛІ"
+
+msgid "Lifetime"
+msgstr "Вечныя"
+
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr "Аплацівайце адзін раз, дакінуць домінацыю. Без пагатоўных аплатак, не застаеся."
+
+msgid "Pays off in 3.5 mo"
+msgstr "Афармлюецца за 3.5 мес."
+
+msgid "Get Lifetime"
+msgstr "Аб'язнейце вечныя"
+
+msgid "Try • 3 Days"
+msgstr "Спробуй • 3 дзн."
+
+msgid "Just want to test it out? 3-Day Trial VIP —"
+msgstr "Цікавы толькі пераканаць гэта? 3-днёвы трай-тур VIP —"
+
+msgid "Try 3 Days"
+msgstr "Спробуй 3 дзн."
+
+msgid "Have a VIP Promo Code?"
+msgstr "Маеце VIP промакод?"
+
+msgid "Purchased VIP as a guest via Telegram Stars or CryptoBot? Paste your UWU-... code below — activates instantly even without an account."
+msgstr "Куплена VIP як гость праз Telegram Stars або CryptoBot? Уставіце ваш UWU-... код нізу — ён актыўны адразу нават без аккаунта."
+
+msgid "Activate"
+msgstr "Активуваць"
+
+msgid "Compare the reality"
+msgstr "Парадакуйте рэалітэ"
+
+msgid "Feature"
+msgstr "Функцыя"
+
+msgid "Free"
+msgstr "Бясплатна"
+
+msgid "Download whole soundboards & playlists as one Soundpad-ready archive"
+msgstr "Спампоўвай усе саундборды і плэйлісты адным архівам для Soundpad"
+
+msgid "1 by 1 only"
+msgstr "Толькі па адным"
+
+msgid "Full pack .ZIP in 1 click"
+msgstr "Поўны пакет .ZIP у 1 клік"
+
+msgid "Instant Sound Downloads"
+msgstr "Хуткі спампоў у мягкі момант"
+
+msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgstr "Без чакання пасля 3 спампоў для гасцей або 6 для зарэгістраваных"
+
+msgid "Delay after 3–6/day"
+msgstr "Чаканьне пасля 3–6 спампоў у дзень"
+
+msgid "Instant & Unlimited"
+msgstr "Хутка і без абмежаванняў"
+
+msgid "Ad-Free Experience"
+msgstr "Без рэкламы"
+
+msgid "Zero banners or native ad cards anywhere on the site"
+msgstr "Ніякiх банераў ці рэкламных карт на сайце"
+
+msgid "Ads & banners"
+msgstr "Рэклама і банеры"
+
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr "Экспарты аўдыя-эфектаў (Bass Boost / Ear-Rape / Speed)"
+
+msgid "Preview is free for all; export modified WAVs"
+msgstr "Прэв'ю бясплатна для ўсіх; экспартуй мадыфікаваныя WAV"
+
+msgid "50 PAW per export"
+msgstr "50 PAW за экспарт"
+
+msgid "Unlimited free exports"
+msgstr "Няабмежаваныя бясплатныя экспарты"
+
+msgid "TikTok & URL Sound Import"
+msgstr "Імпорт гукаў з TikTok і па URL"
+
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr "Даставай і загружай гукі з TikTok або па прамых спасылках"
+
+msgid "2 imports per day"
+msgstr "2 імпарты ў дзень"
+
+msgid "Unlimited imports + Audio Trimmer"
+msgstr "Няабмежаваныя імпарты + Трымер аўдыя"
+
+msgid "Playlists & Sound Capacity"
+msgstr "Плэйлісты і аб'ём гукаў"
+
+msgid "Keep your tactical audio arsenal organized"
+msgstr "Твой тактычны аўдыя-арсенал будзе ў парадку"
+
+msgid "2 playlists (20 sounds max)"
+msgstr "2 плэйлісты (макс. 20 гукаў)"
+
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr "Няабмежаваныя плэйлісты і 10 000 гукаў"
+
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr "Статус у лобі / Нік і візуальны стыль"
+
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr "Выгляд у каментах, рэйтынгах, аватарках і каверых"
+
+msgid "Static avatar & default nick"
+msgstr "Звычайная аватарка і стандартны нік"
+
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr "GIF-аватаркі, кастомныя каверы і сяраваты нік"
+
+msgid "Claim VIP Status"
+msgstr "Атрымаць VIP статус"
+
+msgid "Extend VIP Access"
+msgstr "Прадляць VIP доступ"
+
+msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ або CryptoBot (USDT, TON, BTC)"
+
+msgid "Activation failed."
+msgstr "Памылка актывацыі."
+
+msgid "Network error. Please try again."
+msgstr "Памылка сеткі. Паспрабуй яшчэ раз."
+
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "Уключана VIP-блакіроўка. Твая падпіска скончылася."
 
@@ -2318,6 +2561,30 @@ msgstr "Група ў Steam"
 
 msgid "Total sounds"
 msgstr "Усяго гукаў"
+
+msgid "Required Step"
+msgstr "Неабходны крок"
+
+msgid "Verify Your Date of Birth"
+msgstr "Пацвердзі дату нараджэння"
+
+msgid "Per our"
+msgstr "Згодна з нашымі"
+
+msgid "you must enter your real date of birth (13+ requirement) to continue using UwUpad. Otherwise, you cannot use the site."
+msgstr "ты павінен увайсці сваю сапраўдную дату нараджэння (патрабаванне 13+), каб працягнуць карыстацца UwUpad. Інакш ты не зможаш карыстацца сайтам."
+
+msgid "I confirm that I entered my honest date of birth and agree to the"
+msgstr "Я пацвярджаю, што ўвёў сваю сапраўдную дату нараджэння, і згодны з"
+
+msgid "Save & Continue"
+msgstr "Захаваць і працягнуць"
+
+msgid "Please select your date of birth."
+msgstr "Калі ласка, выберы сваю дату нараджэння."
+
+msgid "Could not save date of birth."
+msgstr "Не ўдалося захаваць дату нараджэння."
 
 msgid "Notifications"
 msgstr "Апавяшчэнні"
@@ -2535,12 +2802,6 @@ msgstr "Спампоўвай гатовыя калекцыі для Soundpad"
 msgid "Daily"
 msgstr "Штодзённа"
 
-msgid "Weekly"
-msgstr "Штотыдзень"
-
-msgid "Monthly"
-msgstr "Штомесяц"
-
 msgid "Download Top 50 Sounds"
 msgstr "Спампаваць 50 лепшых гукаў"
 
@@ -2549,6 +2810,18 @@ msgstr "Гэты пакет утрымлівае 50 самых папулярн�
 
 msgid "ready for Soundpad."
 msgstr "Гатовы для Soundpad."
+
+msgid "Quick Start • No Signup Needed"
+msgstr "Хуткі старт • Рэгістрацыя не патрэбна"
+
+msgid "3 Days of VIP: all .ZIP packs, 100% Ad-Free, and instant downloads."
+msgstr "3 дні VIP: усе .ZIP пакеты, 100% без рэкламы і хуткія спампоўкі."
+
+msgid "Get VIP from 35★"
+msgstr "VIP ад 35★"
+
+msgid "Pay via Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Плаці праз Telegram Stars ★ або CryptoBot (USDT, TON, BTC)"
 
 msgid "No sound playing"
 msgstr "Няма сэнду, што грае"
@@ -2573,9 +2846,6 @@ msgstr "Націсніце на значок пашырэння (пазл) у п
 
 msgid "Find in the list"
 msgstr "Знайдзіце ў спісе"
-
-msgid "or"
-msgstr "або"
 
 msgid "Click on the extension and press"
 msgstr "Націсніце на пашырэнне і націсніце"
@@ -2808,11 +3078,95 @@ msgstr "падтрымка"
 msgid "Return to site"
 msgstr "Вярнуцца на сайт"
 
+msgid "Video Editing (SFX)"
+msgstr "Монтаж відэа (SFX)"
+
+msgid "Memes"
+msgstr "Мемы"
+
+msgid "Gaming"
+msgstr "Геймінг"
+
+msgid "Reactions"
+msgstr "Рэакцыі"
+
+msgid "More topics..."
+msgstr "Яшчэ тэмы..."
+
+msgid "Anime"
+msgstr "Аніме"
+
+msgid "Screams / Jump Scares"
+msgstr "Крыкі / Скрымеры"
+
+msgid "Dialogues / Quotes"
+msgstr "Дыялогаў / Цытаты"
+
+msgid "Brainrot / Post-irony"
+msgstr "Брэйнрот / Пост-іронія"
+
+msgid "Nature / Ambience"
+msgstr "Прырода / Атмасфера"
+
+msgid "Horror / Mystery"
+msgstr "Жахі / Таемнічыя"
+
+msgid "Retro 8-bit"
+msgstr "Ретра 8-bit"
+
+msgid "Weapons / Warfare"
+msgstr "Зброя / Вайна"
+
+msgid "Profanity / Aggression"
+msgstr "Мат / Агрэсія"
+
+msgid "Relevance"
+msgstr "Па аднасабнасці"
+
+msgid "Shortest first"
+msgstr "Спочатку кароткія"
+
+msgid "Longest first"
+msgstr "Спочатку доўгія"
+
+msgid "Clean first"
+msgstr "Спочатку чыстыя"
+
+msgid "max s"
+msgstr "макс с"
+
+msgid "Not loud"
+msgstr "Не галосная"
+
 msgid "Very popular (100-500 downloads)"
 msgstr "Вельмі папулярны (100-500 спамповак)"
 
 msgid "Extremely popular (>500 downloads)"
 msgstr "Надзвычай папулярны (>500 спамповак)"
+
+msgid "Hide explicit/profanity sounds everywhere"
+msgstr "Хаваць нецензурныя гукі ўсюды"
+
+msgid "No Explicit"
+msgstr "Без нецензурнай"
+
+msgid "Auto-play sound preview on hover"
+msgstr "Аўтавупрацоўка перадпросматра гуку пры наведзенні"
+
+msgid "Hover to Play"
+msgstr "Наведзі, каб гучыць"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "Спампаваць усе гукі на старонцы як .ZIP-архів"
+
+msgid "Download Pack (.ZIP)"
+msgstr "Спампаваць пак (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "Імпартаваць гук з URL (TikTok, аўдыё)"
+
+msgid "Import URL"
+msgstr "Імпорт URL"
 
 msgid "Toggle BETA personalization"
 msgstr "Пераключыць БЕТА персаналізацыю"
@@ -2849,9 +3203,6 @@ msgstr "Што хочаш паслухаць?"
 
 msgid "Get VIP"
 msgstr "Атрымаць VIP"
-
-msgid "Import URL"
-msgstr "Імпорт URL"
 
 msgid "My Music Profile"
 msgstr "Мой музыкальны прафіль"
@@ -3205,6 +3556,27 @@ msgstr "Дзякуй за вашу падтрымку! Гэта вельмі в�
 
 msgid "Your Order ID is:"
 msgstr "Ваш ID замовы:"
+
+msgid "Your VIP promo code is ready!"
+msgstr "Твой VIP-прама-код гатовы!"
+
+msgid "Copy the code or activate VIP in 1 click (no signup required):"
+msgstr "Скапіруй код або актывавай VIP за 1 клік (без рэгістрацыі):"
+
+msgid "Copy"
+msgstr "Скапіраваць"
+
+msgid "Activate VIP in 1 Click"
+msgstr "Актываваць VIP за 1 клік"
+
+msgid "Confirming payment & generating your VIP code..."
+msgstr "Падтверджанне оплаты і генераванне твайго VIP-коду..."
+
+msgid "Copied!"
+msgstr "Скапіравана!"
+
+msgid "VIP activated!"
+msgstr "VIP актываваны!"
 
 msgid "Empty URL"
 msgstr "Пусты URL"

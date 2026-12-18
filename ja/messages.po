@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:25+0000\n"
+"POT-Creation-Date: 2026-12-18 01:39+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -1642,8 +1642,26 @@ msgstr "UwUpadに登録する"
 msgid "Create Account"
 msgstr "アカウントを作成"
 
+msgid "Date of Birth"
+msgstr "生年月日"
+
+msgid "Please enter your real date of birth — required by our Terms of Use and cannot be changed later."
+msgstr "正確な生年月日を入力してください。利用規約により必須となっており、後から変更することはできません。"
+
+msgid "I confirm that I entered my honest date of birth and accept the"
+msgstr "正確な生年月日を入力したことを確認し、以下の"
+
+msgid "Terms of Use"
+msgstr "利用規約"
+
 msgid "Already have an account?"
 msgstr "すでにアカウントをお持ちですか？"
+
+msgid "Please enter your date of birth."
+msgstr "生年月日を入力してください。"
+
+msgid "Please confirm your honest date of birth and accept our Terms of Use."
+msgstr "正確な生年月日を入力し、利用規約に同意してください。"
 
 msgid "Account created!"
 msgstr "アカウントを作成しました！"
@@ -1971,6 +1989,9 @@ msgstr "例: \"さあミーシャ、もう一度やろう\" (\"meme_funny_123\" 
 msgid "rust, loud, funny"
 msgstr "rust, loud, funny (タグ例)"
 
+msgid "Популярные теги:"
+msgstr "人気のタグ:"
+
 msgid "Add up to"
 msgstr "最大で追加"
 
@@ -2247,6 +2268,228 @@ msgstr "ユーザーのBANを解除しました。"
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP会員"
 
+msgid "Back to main"
+msgstr "メインに戻る"
+
+msgid "Welcome, VIP Dominator!"
+msgstr "ようこそ、VIP Dominator！"
+
+msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
+msgstr "エリートステータスが有効です。遅延なし・広告なしで、1クリックで .ZIP パックを入手しましょう。"
+
+msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgstr "サウンドパッド用 1クリック .ZIP パック"
+
+msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgstr "サウンドページ全体を1つの .ZIP アーカイブとして取得。遅延なしの即時ダウンロード、無制限の FX エクスポート、広告なしを実現。"
+
+msgid "1-Click .ZIP Packs"
+msgstr "1クリック .ZIP パック"
+
+msgid "Instant Downloads"
+msgstr "即時ダウンロード"
+
+msgid "Unlimited FX & TikTok"
+msgstr "無制限の FX & TikTok"
+
+msgid "100% Ad-Free"
+msgstr "広告 100% なし"
+
+msgid "Active Dominator Mode"
+msgstr "Dominator モード有効"
+
+msgid "Active in this browser without registration."
+msgstr "このブラウザで登録なしで有効になっています。"
+
+msgid "Expires:"
+msgstr "有効期限:"
+
+msgid "Extend 7 days"
+msgstr "7日間延長"
+
+msgid "Extend 30 days"
+msgstr "30日間延長"
+
+msgid "Upgrade Lifetime"
+msgstr "ライフタイムにアップグレード"
+
+msgid "You unlocked lifetime dominance."
+msgstr "ライフタイム・ドミネーションをアンロックしました。"
+
+msgid "INSTANT • NO SIGNUP"
+msgstr "即時 • 登録不要"
+
+msgid "Pay in 1 click from PC (QR) or mobile via"
+msgstr "PC (QR) またはモバイルから 1クリックで支払い"
+
+msgid "or"
+msgstr "または"
+
+msgid "7 DAYS"
+msgstr "7日間"
+
+msgid "Weekly"
+msgstr "ウィークリー"
+
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr "1週間のレイド、Discord ロビー、TikTok インポートのためのフル VIP アクセス。"
+
+msgid "7 days • ~10.7★/day"
+msgstr "7日間 • 約 10.7★/日"
+
+msgid "Get 7 Days"
+msgstr "7日間プランを入手"
+
+msgid "POPULAR"
+msgstr "人気"
+
+msgid "Monthly"
+msgstr "月額"
+
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr "1日あたりのコスパ最強。無制限の FX エクスポート、.ZIP プレイリスト、TikTok インポートが利用可能。"
+
+msgid "30 days • ~5.8★/day — 2x better value!"
+msgstr "30日間 • 約 5.8★/日 — 2倍お得！"
+
+msgid "Get Month"
+msgstr "1ヶ月プランを入手"
+
+msgid "FOREVER"
+msgstr "永遠に"
+
+msgid "Lifetime"
+msgstr "ライフタイム"
+
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr "一度の支払いで、永遠に君臨。継続課金なし、期限もありません。"
+
+msgid "Pays off in 3.5 mo"
+msgstr "3.5ヶ月で元が取れます"
+
+msgid "Get Lifetime"
+msgstr "ライフタイムプランを入手"
+
+msgid "Try • 3 Days"
+msgstr "お試し • 3日間"
+
+msgid "Just want to test it out? 3-Day Trial VIP —"
+msgstr "まずは試してみたいですか？ 3日間 VIP トライアル —"
+
+msgid "Try 3 Days"
+msgstr "3日間試す"
+
+msgid "Have a VIP Promo Code?"
+msgstr "VIP プロモーションコードをお持ちですか？"
+
+msgid "Purchased VIP as a guest via Telegram Stars or CryptoBot? Paste your UWU-... code below — activates instantly even without an account."
+msgstr "Telegram Stars または CryptoBot を通じてゲストとして VIP を購入しましたか？ 下に UWU-... コードを貼り付けてください。アカウントがなくても即座に有効化されます。"
+
+msgid "Activate"
+msgstr "有効化する"
+
+msgid "Compare the reality"
+msgstr "違いを実感してください"
+
+msgid "Feature"
+msgstr "機能"
+
+msgid "Free"
+msgstr "無料"
+
+msgid "Download whole soundboards & playlists as one Soundpad-ready archive"
+msgstr "サウンドボードとプレイリストをSoundpad対応アーカイブとして一括ダウンロード"
+
+msgid "1 by 1 only"
+msgstr "1つずつのみ"
+
+msgid "Full pack .ZIP in 1 click"
+msgstr "1クリックで全パックを.ZIPで保存"
+
+msgid "Instant Sound Downloads"
+msgstr "サウンドの即時ダウンロード"
+
+msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgstr "ゲストは1日3回、ログインユーザーは1日6回まで待ち時間なし"
+
+msgid "Delay after 3–6/day"
+msgstr "1日3〜6回後に待ち時間あり"
+
+msgid "Instant & Unlimited"
+msgstr "即時＆無制限"
+
+msgid "Ad-Free Experience"
+msgstr "広告なし体験"
+
+msgid "Zero banners or native ad cards anywhere on the site"
+msgstr "サイト内のどこにもバナーや広告カードが表示されません"
+
+msgid "Ads & banners"
+msgstr "広告・バナーあり"
+
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr "オーディオFX書き出し (Bass Boost / Ear-Rape / Speed)"
+
+msgid "Preview is free for all; export modified WAVs"
+msgstr "プレビューは全員無料。加工したWAVの書き出しが可能"
+
+msgid "50 PAW per export"
+msgstr "1回の書き出しにつき 50 PAW"
+
+msgid "Unlimited free exports"
+msgstr "書き出し無制限"
+
+msgid "TikTok & URL Sound Import"
+msgstr "TikTok & URLからのサウンド取り込み"
+
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr "TikTokや直接URLからサウンドを抽出してアップロード"
+
+msgid "2 imports per day"
+msgstr "1日2回まで"
+
+msgid "Unlimited imports + Audio Trimmer"
+msgstr "取り込み無制限 + オーディオトリマー"
+
+msgid "Playlists & Sound Capacity"
+msgstr "プレイリスト & サウンド容量"
+
+msgid "Keep your tactical audio arsenal organized"
+msgstr "戦術的なオーディオ・アーセナルを整理して管理"
+
+msgid "2 playlists (20 sounds max)"
+msgstr "2プレイリスト (最大20サウンド)"
+
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr "プレイリスト無制限 & 10,000サウンド"
+
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr "ロビー状態 / ニックネーム & ビジュアル演出"
+
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr "コメント、評価、アバター、カバーへの反映"
+
+msgid "Static avatar & default nick"
+msgstr "固定アバター & デフォルトのニックネーム"
+
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr "GIFアバター、カスタムカバー & 光るニックネーム"
+
+msgid "Claim VIP Status"
+msgstr "VIPステータスを獲得"
+
+msgid "Extend VIP Access"
+msgstr "VIPアクセスを延長"
+
+msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ または CryptoBot (USDT, TON, BTC)"
+
+msgid "Activation failed."
+msgstr "アクティベーションに失敗しました。"
+
+msgid "Network error. Please try again."
+msgstr "ネットワークエラーです。もう一度お試しください。"
+
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "VIPロックが作動しました。サブスクリプションの期限が切れています。"
 
@@ -2321,6 +2564,30 @@ msgstr "Steamグループ"
 
 msgid "Total sounds"
 msgstr "総サウンド数"
+
+msgid "Required Step"
+msgstr "必須ステップ"
+
+msgid "Verify Your Date of Birth"
+msgstr "生年月日を認証してください"
+
+msgid "Per our"
+msgstr "当社の"
+
+msgid "you must enter your real date of birth (13+ requirement) to continue using UwUpad. Otherwise, you cannot use the site."
+msgstr "UwUpadを使い続けるには、正しい生年月日（13歳以上必須）を入力する必要があります。入力しない場合、サイトを利用できません。"
+
+msgid "I confirm that I entered my honest date of birth and agree to the"
+msgstr "私は正直に生年月日を入力したことを確認し、以下に同意します："
+
+msgid "Save & Continue"
+msgstr "保存して続行"
+
+msgid "Please select your date of birth."
+msgstr "生年月日を選択してください。"
+
+msgid "Could not save date of birth."
+msgstr "生年月日を保存できませんでした。"
 
 msgid "Notifications"
 msgstr "通知"
@@ -2538,12 +2805,6 @@ msgstr "Soundpad用のすぐに使えるコレクションをダウンロード"
 msgid "Daily"
 msgstr "デイリー"
 
-msgid "Weekly"
-msgstr "ウィークリー"
-
-msgid "Monthly"
-msgstr "月額"
-
 msgid "Download Top 50 Sounds"
 msgstr "トップ50サウンドをダウンロード"
 
@@ -2552,6 +2813,18 @@ msgstr "このパックには、最も人気のある50のサウンドが含ま�
 
 msgid "ready for Soundpad."
 msgstr "Soundpadに対応済み。"
+
+msgid "Quick Start • No Signup Needed"
+msgstr "クイックスタート • サインアップ不要"
+
+msgid "3 Days of VIP: all .ZIP packs, 100% Ad-Free, and instant downloads."
+msgstr "3日間VIP: すべての.ZIPパック、完全広告なし、即時ダウンロードが可能。"
+
+msgid "Get VIP from 35★"
+msgstr "35★からVIPを入手"
+
+msgid "Pay via Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ または CryptoBot (USDT, TON, BTC) で支払う"
 
 msgid "No sound playing"
 msgstr "再生されていません"
@@ -2576,9 +2849,6 @@ msgstr "ブラウザの右上隅にある拡張機能アイコン（パズルの
 
 msgid "Find in the list"
 msgstr "リストの中から探す"
-
-msgid "or"
-msgstr "または"
 
 msgid "Click on the extension and press"
 msgstr "拡張機能をクリックして、次に押します"
@@ -2811,11 +3081,95 @@ msgstr "サポート"
 msgid "Return to site"
 msgstr "サイトへ戻る"
 
+msgid "Video Editing (SFX)"
+msgstr "動画編集 (SFX)"
+
+msgid "Memes"
+msgstr "ミーム"
+
+msgid "Gaming"
+msgstr "ゲーム"
+
+msgid "Reactions"
+msgstr "リアクション"
+
+msgid "More topics..."
+msgstr "その他のトピック..."
+
+msgid "Anime"
+msgstr "アニメ"
+
+msgid "Screams / Jump Scares"
+msgstr "叫び声 / ジャンプスケア"
+
+msgid "Dialogues / Quotes"
+msgstr "セリフ / 名言"
+
+msgid "Brainrot / Post-irony"
+msgstr "Brainrot / ポスト・アイロニー"
+
+msgid "Nature / Ambience"
+msgstr "自然 / 環境音"
+
+msgid "Horror / Mystery"
+msgstr "ホラー / ミステリー"
+
+msgid "Retro 8-bit"
+msgstr "レトロ 8-bit"
+
+msgid "Weapons / Warfare"
+msgstr "武器 / 戦争"
+
+msgid "Profanity / Aggression"
+msgstr "罵倒 / 攻撃的"
+
+msgid "Relevance"
+msgstr "関連性"
+
+msgid "Shortest first"
+msgstr "短い順"
+
+msgid "Longest first"
+msgstr "長い順"
+
+msgid "Clean first"
+msgstr "クリーンな音を優先"
+
+msgid "max s"
+msgstr ""
+
+msgid "Not loud"
+msgstr "音量が大きくない"
+
 msgid "Very popular (100-500 downloads)"
 msgstr "非常に人気 (100-500 ダウンロード)"
 
 msgid "Extremely popular (>500 downloads)"
 msgstr "非常に人気 (500超のダウンロード)"
+
+msgid "Hide explicit/profanity sounds everywhere"
+msgstr "すべての場所で過激な表現/罵倒音を非表示にする"
+
+msgid "No Explicit"
+msgstr "過激な表現なし"
+
+msgid "Auto-play sound preview on hover"
+msgstr "ホバー時にサウンドを自動再生"
+
+msgid "Hover to Play"
+msgstr "ホバーで再生"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "このページのすべてのサウンドを .ZIP パックとしてダウンロード"
+
+msgid "Download Pack (.ZIP)"
+msgstr "パックをダウンロード (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "URLからサウンドをインポート (TikTok, 音声)"
+
+msgid "Import URL"
+msgstr "URLインポート"
 
 msgid "Toggle BETA personalization"
 msgstr "ベータパーソナライズを切り替える"
@@ -2852,9 +3206,6 @@ msgstr "何を聴きたい？"
 
 msgid "Get VIP"
 msgstr "VIPを入手"
-
-msgid "Import URL"
-msgstr "URLインポート"
 
 msgid "My Music Profile"
 msgstr "私のミュージックプロファイル"
@@ -3208,6 +3559,27 @@ msgstr "応援してくれてありがとう！本当に嬉しいよ。"
 
 msgid "Your Order ID is:"
 msgstr "ご注文IDは:"
+
+msgid "Your VIP promo code is ready!"
+msgstr "VIPプロモーションコードの準備ができました！"
+
+msgid "Copy the code or activate VIP in 1 click (no signup required):"
+msgstr "コードをコピーするか、1クリックでVIPを有効化（登録不要）:"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Activate VIP in 1 Click"
+msgstr "1クリックでVIPを有効化"
+
+msgid "Confirming payment & generating your VIP code..."
+msgstr "支払いを確定し、VIPコードを生成中..."
+
+msgid "Copied!"
+msgstr "コピーしました！"
+
+msgid "VIP activated!"
+msgstr "VIPが有効になりました！"
 
 msgid "Empty URL"
 msgstr "URLが空です"

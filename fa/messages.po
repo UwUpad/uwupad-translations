@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:25+0000\n"
+"POT-Creation-Date: 2026-12-18 01:39+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -1642,8 +1642,26 @@ msgstr "در UwUpad ثبت‌نام کنید"
 msgid "Create Account"
 msgstr "ایجاد حساب کاربری"
 
+msgid "Date of Birth"
+msgstr "تاریخ تولد"
+
+msgid "Please enter your real date of birth — required by our Terms of Use and cannot be changed later."
+msgstr "لطفاً تاریخ تولد واقعی خود را وارد کنید — طبق شرایط استفاده ما الزامی است و بعداً قابل تغییر نیست."
+
+msgid "I confirm that I entered my honest date of birth and accept the"
+msgstr "تأیید می‌کنم که تاریخ تولد واقعی خود را وارد کرده‌ام و با"
+
+msgid "Terms of Use"
+msgstr "شرایط استفاده"
+
 msgid "Already have an account?"
 msgstr "قبلاً حساب کاربری داشته‌اید؟"
+
+msgid "Please enter your date of birth."
+msgstr "لطفاً تاریخ تولد خود را وارد کنید."
+
+msgid "Please confirm your honest date of birth and accept our Terms of Use."
+msgstr "لطفاً صحت تاریخ تولد خود را تأیید و شرایط استفاده ما را بپذیرید."
 
 msgid "Account created!"
 msgstr "حساب کاربری ایجاد شد!"
@@ -1971,6 +1989,9 @@ msgstr "مثال: \"بیا میشا، دوباره انجامش بدیم\" (از
 msgid "rust, loud, funny"
 msgstr "زنگ‌زدگی، بلند، خنده‌دار"
 
+msgid "Популярные теги:"
+msgstr "تگ‌های محبوب:"
+
 msgid "Add up to"
 msgstr "تا اضافه کن"
 
@@ -2247,6 +2268,228 @@ msgstr "کاربر با موفقیت از حالت مسدود خارج شد."
 msgid "UwUpad VIP"
 msgstr "VIP UwUpad"
 
+msgid "Back to main"
+msgstr "بازگشت به صفحه اصلی"
+
+msgid "Welcome, VIP Dominator!"
+msgstr "خوش آمدید، VIP Dominator!"
+
+msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
+msgstr "وضعیت ویژه شما فعال است. بسته‌های .ZIP را با یک کلیک، بدون تأخیر و بدون تبلیغات دریافت کنید."
+
+msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgstr "بسته‌های .ZIP تک‌کلیکی برای ساوندپد"
+
+msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgstr "تمام صفحات صدا را به صورت یک آرشیو .ZIP دریافت کنید، بلافاصله و بدون تأخیر دانلود کنید، خروجی‌های FX نامحدود و بدون تبلیغات داشته باشید."
+
+msgid "1-Click .ZIP Packs"
+msgstr "بسته‌های .ZIP تک‌کلیکی"
+
+msgid "Instant Downloads"
+msgstr "دانلود فوری"
+
+msgid "Unlimited FX & TikTok"
+msgstr "FX و TikTok نامحدود"
+
+msgid "100% Ad-Free"
+msgstr "۱۰۰٪ بدون تبلیغات"
+
+msgid "Active Dominator Mode"
+msgstr "حالت Dominator فعال است"
+
+msgid "Active in this browser without registration."
+msgstr "در این مرورگر بدون ثبت‌نام فعال است."
+
+msgid "Expires:"
+msgstr "تاریخ انقضا:"
+
+msgid "Extend 7 days"
+msgstr "تمدید ۷ روزه"
+
+msgid "Extend 30 days"
+msgstr "تمدید ۳۰ روزه"
+
+msgid "Upgrade Lifetime"
+msgstr "ارتقا به مادام‌العمر"
+
+msgid "You unlocked lifetime dominance."
+msgstr "شما تسلط همیشگی را باز کردید."
+
+msgid "INSTANT • NO SIGNUP"
+msgstr "فوری • بدون ثبت‌نام"
+
+msgid "Pay in 1 click from PC (QR) or mobile via"
+msgstr "پرداخت با یک کلیک از کامپیوتر (QR) یا موبایل از طریق"
+
+msgid "or"
+msgstr "یا"
+
+msgid "7 DAYS"
+msgstr "۷ روز"
+
+msgid "Weekly"
+msgstr "هفتگی"
+
+msgid "Full VIP access for a week of raids, Discord lobbies and TikTok imports."
+msgstr "دسترسی کامل VIP برای یک هفته رید، لابی‌های Discord و وارد کردن از TikTok."
+
+msgid "7 days • ~10.7★/day"
+msgstr "۷ روز • ~۱۰.۷★ در روز"
+
+msgid "Get 7 Days"
+msgstr "۷ روز تهیه کنید"
+
+msgid "POPULAR"
+msgstr "محبوب"
+
+msgid "Monthly"
+msgstr "ماهانه"
+
+msgid "Best value per day. Unlimited FX exports, .ZIP playlists and TikTok imports."
+msgstr "بهترین ارزش روزانه. خروجی نامحدود FX، لیست پخش .ZIP و وارد کردن از TikTok."
+
+msgid "30 days • ~5.8★/day — 2x better value!"
+msgstr "۳۰ روز • ~۵.۸★ در روز — ۲ برابر مقرون‌به‌صرفه‌تر!"
+
+msgid "Get Month"
+msgstr "یک ماه تهیه کنید"
+
+msgid "FOREVER"
+msgstr "همیشگی"
+
+msgid "Lifetime"
+msgstr "평생 (Lifetime)"
+
+msgid "Pay once, dominate forever. No recurring payments, never expires."
+msgstr "یک‌بار پرداخت کنید و برای همیشه مالک باشید. بدون پرداخت‌های دوره‌ای، بدون تاریخ انقضا."
+
+msgid "Pays off in 3.5 mo"
+msgstr "در ۳.۵ ماه جبران می‌شود"
+
+msgid "Get Lifetime"
+msgstr "خرید نسخه Lifetime"
+
+msgid "Try • 3 Days"
+msgstr "امتحان کنید • ۳ روزه"
+
+msgid "Just want to test it out? 3-Day Trial VIP —"
+msgstr "فقط می‌خواهید امتحان کنید؟ تست ۳ روزه VIP —"
+
+msgid "Try 3 Days"
+msgstr "امتحان ۳ روزه"
+
+msgid "Have a VIP Promo Code?"
+msgstr "کد تخفیف VIP دارید؟"
+
+msgid "Purchased VIP as a guest via Telegram Stars or CryptoBot? Paste your UWU-... code below — activates instantly even without an account."
+msgstr "VIP را به عنوان مهمان از طریق Telegram Stars یا CryptoBot خریداری کرده‌اید؟ کد UWU-... خود را در اینجا وارد کنید — حتی بدون داشتن حساب کاربری، بلافاصله فعال می‌شود."
+
+msgid "Activate"
+msgstr "فعال‌سازی"
+
+msgid "Compare the reality"
+msgstr "مقایسه واقعیت"
+
+msgid "Feature"
+msgstr "ویژگی"
+
+msgid "Free"
+msgstr "رایگان"
+
+msgid "Download whole soundboards & playlists as one Soundpad-ready archive"
+msgstr "دانلود کل ساوندبوردها و پلی‌لیست‌ها به صورت یک آرشیو آماده برای Soundpad"
+
+msgid "1 by 1 only"
+msgstr "فقط تک‌تک"
+
+msgid "Full pack .ZIP in 1 click"
+msgstr "دانلود کل پکیج .ZIP با یک کلیک"
+
+msgid "Instant Sound Downloads"
+msgstr "دانلود فوری صداها"
+
+msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgstr "بدون انتظار پس از ۳ دانلود روزانه برای مهمان‌ها یا ۶ دانلود برای کاربران ثبت‌نام شده"
+
+msgid "Delay after 3–6/day"
+msgstr "انتظار پس از ۳ تا ۶ دانلود در روز"
+
+msgid "Instant & Unlimited"
+msgstr "فوری و نامحدود"
+
+msgid "Ad-Free Experience"
+msgstr "تجربه بدون تبلیغات"
+
+msgid "Zero banners or native ad cards anywhere on the site"
+msgstr "بدون هیچ بنر یا تبلیغ در هیچ کجای سایت"
+
+msgid "Ads & banners"
+msgstr "تبلیغات و بنرها"
+
+msgid "Audio FX Export (Bass Boost / Ear-Rape / Speed)"
+msgstr "خروجی با افکت صوتی (افزایش بیس / Ear-Rape / تغییر سرعت)"
+
+msgid "Preview is free for all; export modified WAVs"
+msgstr "پیش‌نمایش برای همه رایگان است؛ خروجی WAV تغییر یافته"
+
+msgid "50 PAW per export"
+msgstr "۵۰ PAW برای هر بار خروجی"
+
+msgid "Unlimited free exports"
+msgstr "خروجی نامحدود و رایگان"
+
+msgid "TikTok & URL Sound Import"
+msgstr "وارد کردن صدا از TikTok و URL"
+
+msgid "Extract & upload sounds from TikTok or direct URLs"
+msgstr "استخراج و آپلود صدا از TikTok یا لینک‌های مستقیم"
+
+msgid "2 imports per day"
+msgstr "۲ مورد وارد کردن در روز"
+
+msgid "Unlimited imports + Audio Trimmer"
+msgstr "وارد کردن نامحدود + ابزار برش صدا"
+
+msgid "Playlists & Sound Capacity"
+msgstr "ظرفیت پلی‌لیست‌ها و صداها"
+
+msgid "Keep your tactical audio arsenal organized"
+msgstr "مجموعه صوتی تاکتیکی خود را سازماندهی کنید"
+
+msgid "2 playlists (20 sounds max)"
+msgstr "۲ پلی‌لیست (حداکثر ۲۰ صدا)"
+
+msgid "Unlimited playlists & 10,000 sounds"
+msgstr "پلی‌لیست نامحدود و ۱۰,۰۰۰ صدا"
+
+msgid "Lobby Status / Nickname & Visual Flex"
+msgstr "وضعیت لابی / نام مستعار و جلوه‌های بصری"
+
+msgid "Appearance in comments, ratings, avatars & covers"
+msgstr "نمایش در کامنت‌ها، امتیازها، آواتارها و کاورها"
+
+msgid "Static avatar & default nick"
+msgstr "آواتار ثابت و نام مستعار پیش‌فرض"
+
+msgid "GIF avatars, custom covers & glowing nick"
+msgstr "آواتار GIF، کاور اختصاصی و نام مستعار درخشان"
+
+msgid "Claim VIP Status"
+msgstr "دریافت وضعیت VIP"
+
+msgid "Extend VIP Access"
+msgstr "تمدید دسترسی VIP"
+
+msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "Telegram Stars ★ یا CryptoBot (USDT, TON, BTC)"
+
+msgid "Activation failed."
+msgstr "فعال‌سازی ناموفق بود."
+
+msgid "Network error. Please try again."
+msgstr "خطای شبکه. لطفاً دوباره تلاش کنید."
+
 msgid "VIP lock engaged. Your subscription has expired."
 msgstr "قفل VIP فعال شد. اشتراکت تموم شده."
 
@@ -2321,6 +2564,30 @@ msgstr "گروه استیم"
 
 msgid "Total sounds"
 msgstr "تعداد کل صداها"
+
+msgid "Required Step"
+msgstr "مرحله الزامی"
+
+msgid "Verify Your Date of Birth"
+msgstr "تاریخ تولد خود را تأیید کنید"
+
+msgid "Per our"
+msgstr "طبق"
+
+msgid "you must enter your real date of birth (13+ requirement) to continue using UwUpad. Otherwise, you cannot use the site."
+msgstr "برای ادامه استفاده از UwUpad، باید تاریخ تولد واقعی خود را وارد کنید (شرط سن +۱۳). در غیر این صورت، نمی‌توانید از سایت استفاده کنید."
+
+msgid "I confirm that I entered my honest date of birth and agree to the"
+msgstr "تأیید می‌کنم که تاریخ تولد واقعی خود را وارد کرده‌ام و با موارد زیر موافقم:"
+
+msgid "Save & Continue"
+msgstr "ذخیره و ادامه"
+
+msgid "Please select your date of birth."
+msgstr "لطفاً تاریخ تولد خود را انتخاب کنید."
+
+msgid "Could not save date of birth."
+msgstr "امکان ذخیره تاریخ تولد وجود نداشت."
 
 msgid "Notifications"
 msgstr "اعلان‌ها"
@@ -2538,12 +2805,6 @@ msgstr "کالکشن‌های آماده استفاده برای Soundpad را �
 msgid "Daily"
 msgstr "روزانه"
 
-msgid "Weekly"
-msgstr "هفتگی"
-
-msgid "Monthly"
-msgstr "ماهانه"
-
 msgid "Download Top 50 Sounds"
 msgstr "دانلود ۵۰ صدای برتر"
 
@@ -2552,6 +2813,18 @@ msgstr "این پک شامل ۵۰ صدای پرطرفدار است"
 
 msgid "ready for Soundpad."
 msgstr "آماده برای Soundpad."
+
+msgid "Quick Start • No Signup Needed"
+msgstr "شروع سریع • بدون نیاز به ثبت‌نام"
+
+msgid "3 Days of VIP: all .ZIP packs, 100% Ad-Free, and instant downloads."
+msgstr "۳ روز VIP: تمام پکیج‌های .ZIP، بدون تبلیغات ۱۰۰٪ و دانلود فوری."
+
+msgid "Get VIP from 35★"
+msgstr "دریافت VIP از ۳۵★"
+
+msgid "Pay via Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr "پرداخت از طریق Telegram Stars ★ یا CryptoBot (USDT, TON, BTC)"
 
 msgid "No sound playing"
 msgstr "صدا پخش نشده"
@@ -2576,9 +2849,6 @@ msgstr "در گوشه بالای سمت راست مرورگر، روی آیکو�
 
 msgid "Find in the list"
 msgstr "در فهرست پیدا کن"
-
-msgid "or"
-msgstr "یا"
 
 msgid "Click on the extension and press"
 msgstr "روی افزونه کلیک کن و گزینه را فشار بده"
@@ -2811,11 +3081,95 @@ msgstr "پشتیبانی"
 msgid "Return to site"
 msgstr "بازگشت به سایت"
 
+msgid "Video Editing (SFX)"
+msgstr "تدوین ویدیو (SFX)"
+
+msgid "Memes"
+msgstr "میم‌ها"
+
+msgid "Gaming"
+msgstr "گیمینگ"
+
+msgid "Reactions"
+msgstr "ری‌اکشن‌ها"
+
+msgid "More topics..."
+msgstr "موضوعات بیشتر..."
+
+msgid "Anime"
+msgstr "انیمه"
+
+msgid "Screams / Jump Scares"
+msgstr "جیغ / جامپ‌اسکر"
+
+msgid "Dialogues / Quotes"
+msgstr "دیالوگ / نقل‌قول"
+
+msgid "Brainrot / Post-irony"
+msgstr "برین‌رات / پست-آیرونی"
+
+msgid "Nature / Ambience"
+msgstr "طبیعت / اتمسفر"
+
+msgid "Horror / Mystery"
+msgstr "وحشت / معمایی"
+
+msgid "Retro 8-bit"
+msgstr "رترو ۸-بیت"
+
+msgid "Weapons / Warfare"
+msgstr "سلاح / جنگ"
+
+msgid "Profanity / Aggression"
+msgstr "بی‌ادبی / پرخاشگری"
+
+msgid "Relevance"
+msgstr "مرتبط بودن"
+
+msgid "Shortest first"
+msgstr "کوتاه‌ترین اول"
+
+msgid "Longest first"
+msgstr "طولانی‌ترین اول"
+
+msgid "Clean first"
+msgstr "پاک/بدون فحاشی اول"
+
+msgid "max s"
+msgstr ""
+
+msgid "Not loud"
+msgstr "کم‌صدا"
+
 msgid "Very popular (100-500 downloads)"
 msgstr "خیلی محبوب (۱۰۰–۵۰۰ دانلود)"
 
 msgid "Extremely popular (>500 downloads)"
 msgstr "بسیار محبوب (>۵۰۰ دانلود)"
+
+msgid "Hide explicit/profanity sounds everywhere"
+msgstr "مخفی‌سازی صداهای رکیک/فحاشی در همه جا"
+
+msgid "No Explicit"
+msgstr "بدون محتوای رکیک"
+
+msgid "Auto-play sound preview on hover"
+msgstr "پخش خودکار پیش‌نمایش صدا هنگام نگه داشتن موس"
+
+msgid "Hover to Play"
+msgstr "نگه داشتن موس برای پخش"
+
+msgid "Download all sounds on this page as a .ZIP pack"
+msgstr "دانلود تمام صداهای این صفحه در قالب یک فایل .ZIP"
+
+msgid "Download Pack (.ZIP)"
+msgstr "دانلود پکیج (.ZIP)"
+
+msgid "Import sound from URL (TikTok, audio)"
+msgstr "وارد کردن صدا از URL (TikTok، فایل صوتی)"
+
+msgid "Import URL"
+msgstr "آدرس وارد کردن"
 
 msgid "Toggle BETA personalization"
 msgstr "فعال/غیرفعال کردن شخصی‌سازی بتا"
@@ -2852,9 +3206,6 @@ msgstr "می‌خوای به چه چیزی گوش بدی؟"
 
 msgid "Get VIP"
 msgstr "دریافت VIP"
-
-msgid "Import URL"
-msgstr "آدرس وارد کردن"
 
 msgid "My Music Profile"
 msgstr "پروفایل موسیقی من"
@@ -3208,6 +3559,27 @@ msgstr "مرسی از حمایتی که می‌کنی! برامون خیلی ا�
 
 msgid "Your Order ID is:"
 msgstr "شناسه سفارش شما:"
+
+msgid "Your VIP promo code is ready!"
+msgstr "کد تخفیف VIP شما آماده است!"
+
+msgid "Copy the code or activate VIP in 1 click (no signup required):"
+msgstr "کد را کپی کنید یا با ۱ کلیک VIP را فعال کنید (بدون نیاز به ثبت‌نام):"
+
+msgid "Copy"
+msgstr "کپی"
+
+msgid "Activate VIP in 1 Click"
+msgstr "فعال‌سازی VIP با ۱ کلیک"
+
+msgid "Confirming payment & generating your VIP code..."
+msgstr "در حال تایید پرداخت و ساخت کد VIP شما..."
+
+msgid "Copied!"
+msgstr "کپی شد!"
+
+msgid "VIP activated!"
+msgstr "VIP فعال شد!"
 
 msgid "Empty URL"
 msgstr "URL خالی است"
