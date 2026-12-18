@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
 "Language-Team: zh <LL@li.org>\n"
@@ -1235,6 +1235,27 @@ msgstr "出错了"
 msgid "We couldn't load your notifications. Please try again."
 msgstr "我们无法加载你的通知。请重试。"
 
+msgid "Patrol Moderation Panel"
+msgstr "巡逻审核面板"
+
+msgid "Patrol Panel"
+msgstr "巡逻面板"
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr "3 票巡逻投票可将声音从搜索/动态隐藏，或从沙箱通过。版主和管理员可永久删除。"
+
+msgid "Reports"
+msgstr "举报"
+
+msgid "Sandbox"
+msgstr "沙箱"
+
+msgid "Hidden"
+msgstr "已隐藏"
+
+msgid "Load more"
+msgstr "加载更多"
+
 msgid "Playlist not found"
 msgstr "未找到播放列表"
 
@@ -1388,6 +1409,15 @@ msgstr "%(username)s 的个人资料"
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "查看 %(username)s 在 UwUpad 上上传的声音和播放列表。"
+
+msgid "User Trust Score"
+msgstr "用户信任分"
+
+msgid "Patrol Moderator Access"
+msgstr "巡逻版主权限"
+
+msgid "Patrol"
+msgstr "巡逻"
 
 msgid "Linked as"
 msgstr "已关联为"
@@ -1593,6 +1623,12 @@ msgstr "用户更新成功。页面即将刷新。"
 msgid "An unknown error occurred."
 msgstr "发生了未知错误。"
 
+msgid "Rate Limit"
+msgstr "频率限制"
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr "您已达到此操作的频率限制，请稍后再试。"
+
 msgid "Register on UwUpad"
 msgstr "在 UwUpad 注册"
 
@@ -1652,9 +1688,6 @@ msgstr "最长"
 
 msgid "Search versions..."
 msgstr "搜索版本..."
-
-msgid "Load more"
-msgstr "加载更多"
 
 msgid "Add a comment..."
 msgstr "添加评论..."
@@ -1883,6 +1916,9 @@ msgstr "Discord"
 msgid "Войти"
 msgstr "登录"
 
+msgid "Sandbox Mode"
+msgstr "沙箱模式"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "创作者挑战：免费 VIP"
 
@@ -2110,6 +2146,15 @@ msgstr "挑战完成！"
 
 msgid "You have unlocked VIP status! Check your profile."
 msgstr "你已解锁 VIP 身份！请查看你的资料。"
+
+msgid "Today:"
+msgstr "今日："
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr "每日上传上限已达。请等待 24 小时或提升信任分。"
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
+msgstr "新上传进入沙箱（最新），直到获得 2 个赞或 3 次下载。"
 
 msgid "User not found"
 msgstr "未找到用户"
@@ -2402,6 +2447,15 @@ msgstr "链接"
 msgid "Translations"
 msgstr "翻译"
 
+msgid "All rights reserved."
+msgstr "版权所有。"
+
+msgid "Version:"
+msgstr "版本："
+
+msgid "Changelog"
+msgstr "更新日志"
+
 msgid "Language Settings"
 msgstr "语言设置"
 
@@ -2491,6 +2545,9 @@ msgstr "该资源包包含了本阶段最热门的 50 个声音"
 
 msgid "ready for Soundpad."
 msgstr "已为 Soundpad 准备就绪。"
+
+msgid "No sound playing"
+msgstr "暂无播放"
 
 msgid "Playback Speed"
 msgstr "播放速度"
@@ -2788,6 +2845,9 @@ msgstr "你想听什么？"
 
 msgid "Get VIP"
 msgstr "获取 VIP"
+
+msgid "Import URL"
+msgstr "导入 URL"
 
 msgid "My Music Profile"
 msgstr "我的音乐主页"
@@ -3366,17 +3426,20 @@ msgstr "用户已从黑名单中移除。"
 msgid "User added to blacklist."
 msgstr "用户已加入黑名单。"
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr "请注明原因。(至少 5 个字符)"
-
-msgid "Please specify an email."
-msgstr "请注明电子邮箱。"
+msgid "Please specify a reason or select a category."
+msgstr "请填写原因或选择分类。"
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr "原因长度应短于 1024 个字符。"
 
-msgid "Sound reported."
-msgstr "声音已举报。"
+msgid "Please specify an email."
+msgstr "请注明电子邮箱。"
+
+msgid "You have already reported this sound."
+msgstr "您已举报过此声音。"
+
+msgid "Sound reported. Thank you!"
+msgstr "举报成功，谢谢！"
 
 msgid "Failed to upload cover image to CDN."
 msgstr "上传封面图片到 CDN 失败。"

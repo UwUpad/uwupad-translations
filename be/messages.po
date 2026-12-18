@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: be <LL@li.org>\n"
@@ -1239,6 +1239,27 @@ msgstr "Нешта пайшло не так"
 msgid "We couldn't load your notifications. Please try again."
 msgstr "Мы не змаглі загрузіць вашыя апавяшчэнні. Калі ласка, паспрабуйце зноў."
 
+msgid "Patrol Moderation Panel"
+msgstr "патруль мадэрацыйнай панэлі"
+
+msgid "Patrol Panel"
+msgstr "патрульная панель"
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr "3 патрульных голосы закладываюць сэнджайк/фід або паапраўніваюць яго з Сэнджайк. Мадэраторы і адміністрацыі могуць трапляваць памяжна."
+
+msgid "Reports"
+msgstr "Рапортовы"
+
+msgid "Sandbox"
+msgstr "Сэнджайк"
+
+msgid "Hidden"
+msgstr "Спрятаны"
+
+msgid "Load more"
+msgstr "Загрузіць больш"
+
 msgid "Playlist not found"
 msgstr "Плэйліст не знойдзены"
 
@@ -1392,6 +1413,15 @@ msgstr "Профіль %(username)s"
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "Паглядзіце гукі і плэйлісты, загружаныя карыстальнікам %(username)s на UwUpad."
+
+msgid "User Trust Score"
+msgstr "Сьагуасьць павераі"
+
+msgid "Patrol Moderator Access"
+msgstr "Даступ па moderator"
+
+msgid "Patrol"
+msgstr "патруль"
 
 msgid "Linked as"
 msgstr "Прывязаны як"
@@ -1597,6 +1627,12 @@ msgstr "Карыстальнік паспяхова абноўлены. Стар
 msgid "An unknown error occurred."
 msgstr "Адбылася невядомая памылка."
 
+msgid "Rate Limit"
+msgstr "Павежэньні ліміт"
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr "Ты парагадзелі павежэньні ліміт для гэтага дзейна. Калі ласка, спробуй пізніше."
+
 msgid "Register on UwUpad"
 msgstr "Зарэгіструйцеся на UwUpad"
 
@@ -1656,9 +1692,6 @@ msgstr "Даўчайшы"
 
 msgid "Search versions..."
 msgstr "Шукаць версі..."
-
-msgid "Load more"
-msgstr "Загрузіць больш"
 
 msgid "Add a comment..."
 msgstr "Дадаць каментарый..."
@@ -1887,6 +1920,9 @@ msgstr "Дыскард"
 msgid "Войти"
 msgstr "Увайсці"
 
+msgid "Sandbox Mode"
+msgstr "Сэнджайк mode"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Выклік стваральніка: Бясплатны VIP"
 
@@ -2114,6 +2150,15 @@ msgstr "Выклік завершаны!"
 
 msgid "You have unlocked VIP status! Check your profile."
 msgstr "Вы разблакавалі статус VIP! Праверце свой профіль."
+
+msgid "Today:"
+msgstr "Сьогодня:"
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr "Ты паўноўны ліміт загрузкі паўнана. Пачакай 24h або павесіцце павераі."
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
+msgstr "Новыя загрузкі ідуць у Сэнджайк (Latest) да павесіцце 2 лајкаў або 3 скачаньня."
 
 msgid "User not found"
 msgstr "Карыстальнік не знойдзены"
@@ -2406,6 +2451,15 @@ msgstr "Спасылкі"
 msgid "Translations"
 msgstr "Пераклады"
 
+msgid "All rights reserved."
+msgstr "Усі права зараджаны."
+
+msgid "Version:"
+msgstr "Версія:"
+
+msgid "Changelog"
+msgstr "Паменка змяен"
+
 msgid "Language Settings"
 msgstr "Налады мовы"
 
@@ -2495,6 +2549,9 @@ msgstr "Гэты пакет утрымлівае 50 самых папулярн�
 
 msgid "ready for Soundpad."
 msgstr "Гатовы для Soundpad."
+
+msgid "No sound playing"
+msgstr "Няма сэнду, што грае"
 
 msgid "Playback Speed"
 msgstr "Хуткасць адтварывання"
@@ -2792,6 +2849,9 @@ msgstr "Што хочаш паслухаць?"
 
 msgid "Get VIP"
 msgstr "Атрымаць VIP"
+
+msgid "Import URL"
+msgstr "Імпорт URL"
 
 msgid "My Music Profile"
 msgstr "Мой музыкальны прафіль"
@@ -3370,17 +3430,20 @@ msgstr "Карыстальнік выдалены з чорнага спісу."
 msgid "User added to blacklist."
 msgstr "Карыстальнік дададзены ў чорны спіс."
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr "Калі ласка, пакажыце прычыну. (мінімум 5 сімвалаў)"
-
-msgid "Please specify an email."
-msgstr "Калі ласка, пакажыце email."
+msgid "Please specify a reason or select a category."
+msgstr "Калі ласка, наведи разум або выберець катэгорию."
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr "Прычына павінна быць карацей за 1024 сімвалы."
 
-msgid "Sound reported."
-msgstr "Паведамленне аб гуку адпраўлена."
+msgid "Please specify an email."
+msgstr "Калі ласка, пакажыце email."
+
+msgid "You have already reported this sound."
+msgstr "Ты вёскаў парадакцець гэтага сэнду."
+
+msgid "Sound reported. Thank you!"
+msgstr "Сэнд зараджаны. Дзякуй!"
 
 msgid "Failed to upload cover image to CDN."
 msgstr "Не атрымалася загрузіць малюнак абкладкі ў CDN."

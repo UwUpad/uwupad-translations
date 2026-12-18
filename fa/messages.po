@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Persian <fa@li.org>\n"
@@ -1242,6 +1242,27 @@ msgstr "یه مشکلی پیش اومد"
 msgid "We couldn't load your notifications. Please try again."
 msgstr "نتونستیم اعلان‌ها رو بارگذاری کنیم. دوباره تلاش کن."
 
+msgid "Patrol Moderation Panel"
+msgstr "پنل مدیریت پاترول"
+
+msgid "Patrol Panel"
+msgstr "پنل پاترول"
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr "3 رأی پاترول یک صدا را از جستجو/فید پنهان می‌کند یا در Sandbox آن را تأیید می‌کند. مدیران و ادمین می‌توانند آن را به طور دائم حذف کنند."
+
+msgid "Reports"
+msgstr "گزارش"
+
+msgid "Sandbox"
+msgstr "Sandbox"
+
+msgid "Hidden"
+msgstr "خفی"
+
+msgid "Load more"
+msgstr "بارگذاری بیشتر"
+
 msgid "Playlist not found"
 msgstr "لیست پخش یافت نشد"
 
@@ -1395,6 +1416,15 @@ msgstr "%(username)s پروفایل"
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "صداها و پلی‌لیست‌های آپلود شده توسط %(username)s در UwUpad را ببین."
+
+msgid "User Trust Score"
+msgstr "نمره اعتمادای کاربر"
+
+msgid "Patrol Moderator Access"
+msgstr "دسترسی پاترول به مدیران"
+
+msgid "Patrol"
+msgstr "پاترول"
 
 msgid "Linked as"
 msgstr "با عنوان"
@@ -1600,6 +1630,12 @@ msgstr "کاربر با موفقیت به‌روزرسانی شد. صفحه دو
 msgid "An unknown error occurred."
 msgstr "خطای نامشخصی رخ داده است."
 
+msgid "Rate Limit"
+msgstr "حدود نرخ درخواست"
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr "شما اکنون از حد نرخ این اقدام عبور کرده‌اید. لطفاً بعداً امتحان کنید."
+
 msgid "Register on UwUpad"
 msgstr "در UwUpad ثبت‌نام کنید"
 
@@ -1659,9 +1695,6 @@ msgstr "طولانی‌ترین"
 
 msgid "Search versions..."
 msgstr "جستجوی نسخه‌ها..."
-
-msgid "Load more"
-msgstr "بارگذاری بیشتر"
 
 msgid "Add a comment..."
 msgstr "افزودن نظر..."
@@ -1890,6 +1923,9 @@ msgstr "دیسکورد"
 msgid "Войти"
 msgstr "ورود"
 
+msgid "Sandbox Mode"
+msgstr "حالت Sandbox"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "چالش سازندگان: VIP رایگان"
 
@@ -2117,6 +2153,15 @@ msgstr "چالش کامل شد!"
 
 msgid "You have unlocked VIP status! Check your profile."
 msgstr "وای! وضعیت VIP برایت فعال شد! پروفایل خود را بررسی کن."
+
+msgid "Today:"
+msgstr "امروز:"
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr "حدود آپلود روزانه رسیده است. منتظر 24 ساعت باشید یا نمره اعتماده خود را بالا ببرید."
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
+msgstr "آپلود جدید تا زمانی که 2 لایک یا 3 دانلود دریافت کند، به Sandbox (همین حال) می‌روند."
 
 msgid "User not found"
 msgstr "کاربر یافت نشد"
@@ -2409,6 +2454,15 @@ msgstr "لینک‌ها"
 msgid "Translations"
 msgstr "ترجمه‌ها"
 
+msgid "All rights reserved."
+msgstr "تمام حقوق محفوظ است."
+
+msgid "Version:"
+msgstr "نسخه:"
+
+msgid "Changelog"
+msgstr "لیست تغییرات"
+
 msgid "Language Settings"
 msgstr "تنظیمات زبان"
 
@@ -2498,6 +2552,9 @@ msgstr "این پک شامل ۵۰ صدای پرطرفدار است"
 
 msgid "ready for Soundpad."
 msgstr "آماده برای Soundpad."
+
+msgid "No sound playing"
+msgstr "صدا پخش نشده"
 
 msgid "Playback Speed"
 msgstr "سرعت پخش"
@@ -2795,6 +2852,9 @@ msgstr "می‌خوای به چه چیزی گوش بدی؟"
 
 msgid "Get VIP"
 msgstr "دریافت VIP"
+
+msgid "Import URL"
+msgstr "آدرس وارد کردن"
 
 msgid "My Music Profile"
 msgstr "پروفایل موسیقی من"
@@ -3373,17 +3433,20 @@ msgstr "کاربر از لیست سیاه حذف شد."
 msgid "User added to blacklist."
 msgstr "کاربر به لیست سیاه اضافه شد."
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr "لطفاً دلیل را مشخص کنید. (حداقل ۵ کاراکتر)"
-
-msgid "Please specify an email."
-msgstr "لطفاً ایمیل را مشخص کنید."
+msgid "Please specify a reason or select a category."
+msgstr "لطفاً دلیل مشخص کنید یا گروه/کلاس را انتخاب کنید."
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr "دلیل باید کمتر از ۱۰۲۴ کاراکتر باشد."
 
-msgid "Sound reported."
-msgstr "صدا گزارش شد."
+msgid "Please specify an email."
+msgstr "لطفاً ایمیل را مشخص کنید."
+
+msgid "You have already reported this sound."
+msgstr "این صدا قبلاً گزارش شده است."
+
+msgid "Sound reported. Thank you!"
+msgstr "صدا گزارش شد. ممنون!"
 
 msgid "Failed to upload cover image to CDN."
 msgstr "بارگذاری تصویر کاور به CDN با شکست مواجه شد."

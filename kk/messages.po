@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
 "Language-Team: kk <LL@li.org>\n"
@@ -1239,6 +1239,27 @@ msgstr "Қате пайда болды"
 msgid "We couldn't load your notifications. Please try again."
 msgstr "Хабарландыруларды жүктей алмай қалдық. Қайта көріңіз."
 
+msgid "Patrol Moderation Panel"
+msgstr "Патруль модерация тақтасы"
+
+msgid "Patrol Panel"
+msgstr "Патруль панелі"
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr "3 патруль даусы дыбысты іздеу/фидтен жасырады немесе Песочницадан мақұлдайды. Модераторлар мен Админдер тұрақты өшіре алады."
+
+msgid "Reports"
+msgstr "Жалобалар"
+
+msgid "Sandbox"
+msgstr "Песочница"
+
+msgid "Hidden"
+msgstr "Жасырылған"
+
+msgid "Load more"
+msgstr "Қадар көптір"
+
 msgid "Playlist not found"
 msgstr "Ойнату тізімі табылмады"
 
@@ -1392,6 +1413,15 @@ msgstr "%(username)s профилі"
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "UwUpad-та %(username)s жүктеген дыбыстар мен ойнату тізімдерін қараңыз."
+
+msgid "User Trust Score"
+msgstr "Пайдаланушы сенім балы"
+
+msgid "Patrol Moderator Access"
+msgstr "Патруль модератор кіруі"
+
+msgid "Patrol"
+msgstr "Патруль"
 
 msgid "Linked as"
 msgstr "Байланыстырылған"
@@ -1597,6 +1627,12 @@ msgstr "Пайдаланушы сәтті жаңартылды. Бет қайт�
 msgid "An unknown error occurred."
 msgstr "Белгісіз қате орын алды."
 
+msgid "Rate Limit"
+msgstr "Сұрау лимиті"
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr "Сіз бұл әрекет үшін лимитке жеттіз. Кейінірек қайталап көріңіз."
+
 msgid "Register on UwUpad"
 msgstr "UwUpad-те тіркеліңіз"
 
@@ -1656,9 +1692,6 @@ msgstr "Ұзын"
 
 msgid "Search versions..."
 msgstr "Жанарларды іздеу..."
-
-msgid "Load more"
-msgstr "Қадар көптір"
 
 msgid "Add a comment..."
 msgstr "Түсініктеме қосу..."
@@ -1887,6 +1920,9 @@ msgstr "Discord"
 msgid "Войти"
 msgstr "Кіріңіз"
 
+msgid "Sandbox Mode"
+msgstr "Песочница режимі"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Құрастырушылар шақыруы: Тегін VIP"
 
@@ -2114,6 +2150,15 @@ msgstr "Челлендж аяқталды!"
 
 msgid "You have unlocked VIP status! Check your profile."
 msgstr "VIP мәртебең ашылды! Профиліңе кіріп көр."
+
+msgid "Today:"
+msgstr "Бүгін:"
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr "Күнделікті жүктеу лимиті аяқталды. 24 сағат күтіңіз немесе Сенім балын арттырыңыз."
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
+msgstr "Жаңа жүктеулер 2 лайк немесе 3 жүктеу алатынға дейін Песочницаға (Соңғылар) оралады."
 
 msgid "User not found"
 msgstr "Пайдаланушы табылмады"
@@ -2406,6 +2451,15 @@ msgstr "Сілтемелер"
 msgid "Translations"
 msgstr "Аудармалар"
 
+msgid "All rights reserved."
+msgstr "Барлық құқықтар қорғалған."
+
+msgid "Version:"
+msgstr "Нұсқа:"
+
+msgid "Changelog"
+msgstr "Жаңартулар тарихы"
+
 msgid "Language Settings"
 msgstr "Тіл параметрлері"
 
@@ -2495,6 +2549,9 @@ msgstr "Бұл пакетте ең танымал 50 дыбыс бар."
 
 msgid "ready for Soundpad."
 msgstr "Soundpad-қа дайын."
+
+msgid "No sound playing"
+msgstr "Дыбыс ойнатылмай жатыр"
 
 msgid "Playback Speed"
 msgstr "Аудыо жылдамдығы"
@@ -2792,6 +2849,9 @@ msgstr "Не тыңдағың келеді?"
 
 msgid "Get VIP"
 msgstr "VIP алу"
+
+msgid "Import URL"
+msgstr "URL импорттау"
 
 msgid "My Music Profile"
 msgstr "Сіздің музыкалық профиль"
@@ -3370,17 +3430,20 @@ msgstr "Пайдаланушы қара тізімнен жойылды."
 msgid "User added to blacklist."
 msgstr "Пайдаланушы қара тізімге қосылды."
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr "Себебін көрсетіңіз. (кем дегенде 5 таңба)"
-
-msgid "Please specify an email."
-msgstr "Электрондық поштаны көрсетіңіз."
+msgid "Please specify a reason or select a category."
+msgstr "Себепті көрсетіңіз немесе категорияны таңдаңыз."
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr "Себебі 1024 таңбадан қысқа болуы керек."
 
-msgid "Sound reported."
-msgstr "Дыбыс туралы шағым берілді."
+msgid "Please specify an email."
+msgstr "Электрондық поштаны көрсетіңіз."
+
+msgid "You have already reported this sound."
+msgstr "Сіз бұл дыбыс туралы әлі жалоба жасадыңыз."
+
+msgid "Sound reported. Thank you!"
+msgstr "Дыбыс жалобаланды. Рахмет!"
 
 msgid "Failed to upload cover image to CDN."
 msgstr "CDN-ге cover суретін жүктеу сәтсіз аяқталды."

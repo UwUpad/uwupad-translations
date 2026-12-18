@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: 2025-04-15 10:40+0200\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -1242,6 +1242,27 @@ msgstr "Coś poszło nie tak"
 msgid "We couldn't load your notifications. Please try again."
 msgstr "Nie udało się wczytać powiadomień. Spróbuj ponownie."
 
+msgid "Patrol Moderation Panel"
+msgstr "Panel Moderacji Patrolu"
+
+msgid "Patrol Panel"
+msgstr "Panel Patrolu"
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr "3 głosy Patrolu ukrywają dźwięk w wyszukiwarce/feedzie lub zatwierdzają go z Sandboxa. Moderatorzy i Admini mogą usuwać na stałe."
+
+msgid "Reports"
+msgstr "Zgłoszenia"
+
+msgid "Sandbox"
+msgstr "Sandbox"
+
+msgid "Hidden"
+msgstr "Ukryte"
+
+msgid "Load more"
+msgstr "Załaduj więcej"
+
 msgid "Playlist not found"
 msgstr "Nie znaleziono playlisty"
 
@@ -1395,6 +1416,15 @@ msgstr "Profil użytkownika %(username)s"
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "Zobacz dźwięki i playlisty dodane przez %(username)s na UwUpad."
+
+msgid "User Trust Score"
+msgstr "Wskaźnik Zaufania Użytkownika"
+
+msgid "Patrol Moderator Access"
+msgstr "Dostęp Moderatora Patrolu"
+
+msgid "Patrol"
+msgstr "Patrol"
 
 msgid "Linked as"
 msgstr "Połączone jako"
@@ -1600,6 +1630,12 @@ msgstr "Użytkownik zaktualizowany pomyślnie. Strona zostanie przeładowana."
 msgid "An unknown error occurred."
 msgstr "Wystąpił nieznany błąd."
 
+msgid "Rate Limit"
+msgstr "Limit częstotliwości"
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr "Osiągnąłeś limit tej operacji. Spróbuj ponownie później."
+
 msgid "Register on UwUpad"
 msgstr "Zarejestruj się w UwUpad"
 
@@ -1659,9 +1695,6 @@ msgstr "Najdłuższe"
 
 msgid "Search versions..."
 msgstr "Szukaj wersji..."
-
-msgid "Load more"
-msgstr "Załaduj więcej"
 
 msgid "Add a comment..."
 msgstr "Dodaj komentarz..."
@@ -1890,6 +1923,9 @@ msgstr "Discord"
 msgid "Войти"
 msgstr "Zaloguj się"
 
+msgid "Sandbox Mode"
+msgstr "Tryb Sandbox"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "Wyzwanie twórcy: Darmowy VIP"
 
@@ -2117,6 +2153,15 @@ msgstr "Wyzwanie ukończone!"
 
 msgid "You have unlocked VIP status! Check your profile."
 msgstr "Odblokowałeś status VIP! Sprawdź swój profil."
+
+msgid "Today:"
+msgstr "Dzisiaj:"
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr "Osiągnięto dzienny limit przesyłania. Odczekaj 24h lub podnieś swój Wskaźnik Zaufania."
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
+msgstr "Nowe wrzutki trafiają do Sandboxa (Najnowsze), dopóki nie zdobędą 2 polubień lub 3 pobrań."
 
 msgid "User not found"
 msgstr "Nie znaleziono użytkownika"
@@ -2409,6 +2454,15 @@ msgstr "Linki"
 msgid "Translations"
 msgstr "Tłumaczenia"
 
+msgid "All rights reserved."
+msgstr "Wszelkie prawa zastrzeżone."
+
+msgid "Version:"
+msgstr "Wersja:"
+
+msgid "Changelog"
+msgstr "Historia zmian"
+
 msgid "Language Settings"
 msgstr "Ustawienia języka"
 
@@ -2498,6 +2552,9 @@ msgstr "Ten pakiet zawiera 50 najpopularniejszych dźwięków z"
 
 msgid "ready for Soundpad."
 msgstr "gotowych do użycia w Soundpad."
+
+msgid "No sound playing"
+msgstr "Żaden dźwięk nie jest odtwarzany"
 
 msgid "Playback Speed"
 msgstr "Prędkość odtwarzania"
@@ -2795,6 +2852,9 @@ msgstr "Co chcesz posłuchać?"
 
 msgid "Get VIP"
 msgstr "Zdobądź VIP"
+
+msgid "Import URL"
+msgstr "Importuj URL"
 
 msgid "My Music Profile"
 msgstr "Mój profil muzyczny"
@@ -3373,17 +3433,20 @@ msgstr "Użytkownik usunięty z czarnej listy."
 msgid "User added to blacklist."
 msgstr "Użytkownik dodany do czarnej listy."
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr "Proszę podać powód. (min 5 znaków)"
-
-msgid "Please specify an email."
-msgstr "Proszę podać adres e-mail."
+msgid "Please specify a reason or select a category."
+msgstr "Podaj powód lub wybierz kategorię."
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr "Powód powinien być krótszy niż 1024 znaki."
 
-msgid "Sound reported."
-msgstr "Dźwięk zgłoszony."
+msgid "Please specify an email."
+msgstr "Proszę podać adres e-mail."
+
+msgid "You have already reported this sound."
+msgstr "Ten dźwięk został już zgłoszony."
+
+msgid "Sound reported. Thank you!"
+msgstr "Dźwięk został zgłoszony. Dzięki!"
 
 msgid "Failed to upload cover image to CDN."
 msgstr "Nie udało się przesłać obrazu okładki do CDN."

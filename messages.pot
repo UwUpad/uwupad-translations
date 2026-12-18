@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1234,6 +1234,27 @@ msgstr ""
 msgid "We couldn't load your notifications. Please try again."
 msgstr ""
 
+msgid "Patrol Moderation Panel"
+msgstr ""
+
+msgid "Patrol Panel"
+msgstr ""
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr ""
+
+msgid "Reports"
+msgstr ""
+
+msgid "Sandbox"
+msgstr ""
+
+msgid "Hidden"
+msgstr ""
+
+msgid "Load more"
+msgstr ""
+
 msgid "Playlist not found"
 msgstr ""
 
@@ -1386,6 +1407,15 @@ msgstr ""
 
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
+msgstr ""
+
+msgid "User Trust Score"
+msgstr ""
+
+msgid "Patrol Moderator Access"
+msgstr ""
+
+msgid "Patrol"
 msgstr ""
 
 msgid "Linked as"
@@ -1592,6 +1622,12 @@ msgstr ""
 msgid "An unknown error occurred."
 msgstr ""
 
+msgid "Rate Limit"
+msgstr ""
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr ""
+
 msgid "Register on UwUpad"
 msgstr ""
 
@@ -1650,9 +1686,6 @@ msgid "Longest"
 msgstr ""
 
 msgid "Search versions..."
-msgstr ""
-
-msgid "Load more"
 msgstr ""
 
 msgid "Add a comment..."
@@ -1882,6 +1915,9 @@ msgstr ""
 msgid "Войти"
 msgstr ""
 
+msgid "Sandbox Mode"
+msgstr ""
+
 msgid "Creator Challenge: Free VIP"
 msgstr ""
 
@@ -2108,6 +2144,15 @@ msgid "Challenge Completed!"
 msgstr ""
 
 msgid "You have unlocked VIP status! Check your profile."
+msgstr ""
+
+msgid "Today:"
+msgstr ""
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr ""
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
 msgstr ""
 
 msgid "User not found"
@@ -2401,6 +2446,15 @@ msgstr ""
 msgid "Translations"
 msgstr ""
 
+msgid "All rights reserved."
+msgstr ""
+
+msgid "Version:"
+msgstr ""
+
+msgid "Changelog"
+msgstr ""
+
 msgid "Language Settings"
 msgstr ""
 
@@ -2489,6 +2543,9 @@ msgid "This pack contains the 50 most popular sounds of the"
 msgstr ""
 
 msgid "ready for Soundpad."
+msgstr ""
+
+msgid "No sound playing"
 msgstr ""
 
 msgid "Playback Speed"
@@ -2786,6 +2843,9 @@ msgid "What do you want to listen to?"
 msgstr ""
 
 msgid "Get VIP"
+msgstr ""
+
+msgid "Import URL"
 msgstr ""
 
 msgid "My Music Profile"
@@ -3365,16 +3425,19 @@ msgstr ""
 msgid "User added to blacklist."
 msgstr ""
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr ""
-
-msgid "Please specify an email."
+msgid "Please specify a reason or select a category."
 msgstr ""
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr ""
 
-msgid "Sound reported."
+msgid "Please specify an email."
+msgstr ""
+
+msgid "You have already reported this sound."
+msgstr ""
+
+msgid "Sound reported. Thank you!"
 msgstr ""
 
 msgid "Failed to upload cover image to CDN."

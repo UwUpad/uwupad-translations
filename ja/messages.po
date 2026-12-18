@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 01:00+0000\n"
+"POT-Creation-Date: 2026-12-18 01:25+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -1242,6 +1242,27 @@ msgstr "何かうまくいかないことが起きたぞ。"
 msgid "We couldn't load your notifications. Please try again."
 msgstr "通知を読み込めなかった。もう一度試してね。"
 
+msgid "Patrol Moderation Panel"
+msgstr "パトロール管理パネル"
+
+msgid "Patrol Panel"
+msgstr "パトロールパネル"
+
+msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgstr "パトロール投票3つでサウンドを非表示・承認。管理者・モデレーターは永久削除可能。"
+
+msgid "Reports"
+msgstr "報告"
+
+msgid "Sandbox"
+msgstr "サンドボックス"
+
+msgid "Hidden"
+msgstr "非表示"
+
+msgid "Load more"
+msgstr "さらに読み込む"
+
 msgid "Playlist not found"
 msgstr "プレイリストが見つかりません"
 
@@ -1395,6 +1416,15 @@ msgstr "%(username)sのプロフィール"
 #, python-format
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "UwUpadで%(username)sがアップロードしたサウンドとプレイリストをチェックしよう。"
+
+msgid "User Trust Score"
+msgstr "ユーザー信頼度"
+
+msgid "Patrol Moderator Access"
+msgstr "パトロールモデレーターアクセス"
+
+msgid "Patrol"
+msgstr "パトロール"
 
 msgid "Linked as"
 msgstr "リンクとして表示"
@@ -1600,6 +1630,12 @@ msgstr "ユーザーを更新しました。ページをリロードします。
 msgid "An unknown error occurred."
 msgstr "不明なエラーが発生しました。"
 
+msgid "Rate Limit"
+msgstr "レートリミット"
+
+msgid "You have reached the rate limit for this action. Please try again later."
+msgstr "このアクションのレートリミットに達しました。しばらくしてからもう一度お試しください。"
+
 msgid "Register on UwUpad"
 msgstr "UwUpadに登録する"
 
@@ -1659,9 +1695,6 @@ msgstr "最長"
 
 msgid "Search versions..."
 msgstr "バージョンを検索..."
-
-msgid "Load more"
-msgstr "さらに読み込む"
 
 msgid "Add a comment..."
 msgstr "コメントを追加..."
@@ -1890,6 +1923,9 @@ msgstr "Discord"
 msgid "Войти"
 msgstr "ログイン"
 
+msgid "Sandbox Mode"
+msgstr "サンドボックスモード"
+
 msgid "Creator Challenge: Free VIP"
 msgstr "クリエイター挑戦：無料VIP"
 
@@ -2117,6 +2153,15 @@ msgstr "チャレンジ完了！"
 
 msgid "You have unlocked VIP status! Check your profile."
 msgstr "VIPステータスを解放したよ！プロフィールをチェックしてね。"
+
+msgid "Today:"
+msgstr "今日:"
+
+msgid "Daily upload limit reached. Wait 24h or raise your Trust Score."
+msgstr "1日あたりのアップロード上限に達しました。24時間待機するか、ユーザー信頼度を上げてください。"
+
+msgid "New uploads go to Sandbox (Latest) until they get 2 likes or 3 downloads."
+msgstr "新規アップロードは2いいねまたは3ダウンロードまでサンドボックス (最新) へ。"
 
 msgid "User not found"
 msgstr "ユーザーが見つかりません"
@@ -2409,6 +2454,15 @@ msgstr "リンク"
 msgid "Translations"
 msgstr "翻訳"
 
+msgid "All rights reserved."
+msgstr "著作権所有"
+
+msgid "Version:"
+msgstr "バージョン:"
+
+msgid "Changelog"
+msgstr "変更履歴"
+
 msgid "Language Settings"
 msgstr "言語設定"
 
@@ -2498,6 +2552,9 @@ msgstr "このパックには、最も人気のある50のサウンドが含ま�
 
 msgid "ready for Soundpad."
 msgstr "Soundpadに対応済み。"
+
+msgid "No sound playing"
+msgstr "再生されていません"
 
 msgid "Playback Speed"
 msgstr "再生速度"
@@ -2795,6 +2852,9 @@ msgstr "何を聴きたい？"
 
 msgid "Get VIP"
 msgstr "VIPを入手"
+
+msgid "Import URL"
+msgstr "URLインポート"
 
 msgid "My Music Profile"
 msgstr "私のミュージックプロファイル"
@@ -3373,17 +3433,20 @@ msgstr "ユーザーがブラックリストから削除されました。"
 msgid "User added to blacklist."
 msgstr "ユーザーがブラックリストに追加されました。"
 
-msgid "Please specify a reason. (min 5 chars)"
-msgstr "理由を指定してください。（最低5文字）"
-
-msgid "Please specify an email."
-msgstr "メールアドレスを指定してください。"
+msgid "Please specify a reason or select a category."
+msgstr "理由を指定するか、カテゴリを選択してください。"
 
 msgid "Reason should be shorter than 1024 characters."
 msgstr "理由は1024文字未満にする必要があります。"
 
-msgid "Sound reported."
-msgstr "サウンドが報告されました。"
+msgid "Please specify an email."
+msgstr "メールアドレスを指定してください。"
+
+msgid "You have already reported this sound."
+msgstr "このサウンドは既に報告されています。"
+
+msgid "Sound reported. Thank you!"
+msgstr "サウンドの報告ありがとうございました！"
 
 msgid "Failed to upload cover image to CDN."
 msgstr "CDNへカバー画像をアップロードできなかったぜ。"
