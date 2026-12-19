@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1211,6 +1211,12 @@ msgstr "处理错误"
 msgid "Admin Actions"
 msgstr "管理员操作"
 
+msgid "Sound Hidden"
+msgstr "音频已隐藏"
+
+msgid "Sound Approved"
+msgstr "音频已通过"
+
 msgid "Filter by Status"
 msgstr "按状态过滤"
 
@@ -1238,11 +1244,35 @@ msgstr "我们无法加载你的通知。请重试。"
 msgid "Patrol Moderation Panel"
 msgstr "巡逻审核面板"
 
-msgid "Patrol Panel"
-msgstr "巡逻面板"
+msgid "Patrol Workspace"
+msgstr "巡检工作区"
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
-msgstr "3 票巡逻投票可将声音从搜索/动态隐藏，或从沙箱通过。版主和管理员可永久删除。"
+msgid "Weighted consensus reaches"
+msgstr "加权共识达成"
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr "以隐藏或通过音频。准确的投票将获得信任分。"
+
+msgid "List"
+msgstr "列表"
+
+msgid "Focus"
+msgstr "聚焦"
+
+msgid "Trust Score"
+msgstr "信任分"
+
+msgid "Vote Weight"
+msgstr "投票权重"
+
+msgid "Accuracy"
+msgstr "准确率"
+
+msgid "Reviews Today / Total"
+msgstr "今日审核数 / 总数"
+
+msgid "Top Patrol Reviewers"
+msgstr "巡检达人榜"
 
 msgid "Reports"
 msgstr "举报"
@@ -1252,6 +1282,57 @@ msgstr "沙箱"
 
 msgid "Hidden"
 msgstr "已隐藏"
+
+msgid "Audit Log"
+msgstr "审计日志"
+
+msgid "Rules"
+msgstr "规则"
+
+msgid "AI Slop"
+msgstr "AI 垃圾内容"
+
+msgid "Garbage"
+msgstr "垃圾内容"
+
+msgid "Not Soundpad"
+msgstr "非 Soundpad 内容"
+
+msgid "Duplicate"
+msgstr "重复内容"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Unvoted only"
+msgstr "仅显示未投票"
+
+msgid "Sort: Urgent"
+msgstr "排序：紧急"
+
+msgid "Sort: Most reported"
+msgstr "排序：举报最多"
+
+msgid "Sort: Newest"
+msgstr "排序：最新"
+
+msgid "Play/Pause"
+msgstr "播放/暂停"
+
+msgid "Hide"
+msgstr "隐藏"
+
+msgid "Keep"
+msgstr "保留"
+
+msgid "Skip"
+msgstr "跳过"
+
+msgid "Seek 5s"
+msgstr "查找 5s 处"
+
+msgid "Loading queue..."
+msgstr "正在加载队列..."
 
 msgid "Load more"
 msgstr "加载更多"
@@ -1360,9 +1441,6 @@ msgstr "排序方式"
 msgid "Sort: Trending"
 msgstr "排序: 热门"
 
-msgid "Sort: Newest"
-msgstr "排序：最新"
-
 msgid "Sort: Most Viewed"
 msgstr "排序：最多浏览"
 
@@ -1410,6 +1488,9 @@ msgstr "%(username)s 的个人资料"
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "查看 %(username)s 在 UwUpad 上上传的声音和播放列表。"
 
+msgid "Click to view Trust Score details & history"
+msgstr "点击查看信任分详情与历史记录"
+
 msgid "User Trust Score"
 msgstr "用户信任分"
 
@@ -1430,6 +1511,9 @@ msgstr "关联你的 Discord 账号"
 
 msgid "Link"
 msgstr "关联"
+
+msgid "Patrol Panel"
+msgstr "巡逻面板"
 
 msgid "Edit profile"
 msgstr "编辑资料"
@@ -1788,9 +1872,6 @@ msgstr "加载音频文件失败。请稍后再试。"
 msgid "Failed to post comment."
 msgstr "发布评论失败。"
 
-msgid "Hide"
-msgstr "隐藏"
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr "隐藏 %(count)s 条回复"
@@ -2020,9 +2101,6 @@ msgstr "声音语言"
 
 msgid "Music / SFX (No language)"
 msgstr "音乐 / 音效 (无语言)"
-
-msgid "Other"
-msgstr "其他"
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
 msgstr "请选择音频中所说的语言。若这是歌曲或没有清晰对白的音效，请选择 'Music / SFX'。语言选择错误会影响你的推荐，甚至可能被审核。"
@@ -3245,9 +3323,6 @@ msgstr "随机播放"
 msgid "Previous Track"
 msgstr "上一首"
 
-msgid "Play/Pause"
-msgstr "播放/暂停"
-
 msgid "Next Track"
 msgstr "下一首"
 
@@ -3292,9 +3367,6 @@ msgstr "下一首"
 
 msgid "Get VIP · from 35★"
 msgstr "获取VIP · 从 35★"
-
-msgid "Skip"
-msgstr "跳过"
 
 msgid "Liked Songs"
 msgstr "喜欢的歌曲"
@@ -4045,33 +4117,5 @@ msgstr "{actor1}、{actor2} {others}"
 msgid "[actor] liked your sound [entity]."
 msgstr "[actor] 点赞了你的声音 [entity]。"
 
-msgid "[actor] liked your comment on [entity]."
-msgstr "[actor] 点赞了你在 [entity] 下的评论。"
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr "[actor] 在 [entity] 下的评论中提到了你。"
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr "[actor] 下载了你的声音 [entity]。"
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr "[actor] 在你的声音 [entity] 下发表了评论。"
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr "[actor] 回复了你在 [entity] 下的评论。"
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr "你的声音 [entity] 已成功处理！"
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr "我们无法处理你的声音 [entity]。请尝试重新上传。"
-
-msgid "An administrator removed your sound: [entity]."
-msgstr "管理员移除了你的声音：[entity]。"
-
-msgid "An administrator removed your comment on [entity]."
-msgstr "管理员移除了你在 [entity] 下的评论。"
-
 msgid "Anonymous"
 msgstr "匿名"
-

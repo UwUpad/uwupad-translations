@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: be\n"
 "Language-Team: be <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: be\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1215,6 +1215,12 @@ msgstr "Памылкі апрацоўкі"
 msgid "Admin Actions"
 msgstr "Дзеянні адміністратара"
 
+msgid "Sound Hidden"
+msgstr "Звук схаваны"
+
+msgid "Sound Approved"
+msgstr "Звук задыктовваны"
+
 msgid "Filter by Status"
 msgstr "Фільтраваць па статусу"
 
@@ -1242,11 +1248,35 @@ msgstr "Мы не змаглі загрузіць вашыя апавяшчэн�
 msgid "Patrol Moderation Panel"
 msgstr "патруль мадэрацыйнай панэлі"
 
-msgid "Patrol Panel"
-msgstr "патрульная панель"
+msgid "Patrol Workspace"
+msgstr "Рабка патруля"
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
-msgstr "3 патрульных голосы закладываюць сэнджайк/фід або паапраўніваюць яго з Сэнджайк. Мадэраторы і адміністрацыі могуць трапляваць памяжна."
+msgid "Weighted consensus reaches"
+msgstr "Зважэны кансэнсус дасягае"
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr "каб схаваць або задыктовваць звук. Дакладныя галасаванні павялічваюць Trust Score."
+
+msgid "List"
+msgstr "Спіс"
+
+msgid "Focus"
+msgstr "Фокус"
+
+msgid "Trust Score"
+msgstr "Trust Score"
+
+msgid "Vote Weight"
+msgstr "Вага галаса"
+
+msgid "Accuracy"
+msgstr "Дакладнасць"
+
+msgid "Reviews Today / Total"
+msgstr "Сёння / Усяго разглядаў"
+
+msgid "Top Patrol Reviewers"
+msgstr "Лепшыя патрульныя"
 
 msgid "Reports"
 msgstr "Рапортовы"
@@ -1256,6 +1286,57 @@ msgstr "Сэнджайк"
 
 msgid "Hidden"
 msgstr "Спрятаны"
+
+msgid "Audit Log"
+msgstr "Лог аўдыту"
+
+msgid "Rules"
+msgstr "Прыклады"
+
+msgid "AI Slop"
+msgstr "AI спам"
+
+msgid "Garbage"
+msgstr "Мусор"
+
+msgid "Not Soundpad"
+msgstr "Не Soundpad"
+
+msgid "Duplicate"
+msgstr "Дублікат"
+
+msgid "Other"
+msgstr "Іншае"
+
+msgid "Unvoted only"
+msgstr "Толькі без галасаў"
+
+msgid "Sort: Urgent"
+msgstr "Сорціроўка: Сярэднія"
+
+msgid "Sort: Most reported"
+msgstr "Сорціроўка: Больш за ўсё скаргаў"
+
+msgid "Sort: Newest"
+msgstr "Сартаваць: Новыя"
+
+msgid "Play/Pause"
+msgstr "Грай/Паўза"
+
+msgid "Hide"
+msgstr "Схаваць"
+
+msgid "Keep"
+msgstr "Захаваць"
+
+msgid "Skip"
+msgstr "Прапусціць"
+
+msgid "Seek 5s"
+msgstr "Перамоткі на 5с"
+
+msgid "Loading queue..."
+msgstr "Загрузка чаргі..."
 
 msgid "Load more"
 msgstr "Загрузіць больш"
@@ -1364,9 +1445,6 @@ msgstr "Сартаваць па"
 msgid "Sort: Trending"
 msgstr "Сартаванне: Трендавыя"
 
-msgid "Sort: Newest"
-msgstr "Сартаваць: Новыя"
-
 msgid "Sort: Most Viewed"
 msgstr "Сартаваць: Самыя прагляданыя"
 
@@ -1414,6 +1492,9 @@ msgstr "Профіль %(username)s"
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "Паглядзіце гукі і плэйлісты, загружаныя карыстальнікам %(username)s на UwUpad."
 
+msgid "Click to view Trust Score details & history"
+msgstr "Націсні, каб паглядзець дэталі і гісторыю Trust Score"
+
 msgid "User Trust Score"
 msgstr "Сьагуасьць павераі"
 
@@ -1434,6 +1515,9 @@ msgstr "Прывязаць ваш уліковы запіс Discord"
 
 msgid "Link"
 msgstr "Прывязаць"
+
+msgid "Patrol Panel"
+msgstr "патрульная панель"
 
 msgid "Edit profile"
 msgstr "Рэдагаваць профіль"
@@ -1792,9 +1876,6 @@ msgstr "Не ўдалося загрузіць аудияфайл. Спрабу�
 msgid "Failed to post comment."
 msgstr "Не атрымалася пакінуць каментарый."
 
-msgid "Hide"
-msgstr "Схаваць"
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr "Схаваць %(count)s адказаў"
@@ -2024,9 +2105,6 @@ msgstr "Мова гуку"
 
 msgid "Music / SFX (No language)"
 msgstr "Музыка / SFX (without мовы)"
-
-msgid "Other"
-msgstr "Іншае"
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
 msgstr "Выберыце мову, якой гавораць у аўдыё. Калі гэта песня або гукавы эфект без выразнай прамовы, абярыце 'Music / SFX'. Няправільныя мовы шкодзяць вашым рэкамендацыям і могуць прывесці да мадэрацыі."
@@ -3249,9 +3327,6 @@ msgstr "Случайнае прайграванне"
 msgid "Previous Track"
 msgstr "Папярэдні трэк"
 
-msgid "Play/Pause"
-msgstr "Грай/Паўза"
-
 msgid "Next Track"
 msgstr "Наступны трэк"
 
@@ -3296,9 +3371,6 @@ msgstr "Наступны трэк праз"
 
 msgid "Get VIP · from 35★"
 msgstr "Атрымаць VIP · ад 35★"
-
-msgid "Skip"
-msgstr "Прапусціць"
 
 msgid "Liked Songs"
 msgstr "Падабаўшыяся песні"
@@ -4049,33 +4121,5 @@ msgstr "{actor1}, {actor2} і {others}"
 msgid "[actor] liked your sound [entity]."
 msgstr "[actor] спадабаўся ваш гук [entity]."
 
-msgid "[actor] liked your comment on [entity]."
-msgstr "[actor] спадабаўся ваш каментарый да [entity]."
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr "[actor] упомянуў(ла) вас у каментарыі на [entity]."
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr "[actor] спампаваў ваш гук [entity]."
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr "[actor] пакінуў каментарый да вашага гуку [entity]."
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr "[actor] адказаў на ваш каментарый да [entity]."
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr "Ваш гук [entity] быў паспяхова апрацаваны!"
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr "Мы не змаглі апрацаваць ваш гукавы файл [entity]. Калі ласка, паспрабуйце загрузіць яго зноў."
-
-msgid "An administrator removed your sound: [entity]."
-msgstr "Адміністратар выдаліў ваш гук: [entity]."
-
-msgid "An administrator removed your comment on [entity]."
-msgstr "Адміністратар выдаліў ваш каментарый да [entity]."
-
 msgid "Anonymous"
 msgstr "Ананімны"
-

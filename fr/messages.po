@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: fr\n"
 "Language-Team: fr <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1211,6 +1211,12 @@ msgstr "Erreurs de traitement"
 msgid "Admin Actions"
 msgstr "Actions Admin"
 
+msgid "Sound Hidden"
+msgstr "Son masqué"
+
+msgid "Sound Approved"
+msgstr "Son approuvé"
+
 msgid "Filter by Status"
 msgstr "Filtrer par statut"
 
@@ -1238,11 +1244,35 @@ msgstr "Impossible de charger vos notifications. Veuillez réessayer."
 msgid "Patrol Moderation Panel"
 msgstr "Panneau de patrol de modération"
 
-msgid "Patrol Panel"
-msgstr "Panneau de patrol"
+msgid "Patrol Workspace"
+msgstr "Espace de patrouille"
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
-msgstr "3 votes de patrol cachent un son de la recherche/du flux ou l'approuvent depuis le Sandbox. Les modérateurs & les administrateurs peuvent supprimer définitivement."
+msgid "Weighted consensus reaches"
+msgstr "Le consensus pondéré permet"
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr "de masquer ou d'approuver un son. Les votes précis augmentent le Trust Score."
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Focus"
+msgstr "Focus"
+
+msgid "Trust Score"
+msgstr "Trust Score"
+
+msgid "Vote Weight"
+msgstr "Poids du vote"
+
+msgid "Accuracy"
+msgstr "Précision"
+
+msgid "Reviews Today / Total"
+msgstr "Aujourd'hui / Total"
+
+msgid "Top Patrol Reviewers"
+msgstr "Meilleurs patrouilleurs"
 
 msgid "Reports"
 msgstr "Rapports"
@@ -1252,6 +1282,57 @@ msgstr "Sandbox"
 
 msgid "Hidden"
 msgstr "Caché"
+
+msgid "Audit Log"
+msgstr "Journal d'audit"
+
+msgid "Rules"
+msgstr "Règles"
+
+msgid "AI Slop"
+msgstr "IA de mauvaise qualité"
+
+msgid "Garbage"
+msgstr "Poubelle"
+
+msgid "Not Soundpad"
+msgstr "Pas un Soundpad"
+
+msgid "Duplicate"
+msgstr "Doublon"
+
+msgid "Other"
+msgstr "Autre"
+
+msgid "Unvoted only"
+msgstr "Non votés uniquement"
+
+msgid "Sort: Urgent"
+msgstr "Trier : Urgent"
+
+msgid "Sort: Most reported"
+msgstr "Trier : Le plus signalé"
+
+msgid "Sort: Newest"
+msgstr "Tri : Plus récent"
+
+msgid "Play/Pause"
+msgstr "Lecture/Pause"
+
+msgid "Hide"
+msgstr "Masquer"
+
+msgid "Keep"
+msgstr "Garder"
+
+msgid "Skip"
+msgstr "Sauter"
+
+msgid "Seek 5s"
+msgstr "Chercher 5s"
+
+msgid "Loading queue..."
+msgstr "Chargement de la file..."
 
 msgid "Load more"
 msgstr "Charger plus"
@@ -1360,9 +1441,6 @@ msgstr "Trier par"
 msgid "Sort: Trending"
 msgstr "Tri : en vogue"
 
-msgid "Sort: Newest"
-msgstr "Tri : Plus récent"
-
 msgid "Sort: Most Viewed"
 msgstr "Tri : Plus vu"
 
@@ -1410,6 +1488,9 @@ msgstr "Profil de %(username)s"
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "Découvrez les sons et playlists mis en ligne par %(username)s sur UwUpad."
 
+msgid "Click to view Trust Score details & history"
+msgstr "Clique pour voir les détails et l'historique du Trust Score"
+
 msgid "User Trust Score"
 msgstr "Score de confiance"
 
@@ -1430,6 +1511,9 @@ msgstr "Lier votre compte Discord"
 
 msgid "Link"
 msgstr "Lier"
+
+msgid "Patrol Panel"
+msgstr "Panneau de patrol"
 
 msgid "Edit profile"
 msgstr "Modifier le profil"
@@ -1788,9 +1872,6 @@ msgstr "Échec du chargement du fichier audio. Réessaie plus tard."
 msgid "Failed to post comment."
 msgstr "Échec de la publication du commentaire."
 
-msgid "Hide"
-msgstr "Masquer"
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr "Masquer %(count)s réponses"
@@ -2020,9 +2101,6 @@ msgstr "Langue du son"
 
 msgid "Music / SFX (No language)"
 msgstr "Musique / SFX (Pas de langue)"
-
-msgid "Other"
-msgstr "Autre"
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
 msgstr "Sélectionnez la langue parlée dans l'audio. Si c'est une chanson ou un effet sonore sans paroles claires, sélectionnez 'Music / SFX'. Des langues incorrectes nuisent à vos recommandations et peuvent entraîner une modération"
@@ -3245,9 +3323,6 @@ msgstr "Aléatoire"
 msgid "Previous Track"
 msgstr "Précédent"
 
-msgid "Play/Pause"
-msgstr "Lecture/Pause"
-
 msgid "Next Track"
 msgstr "Suivant"
 
@@ -3292,9 +3367,6 @@ msgstr "Prochain morceau dans"
 
 msgid "Get VIP · from 35★"
 msgstr "Avoir VIP · de 35★"
-
-msgid "Skip"
-msgstr "Sauter"
 
 msgid "Liked Songs"
 msgstr "Titres aimés"
@@ -4045,33 +4117,5 @@ msgstr "{actor1}, {actor2} {others}"
 msgid "[actor] liked your sound [entity]."
 msgstr "[actor] a aimé votre son [entity]."
 
-msgid "[actor] liked your comment on [entity]."
-msgstr "[actor] a aimé votre commentaire sur [entity]."
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr "[actor] vous a mentionné sur [entity]."
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr "[actor] a téléchargé votre son [entity]."
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr "[actor] a commenté votre son [entity]."
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr "[actor] a répondu à votre commentaire sur [entity]."
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr "Votre son [entity] a été traité !"
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr "Échec du traitement pour [entity]. Réessayez l'upload."
-
-msgid "An administrator removed your sound: [entity]."
-msgstr "Un admin a supprimé votre son : [entity]."
-
-msgid "An administrator removed your comment on [entity]."
-msgstr "Un admin a supprimé votre commentaire sur [entity]."
-
 msgid "Anonymous"
 msgstr "Anonyme"
-

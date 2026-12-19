@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1218,6 +1218,12 @@ msgstr "خطاهای پردازش"
 msgid "Admin Actions"
 msgstr "اقدامات مدیریتی"
 
+msgid "Sound Hidden"
+msgstr "صدا مخفی شد"
+
+msgid "Sound Approved"
+msgstr "صدا تایید شد"
+
 msgid "Filter by Status"
 msgstr "فیلتر بر اساس وضعیت"
 
@@ -1245,11 +1251,35 @@ msgstr "نتونستیم اعلان‌ها رو بارگذاری کنیم. دو�
 msgid "Patrol Moderation Panel"
 msgstr "پنل مدیریت پاترول"
 
-msgid "Patrol Panel"
-msgstr "پنل پاترول"
+msgid "Patrol Workspace"
+msgstr "فضای کاری گشت‌زنی"
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
-msgstr "3 رأی پاترول یک صدا را از جستجو/فید پنهان می‌کند یا در Sandbox آن را تأیید می‌کند. مدیران و ادمین می‌توانند آن را به طور دائم حذف کنند."
+msgid "Weighted consensus reaches"
+msgstr "اجماع وزنی برای"
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr "مخفی یا تایید کردن صدا به دست می‌آید. رای‌های دقیق امتیاز اعتماد (Trust Score) به همراه دارند."
+
+msgid "List"
+msgstr "لیست"
+
+msgid "Focus"
+msgstr "تمرکز"
+
+msgid "Trust Score"
+msgstr "امتیاز اعتماد"
+
+msgid "Vote Weight"
+msgstr "وزن رای"
+
+msgid "Accuracy"
+msgstr "دقت"
+
+msgid "Reviews Today / Total"
+msgstr "بررسی‌های امروز / کل"
+
+msgid "Top Patrol Reviewers"
+msgstr "برترین بازبین‌های گشت‌زنی"
 
 msgid "Reports"
 msgstr "گزارش"
@@ -1259,6 +1289,57 @@ msgstr "Sandbox"
 
 msgid "Hidden"
 msgstr "خفی"
+
+msgid "Audit Log"
+msgstr "گزارش بازرسی"
+
+msgid "Rules"
+msgstr "قوانین"
+
+msgid "AI Slop"
+msgstr "محتوای بی‌کیفیت هوش مصنوعی"
+
+msgid "Garbage"
+msgstr "زباله"
+
+msgid "Not Soundpad"
+msgstr "نامربوط به Soundpad"
+
+msgid "Duplicate"
+msgstr "تکراری"
+
+msgid "Other"
+msgstr "دیگر"
+
+msgid "Unvoted only"
+msgstr "فقط رای‌داده نشده‌ها"
+
+msgid "Sort: Urgent"
+msgstr "مرتب‌سازی: فوری"
+
+msgid "Sort: Most reported"
+msgstr "مرتب‌سازی: بیشترین گزارش"
+
+msgid "Sort: Newest"
+msgstr "مرتب‌سازی: جدیدترین"
+
+msgid "Play/Pause"
+msgstr "پخش/توقف"
+
+msgid "Hide"
+msgstr "پنهان"
+
+msgid "Keep"
+msgstr "نگه داشتن"
+
+msgid "Skip"
+msgstr "پرش"
+
+msgid "Seek 5s"
+msgstr "جستجو ۵ ثانیه"
+
+msgid "Loading queue..."
+msgstr "در حال بارگذاری صف..."
 
 msgid "Load more"
 msgstr "بارگذاری بیشتر"
@@ -1367,9 +1448,6 @@ msgstr "مرتب‌سازی بر اساس"
 msgid "Sort: Trending"
 msgstr "مرتب‌سازی: پرطرفدارها"
 
-msgid "Sort: Newest"
-msgstr "مرتب‌سازی: جدیدترین"
-
 msgid "Sort: Most Viewed"
 msgstr "مرتب‌سازی: بیشترین بازدید"
 
@@ -1417,6 +1495,9 @@ msgstr "%(username)s پروفایل"
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "صداها و پلی‌لیست‌های آپلود شده توسط %(username)s در UwUpad را ببین."
 
+msgid "Click to view Trust Score details & history"
+msgstr "کلیک کنید تا جزئیات و تاریخچه امتیاز اعتماد را مشاهده کنید"
+
 msgid "User Trust Score"
 msgstr "نمره اعتمادای کاربر"
 
@@ -1437,6 +1518,9 @@ msgstr "حساب Discord خود را وصل کنید"
 
 msgid "Link"
 msgstr "پیوند"
+
+msgid "Patrol Panel"
+msgstr "پنل پاترول"
 
 msgid "Edit profile"
 msgstr "ویرایش پروفایل"
@@ -1795,9 +1879,6 @@ msgstr "بارگذاری فایل صوتی ناموفق بود. لطفاً بع�
 msgid "Failed to post comment."
 msgstr "ارسال نظر ناموفق بود."
 
-msgid "Hide"
-msgstr "پنهان"
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr "پنهان %(count)s پاسخ‌ها"
@@ -2027,9 +2108,6 @@ msgstr "زبان صدا"
 
 msgid "Music / SFX (No language)"
 msgstr "موسیقی / افکت صوتی (بدون زبان)"
-
-msgid "Other"
-msgstr "دیگر"
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
 msgstr "زبان گفتاری در صدا را انتخاب کنید. اگر آهنگ یا صدای افکت بدون گفتگوی واضح است، گزینه 'Music / SFX' را انتخاب کنید. زبان‌های اشتباه به توصیه‌های شما آسیب می‌رسانند و ممکن است به محدودیت یا مسدود شدن حساب کاربری شما منجر شود."
@@ -3252,9 +3330,6 @@ msgstr "پخش تصادفی"
 msgid "Previous Track"
 msgstr "آهنگ قبلی"
 
-msgid "Play/Pause"
-msgstr "پخش/توقف"
-
 msgid "Next Track"
 msgstr "آهنگ بعدی"
 
@@ -3299,9 +3374,6 @@ msgstr "ترک بعدی در"
 
 msgid "Get VIP · from 35★"
 msgstr "دریافت VIP · از 35★"
-
-msgid "Skip"
-msgstr "پرش"
 
 msgid "Liked Songs"
 msgstr "آهنگ‌های لایک‌شده"
@@ -4052,33 +4124,5 @@ msgstr "{actor1}، {actor2} و {others}"
 msgid "[actor] liked your sound [entity]."
 msgstr "[actor] صدای شما در [entity] را پسندید."
 
-msgid "[actor] liked your comment on [entity]."
-msgstr "[actor] نظر شما را در [entity] پسندید."
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr "[actor] در یک نظر در [entity] به شما اشاره کرد."
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr "[actor] صدای شما در [entity] را دانلود کرد."
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr "[actor] در صدای شما در [entity] نظر گذاشت."
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr "[actor] به کامنت شما در [entity] پاسخ داد."
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr "صدای شما [entity] با موفقیت پردازش شد!"
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr "نمی‌توانیم صدای شما [entity] را پردازش کنیم. لطفاً دوباره آن را آپلود کنید."
-
-msgid "An administrator removed your sound: [entity]."
-msgstr "یکی از مدیران صدای شما را حذف کرد: [entity]."
-
-msgid "An administrator removed your comment on [entity]."
-msgstr "یکی از مدیران نظر شما را در [entity] حذف کرد."
-
 msgid "Anonymous"
 msgstr "ناشناس"
-

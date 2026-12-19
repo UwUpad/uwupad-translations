@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1218,6 +1218,12 @@ msgstr "処理エラー"
 msgid "Admin Actions"
 msgstr "管理者アクション"
 
+msgid "Sound Hidden"
+msgstr "非表示"
+
+msgid "Sound Approved"
+msgstr "承認済み"
+
 msgid "Filter by Status"
 msgstr "ステータスでフィルタ"
 
@@ -1245,11 +1251,35 @@ msgstr "通知を読み込めなかった。もう一度試してね。"
 msgid "Patrol Moderation Panel"
 msgstr "パトロール管理パネル"
 
-msgid "Patrol Panel"
-msgstr "パトロールパネル"
+msgid "Patrol Workspace"
+msgstr "パトロール・ワークスペース"
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
-msgstr "パトロール投票3つでサウンドを非表示・承認。管理者・モデレーターは永久削除可能。"
+msgid "Weighted consensus reaches"
+msgstr "音源の非表示または承認には、重み付けされた合意が"
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr "必要です。正確な投票を行うとTrust Scoreが上がります。"
+
+msgid "List"
+msgstr "リスト"
+
+msgid "Focus"
+msgstr "フォーカス"
+
+msgid "Trust Score"
+msgstr "Trust Score"
+
+msgid "Vote Weight"
+msgstr "投票の重み"
+
+msgid "Accuracy"
+msgstr "正確性"
+
+msgid "Reviews Today / Total"
+msgstr "本日のレビュー数 / 合計"
+
+msgid "Top Patrol Reviewers"
+msgstr "パトロール・トップレビュアー"
 
 msgid "Reports"
 msgstr "報告"
@@ -1259,6 +1289,57 @@ msgstr "サンドボックス"
 
 msgid "Hidden"
 msgstr "非表示"
+
+msgid "Audit Log"
+msgstr "監査ログ"
+
+msgid "Rules"
+msgstr "ルール"
+
+msgid "AI Slop"
+msgstr "AI生成コンテンツ"
+
+msgid "Garbage"
+msgstr "ゴミ/低品質"
+
+msgid "Not Soundpad"
+msgstr "Soundpadではない"
+
+msgid "Duplicate"
+msgstr "重複"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Unvoted only"
+msgstr "未投票のみ"
+
+msgid "Sort: Urgent"
+msgstr "ソート: 緊急"
+
+msgid "Sort: Most reported"
+msgstr "ソート: 通報が多い順"
+
+msgid "Sort: Newest"
+msgstr "並べ替え: 新着"
+
+msgid "Play/Pause"
+msgstr "再生/一時停止"
+
+msgid "Hide"
+msgstr "非表示"
+
+msgid "Keep"
+msgstr "保持"
+
+msgid "Skip"
+msgstr "スキップ"
+
+msgid "Seek 5s"
+msgstr "5秒スキップ"
+
+msgid "Loading queue..."
+msgstr "キューを読み込み中..."
 
 msgid "Load more"
 msgstr "さらに読み込む"
@@ -1367,9 +1448,6 @@ msgstr "並べ替え"
 msgid "Sort: Trending"
 msgstr "並び替え: トレンド"
 
-msgid "Sort: Newest"
-msgstr "並べ替え: 新着"
-
 msgid "Sort: Most Viewed"
 msgstr "ソート: 閲覧数が多い順"
 
@@ -1417,6 +1495,9 @@ msgstr "%(username)sのプロフィール"
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "UwUpadで%(username)sがアップロードしたサウンドとプレイリストをチェックしよう。"
 
+msgid "Click to view Trust Score details & history"
+msgstr "クリックしてTrust Scoreの詳細と履歴を表示"
+
 msgid "User Trust Score"
 msgstr "ユーザー信頼度"
 
@@ -1437,6 +1518,9 @@ msgstr "Discordアカウントをリンクする"
 
 msgid "Link"
 msgstr "リンク"
+
+msgid "Patrol Panel"
+msgstr "パトロールパネル"
 
 msgid "Edit profile"
 msgstr "プロフィールを編集"
@@ -1795,9 +1879,6 @@ msgstr "音声ファイルの読み込みに失敗しました。しばらくし
 msgid "Failed to post comment."
 msgstr "コメントの投稿に失敗しました。"
 
-msgid "Hide"
-msgstr "非表示"
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr "%(count)s 件の返信を非表示"
@@ -2027,9 +2108,6 @@ msgstr "サウンド言語"
 
 msgid "Music / SFX (No language)"
 msgstr "音楽 / 効果音（言語なし）"
-
-msgid "Other"
-msgstr "その他"
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
 msgstr "音声内で話されている言語を選択してください。曲や明確な発話がない効果音の場合は 'Music / SFX' を選択してください。言語の誤設定はおすすめに影響し、モデレーションの対象になることがあります。"
@@ -3252,9 +3330,6 @@ msgstr "シャッフル"
 msgid "Previous Track"
 msgstr "前の曲"
 
-msgid "Play/Pause"
-msgstr "再生/一時停止"
-
 msgid "Next Track"
 msgstr "次の曲"
 
@@ -3299,9 +3374,6 @@ msgstr "次のトラックへ"
 
 msgid "Get VIP · from 35★"
 msgstr "VIP を取得 · 35★ から"
-
-msgid "Skip"
-msgstr "スキップ"
 
 msgid "Liked Songs"
 msgstr "お気に入りの曲"
@@ -4052,33 +4124,5 @@ msgstr "{actor1}、{actor2}、{others}"
 msgid "[actor] liked your sound [entity]."
 msgstr "[actor] があなたのサウンド [entity] をいいねしたぞ。"
 
-msgid "[actor] liked your comment on [entity]."
-msgstr "[actor] が [entity] のあなたのコメントにいいねしたぞ。"
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr "[actor] が [entity] のコメントであなたに言及したぞ。"
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr "[actor] があなたのサウンド [entity] をダウンロードしたぞ。"
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr "[actor] があなたのサウンド [entity] にコメントを残したぞ。"
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr "[actor] が [entity] のあなたのコメントに返信したぞ。"
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr "あなたのサウンド [entity] が正常に処理されたぞ！"
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr "サウンド [entity] の処理ができなかったぜ。もう一度アップロードしてくれ。"
-
-msgid "An administrator removed your sound: [entity]."
-msgstr "管理者があなたのサウンド [entity] を削除したぞ。"
-
-msgid "An administrator removed your comment on [entity]."
-msgstr "管理者が [entity] に対するあなたのコメントを削除したぞ。"
-
 msgid "Anonymous"
 msgstr "匿名"
-

@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1215,6 +1215,12 @@ msgstr "Өңдеу қателері"
 msgid "Admin Actions"
 msgstr "Әкімші әрекеттері"
 
+msgid "Sound Hidden"
+msgstr "Дыбыс жасырылған"
+
+msgid "Sound Approved"
+msgstr "Дыбыс мақұлданды"
+
 msgid "Filter by Status"
 msgstr "Статус бойынша сүзгілеу"
 
@@ -1242,11 +1248,35 @@ msgstr "Хабарландыруларды жүктей алмай қалдық.
 msgid "Patrol Moderation Panel"
 msgstr "Патруль модерация тақтасы"
 
-msgid "Patrol Panel"
-msgstr "Патруль панелі"
+msgid "Patrol Workspace"
+msgstr "Патруль жұмыс кеңістігі"
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
-msgstr "3 патруль даусы дыбысты іздеу/фидтен жасырады немесе Песочницадан мақұлдайды. Модераторлар мен Админдер тұрақты өшіре алады."
+msgid "Weighted consensus reaches"
+msgstr "Дыбысты жасыру немесе мақұлдау үшін"
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr "салмақты консенсус қажет. Дұрыс дауыс беру Сенім балды (Trust Score) арттырады."
+
+msgid "List"
+msgstr "Тізім"
+
+msgid "Focus"
+msgstr "Фокус"
+
+msgid "Trust Score"
+msgstr "Сенім балды"
+
+msgid "Vote Weight"
+msgstr "Дауыс салмағы"
+
+msgid "Accuracy"
+msgstr "Дәлдік"
+
+msgid "Reviews Today / Total"
+msgstr "Бүгінгі / Барлығы"
+
+msgid "Top Patrol Reviewers"
+msgstr "Топ патрульдік ревьюерлер"
 
 msgid "Reports"
 msgstr "Жалобалар"
@@ -1256,6 +1286,57 @@ msgstr "Песочница"
 
 msgid "Hidden"
 msgstr "Жасырылған"
+
+msgid "Audit Log"
+msgstr "Аудит журналы"
+
+msgid "Rules"
+msgstr "Ережелер"
+
+msgid "AI Slop"
+msgstr "AI қоқысы"
+
+msgid "Garbage"
+msgstr "Қоқыс"
+
+msgid "Not Soundpad"
+msgstr "Soundpad емес"
+
+msgid "Duplicate"
+msgstr "Дубликат"
+
+msgid "Other"
+msgstr "Басқа"
+
+msgid "Unvoted only"
+msgstr "Тек дауыс берілмегендер"
+
+msgid "Sort: Urgent"
+msgstr "Сұрыптау: Шұғыл"
+
+msgid "Sort: Most reported"
+msgstr "Сұрыптау: Ең көп хабарланған"
+
+msgid "Sort: Newest"
+msgstr "Сұрыптау: Ең жаңасы"
+
+msgid "Play/Pause"
+msgstr "Ойнату/Пауза"
+
+msgid "Hide"
+msgstr "Жасыру"
+
+msgid "Keep"
+msgstr "Сақтау"
+
+msgid "Skip"
+msgstr "Өткізу"
+
+msgid "Seek 5s"
+msgstr "5 сек алға/артқа"
+
+msgid "Loading queue..."
+msgstr "Кезек жүктелуде..."
 
 msgid "Load more"
 msgstr "Қадар көптір"
@@ -1364,9 +1445,6 @@ msgstr "Сұрыптау"
 msgid "Sort: Trending"
 msgstr "Сұрыптау: Трендте"
 
-msgid "Sort: Newest"
-msgstr "Сұрыптау: Ең жаңасы"
-
 msgid "Sort: Most Viewed"
 msgstr "Сұрыптау: Ең көп қаралым"
 
@@ -1414,6 +1492,9 @@ msgstr "%(username)s профилі"
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr "UwUpad-та %(username)s жүктеген дыбыстар мен ойнату тізімдерін қараңыз."
 
+msgid "Click to view Trust Score details & history"
+msgstr "Сенім балдының (Trust Score) мәліметтері мен тарихын көру үшін басыңыз"
+
 msgid "User Trust Score"
 msgstr "Пайдаланушы сенім балы"
 
@@ -1434,6 +1515,9 @@ msgstr "Discord аккаунтыңызды байланыстырыңыз"
 
 msgid "Link"
 msgstr "Байланыстыру"
+
+msgid "Patrol Panel"
+msgstr "Патруль панелі"
 
 msgid "Edit profile"
 msgstr "Профильді өңдеу"
@@ -1792,9 +1876,6 @@ msgstr "Аудиофайл жүктелмеді. Кейінірек қайтал
 msgid "Failed to post comment."
 msgstr "Түсініктеме жіберу мүмкін болмады."
 
-msgid "Hide"
-msgstr "Жасыру"
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr "%(count)s жауапты жасыру"
@@ -2024,9 +2105,6 @@ msgstr "Дыбыс тілі"
 
 msgid "Music / SFX (No language)"
 msgstr "Музыка / дыбыс эффектілері (тіл жоқ)"
-
-msgid "Other"
-msgstr "Басқа"
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
 msgstr "Дыбыста айтылған тілді таңдаңыз. Егер бұл ән немесе айқын сөйлеу жоқ дыбыс эффектісі болса, 'Music / SFX' таңдаңыз. Қате тілдер сіздің ұсыныстарыңызға зиян келтіруі мүмкін және модерацияға әкелуі мүмкін."
@@ -3249,9 +3327,6 @@ msgstr "Аралас ойнату"
 msgid "Previous Track"
 msgstr "Алдыңғы трек"
 
-msgid "Play/Pause"
-msgstr "Ойнату/Пауза"
-
 msgid "Next Track"
 msgstr "Келесі трек"
 
@@ -3296,9 +3371,6 @@ msgstr "Келесі трекке"
 
 msgid "Get VIP · from 35★"
 msgstr "VIP алу · 35★ бастап"
-
-msgid "Skip"
-msgstr "Өткізу"
 
 msgid "Liked Songs"
 msgstr "Ұнатылған әндер"
@@ -4049,33 +4121,5 @@ msgstr "{actor1}, {actor2} және {others}"
 msgid "[actor] liked your sound [entity]."
 msgstr "[actor] сіздің дыбысыңызды [entity]-ні ұнатты."
 
-msgid "[actor] liked your comment on [entity]."
-msgstr "[actor] сіздің [entity]-ге қалдырған пікіріңізді ұнатты."
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr "[actor] сізді [entity]-дегі пікірде атады."
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr "[actor] сіздің дыбысыңызды [entity]-ді жүктеп алды."
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr "[actor] сіздің дыбысыңыз [entity]-ге түсініктеме қалдырды."
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr "[actor] сіздің [entity]-ге қалдырған пікіріңізге жауап берді."
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr "Сіздің дыбысыңыз [entity] сәтті өңделді!"
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr "Сіздің дыбысыңызды [entity] өңдей алмадық. Өтінеміз қайта жүктеп көріңіз."
-
-msgid "An administrator removed your sound: [entity]."
-msgstr "Әкімші сіздің дыбысыңызды алып тастады: [entity]."
-
-msgid "An administrator removed your comment on [entity]."
-msgstr "Әкімші сіздің [entity]-ге қалдырған пікіріңізді алып тастады."
-
 msgid "Anonymous"
 msgstr "Аноним"
-

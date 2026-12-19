@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-18 15:00+0000\n"
+"POT-Creation-Date: 2026-12-19 14:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1210,6 +1210,12 @@ msgstr ""
 msgid "Admin Actions"
 msgstr ""
 
+msgid "Sound Hidden"
+msgstr ""
+
+msgid "Sound Approved"
+msgstr ""
+
 msgid "Filter by Status"
 msgstr ""
 
@@ -1237,10 +1243,34 @@ msgstr ""
 msgid "Patrol Moderation Panel"
 msgstr ""
 
-msgid "Patrol Panel"
+msgid "Patrol Workspace"
 msgstr ""
 
-msgid "3 Patrol votes hide a sound from search/feed or approve it from Sandbox. Moderators & Admins can permanently delete."
+msgid "Weighted consensus reaches"
+msgstr ""
+
+msgid "to hide or approve a sound. Accurate votes earn Trust Score."
+msgstr ""
+
+msgid "List"
+msgstr ""
+
+msgid "Focus"
+msgstr ""
+
+msgid "Trust Score"
+msgstr ""
+
+msgid "Vote Weight"
+msgstr ""
+
+msgid "Accuracy"
+msgstr ""
+
+msgid "Reviews Today / Total"
+msgstr ""
+
+msgid "Top Patrol Reviewers"
 msgstr ""
 
 msgid "Reports"
@@ -1250,6 +1280,57 @@ msgid "Sandbox"
 msgstr ""
 
 msgid "Hidden"
+msgstr ""
+
+msgid "Audit Log"
+msgstr ""
+
+msgid "Rules"
+msgstr ""
+
+msgid "AI Slop"
+msgstr ""
+
+msgid "Garbage"
+msgstr ""
+
+msgid "Not Soundpad"
+msgstr ""
+
+msgid "Duplicate"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Unvoted only"
+msgstr ""
+
+msgid "Sort: Urgent"
+msgstr ""
+
+msgid "Sort: Most reported"
+msgstr ""
+
+msgid "Sort: Newest"
+msgstr ""
+
+msgid "Play/Pause"
+msgstr ""
+
+msgid "Hide"
+msgstr ""
+
+msgid "Keep"
+msgstr ""
+
+msgid "Skip"
+msgstr ""
+
+msgid "Seek 5s"
+msgstr ""
+
+msgid "Loading queue..."
 msgstr ""
 
 msgid "Load more"
@@ -1359,9 +1440,6 @@ msgstr ""
 msgid "Sort: Trending"
 msgstr ""
 
-msgid "Sort: Newest"
-msgstr ""
-
 msgid "Sort: Most Viewed"
 msgstr ""
 
@@ -1409,6 +1487,9 @@ msgstr ""
 msgid "Check out the sounds and playlists uploaded by %(username)s on UwUpad."
 msgstr ""
 
+msgid "Click to view Trust Score details & history"
+msgstr ""
+
 msgid "User Trust Score"
 msgstr ""
 
@@ -1428,6 +1509,9 @@ msgid "Link your Discord account"
 msgstr ""
 
 msgid "Link"
+msgstr ""
+
+msgid "Patrol Panel"
 msgstr ""
 
 msgid "Edit profile"
@@ -1787,9 +1871,6 @@ msgstr ""
 msgid "Failed to post comment."
 msgstr ""
 
-msgid "Hide"
-msgstr ""
-
 #, python-format
 msgid "Hide %(count)s replies"
 msgstr ""
@@ -2018,9 +2099,6 @@ msgid "Sound Language"
 msgstr ""
 
 msgid "Music / SFX (No language)"
-msgstr ""
-
-msgid "Other"
 msgstr ""
 
 msgid "Select the language spoken IN the audio. If it's a song or a sound effect without clear speech, select 'Music / SFX'. Incorrect languages hurt your recommendations and may lead to moderation."
@@ -3244,9 +3322,6 @@ msgstr ""
 msgid "Previous Track"
 msgstr ""
 
-msgid "Play/Pause"
-msgstr ""
-
 msgid "Next Track"
 msgstr ""
 
@@ -3290,9 +3365,6 @@ msgid "Next track in"
 msgstr ""
 
 msgid "Get VIP · from 35★"
-msgstr ""
-
-msgid "Skip"
 msgstr ""
 
 msgid "Liked Songs"
@@ -4042,33 +4114,6 @@ msgid "{actor1}, {actor2} {others}"
 msgstr ""
 
 msgid "[actor] liked your sound [entity]."
-msgstr ""
-
-msgid "[actor] liked your comment on [entity]."
-msgstr ""
-
-msgid "[actor] mentioned you in a comment on [entity]."
-msgstr ""
-
-msgid "[actor] downloaded your sound [entity]."
-msgstr ""
-
-msgid "[actor] left a comment on your sound [entity]."
-msgstr ""
-
-msgid "[actor] replied to your comment on [entity]."
-msgstr ""
-
-msgid "Your sound [entity] has been successfully processed!"
-msgstr ""
-
-msgid "We couldn't process your sound [entity]. Please try uploading it again."
-msgstr ""
-
-msgid "An administrator removed your sound: [entity]."
-msgstr ""
-
-msgid "An administrator removed your comment on [entity]."
 msgstr ""
 
 msgid "Anonymous"
