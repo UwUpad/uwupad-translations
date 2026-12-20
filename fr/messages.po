@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-19 15:00+0000\n"
+"POT-Creation-Date: 2026-12-20 02:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: fr\n"
 "Language-Team: fr <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1040,6 +1040,12 @@ msgstr "Afficher les sons populaires des 24 dernières heures"
 msgid "Today"
 msgstr "Aujourd'hui"
 
+msgid "Failed to load sounds."
+msgstr "Échec du chargement des sons."
+
+msgid "Try again"
+msgstr ""
+
 msgid "Global"
 msgstr "Mondial"
 
@@ -1057,9 +1063,6 @@ msgstr "Filtre de langue : DÉSACTIVÉ"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Bascule le filtrage de la langue du contenu. Désactive-le si tu vois trop peu de sons."
-
-msgid "Failed to load sounds."
-msgstr "Échec du chargement des sons."
 
 msgid "Trending"
 msgstr "Tendances"
@@ -4119,4 +4122,3 @@ msgstr "[actor] a aimé votre son [entity]."
 
 msgid "Anonymous"
 msgstr "Anonyme"
-

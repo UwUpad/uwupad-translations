@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-19 15:00+0000\n"
+"POT-Creation-Date: 2026-12-20 02:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1044,6 +1044,12 @@ msgstr "Соңғы 24 сағаттағы танымал дыбыстарды к�
 msgid "Today"
 msgstr "Бүгін"
 
+msgid "Failed to load sounds."
+msgstr "Дыбыстарды жүктеу мүмкін болмады."
+
+msgid "Try again"
+msgstr "Қайта байқап көріңіз"
+
 msgid "Global"
 msgstr "Дүниежүзілік"
 
@@ -1061,9 +1067,6 @@ msgstr "Тіл фильтрі: өшірілген"
 
 msgid "Toggle content language filtering. Turn off if you see too few sounds."
 msgstr "Мазмұн тілін сүзгісін қосу/өшіру. Дыбыстар тым аз болса, оны өшіріңіз."
-
-msgid "Failed to load sounds."
-msgstr "Дыбыстарды жүктеу мүмкін болмады."
 
 msgid "Trending"
 msgstr "Трендтер"
@@ -4123,4 +4126,3 @@ msgstr "[actor] сіздің дыбысыңызды [entity]-ні ұнатты."
 
 msgid "Anonymous"
 msgstr "Аноним"
-
