@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: ru\n"
 "Language-Team: ru <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1157,6 +1157,15 @@ msgstr "Войти"
 msgid "OR"
 msgstr "ИЛИ"
 
+msgid "Account not found —"
+msgstr "Аккаунт не найден —"
+
+msgid "Create one"
+msgstr "Создать"
+
+msgid "or Continue with Discord below."
+msgstr "или войти через Discord ниже."
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "Регистрировался через Discord? Входи в один клик через Discord ниже."
 
@@ -1740,8 +1749,26 @@ msgstr "Условия использования"
 msgid "Already have an account?"
 msgstr "Уже есть аккаунт?"
 
+msgid "Please enter a valid email address."
+msgstr "Введите корректный email."
+
+msgid "Please enter a username."
+msgstr "Введите имя пользователя."
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "Имя пользователя должно содержать от 3 до 16 символов (буквы или цифры)."
+
+msgid "Password must be at least 8 characters long."
+msgstr "Пароль должен быть не менее 8 символов."
+
 msgid "Please enter your date of birth."
 msgstr "Введи дату рождения."
+
+msgid "Please enter a valid date of birth."
+msgstr "Введите корректную дату рождения."
+
+msgid "You must be at least 13 years old to register."
+msgstr "Для регистрации вам должно быть не менее 13 лет."
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "Подтверди свою честную дату рождения и прими наши Условия использования."
@@ -1772,6 +1799,15 @@ msgstr "Звук не найден"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "Звук с этим ID не найден. Пожалуйста, проверьте введенные данные."
+
+msgid "Popular sounds"
+msgstr "Популярные звуки"
+
+msgid "plays"
+msgstr "просмотры"
+
+msgid "downloads"
+msgstr "скачиваний"
 
 msgid "Download"
 msgstr "Скачать"
@@ -3377,9 +3413,6 @@ msgstr "Понравившиеся песни"
 msgid "tracks"
 msgstr "треков"
 
-msgid "plays"
-msgstr "просмотры"
-
 msgid "likes"
 msgstr "лайки"
 
@@ -4122,4 +4155,3 @@ msgstr "[actor] лайкнул ваш звук [entity]."
 
 msgid "Anonymous"
 msgstr "Аноним"
-

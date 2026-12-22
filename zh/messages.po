@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1157,6 +1157,15 @@ msgstr "登录"
 msgid "OR"
 msgstr "或"
 
+msgid "Account not found —"
+msgstr "未找到账号 —"
+
+msgid "Create one"
+msgstr "立即创建"
+
+msgid "or Continue with Discord below."
+msgstr "或通过下方 Discord 继续。"
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "通过 Discord 注册？点击下方 Discord 一键登录。"
 
@@ -1740,8 +1749,26 @@ msgstr "服务条款"
 msgid "Already have an account?"
 msgstr "已有账号？"
 
+msgid "Please enter a valid email address."
+msgstr "请输入有效的电子邮箱地址。"
+
+msgid "Please enter a username."
+msgstr "请输入用户名。"
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "用户名必须为 3–16 个字母或数字。"
+
+msgid "Password must be at least 8 characters long."
+msgstr "密码长度至少为 8 个字符。"
+
 msgid "Please enter your date of birth."
 msgstr "请输入您的出生日期。"
+
+msgid "Please enter a valid date of birth."
+msgstr "请输入有效的出生日期。"
+
+msgid "You must be at least 13 years old to register."
+msgstr "注册年龄必须满 13 周岁。"
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "请确认您的真实出生日期并接受我们的服务条款。"
@@ -1772,6 +1799,15 @@ msgstr "未找到声音"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "未找到该 ID 的声音。请检查输入的数据。"
+
+msgid "Popular sounds"
+msgstr "热门音效"
+
+msgid "plays"
+msgstr "播放量"
+
+msgid "downloads"
+msgstr "下载量"
 
 msgid "Download"
 msgstr "下载"
@@ -3377,9 +3413,6 @@ msgstr "喜欢的歌曲"
 msgid "tracks"
 msgstr "曲目"
 
-msgid "plays"
-msgstr "播放量"
-
 msgid "likes"
 msgstr "点赞"
 
@@ -4122,4 +4155,3 @@ msgstr "[actor] 点赞了你的声音 [entity]。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: be\n"
 "Language-Team: be <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: be\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1161,6 +1161,15 @@ msgstr "Увайсці"
 msgid "OR"
 msgstr "ЦІ"
 
+msgid "Account not found —"
+msgstr "Улічок не знойдзены —"
+
+msgid "Create one"
+msgstr "Стварыць новы"
+
+msgid "or Continue with Discord below."
+msgstr "або працягні праз Discord ніжэй."
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "Рэгістраваліся через Discord? Увайдзі адным клікам через Discord ніжэй."
 
@@ -1744,8 +1753,26 @@ msgstr "Условы выкарыстання"
 msgid "Already have an account?"
 msgstr "Ужо ёсць уліковы запіс?"
 
+msgid "Please enter a valid email address."
+msgstr "Калі ласка, увадзі правільны email."
+
+msgid "Please enter a username."
+msgstr "Увадзі імя карыстальніка."
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "Імя карыстальніка павінна складацца з 3–16 літар або лічбаў."
+
+msgid "Password must be at least 8 characters long."
+msgstr "Пароль павінен быць не менш за 8 сімвалаў."
+
 msgid "Please enter your date of birth."
 msgstr "Увесьце, унесіце дату нараджэння."
+
+msgid "Please enter a valid date of birth."
+msgstr "Калі ласка, увадзі правільную дату нараджэння."
+
+msgid "You must be at least 13 years old to register."
+msgstr "Для рэгістрацыі табе павінна быць мінімум 13 гадоў."
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "Увесьце, падтверджіце сябе ўжоўную дату нараджэння і прымяніце нашыя Условы выкарыстання."
@@ -1776,6 +1803,15 @@ msgstr "Гук не знойдзены"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "Гук з гэтым ID не знойдзены. Калі ласка, праверце ўведзеныя дадзеныя."
+
+msgid "Popular sounds"
+msgstr "Папулярныя гукі"
+
+msgid "plays"
+msgstr "Прагляды"
+
+msgid "downloads"
+msgstr "загрузкі"
 
 msgid "Download"
 msgstr "Спампаваць"
@@ -3381,9 +3417,6 @@ msgstr "Падабаўшыяся песні"
 msgid "tracks"
 msgstr "трэкі"
 
-msgid "plays"
-msgstr "Прагляды"
-
 msgid "likes"
 msgstr "Ляйкі"
 
@@ -4126,4 +4159,3 @@ msgstr "[actor] спадабаўся ваш гук [entity]."
 
 msgid "Anonymous"
 msgstr "Ананімны"
-

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1156,6 +1156,15 @@ msgstr ""
 msgid "OR"
 msgstr ""
 
+msgid "Account not found —"
+msgstr ""
+
+msgid "Create one"
+msgstr ""
+
+msgid "or Continue with Discord below."
+msgstr ""
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr ""
 
@@ -1739,7 +1748,25 @@ msgstr ""
 msgid "Already have an account?"
 msgstr ""
 
+msgid "Please enter a valid email address."
+msgstr ""
+
+msgid "Please enter a username."
+msgstr ""
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr ""
+
+msgid "Password must be at least 8 characters long."
+msgstr ""
+
 msgid "Please enter your date of birth."
+msgstr ""
+
+msgid "Please enter a valid date of birth."
+msgstr ""
+
+msgid "You must be at least 13 years old to register."
 msgstr ""
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
@@ -1770,6 +1797,15 @@ msgid "Sound not found"
 msgstr ""
 
 msgid "Sound with this ID not found. Please check the entered data."
+msgstr ""
+
+msgid "Popular sounds"
+msgstr ""
+
+msgid "plays"
+msgstr ""
+
+msgid "downloads"
 msgstr ""
 
 msgid "Download"
@@ -3374,9 +3410,6 @@ msgid "Liked Songs"
 msgstr ""
 
 msgid "tracks"
-msgstr ""
-
-msgid "plays"
 msgstr ""
 
 msgid "likes"

@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:40+0200\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: pl\n"
 "Language-Team: Polish <pl@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1164,6 +1164,15 @@ msgstr "Zaloguj się"
 msgid "OR"
 msgstr "LUB"
 
+msgid "Account not found —"
+msgstr "Nie znaleziono konta —"
+
+msgid "Create one"
+msgstr "Załóż konto"
+
+msgid "or Continue with Discord below."
+msgstr "lub kontynuuj przez Discord poniżej."
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "Zarejestrowałeś się przez Discord? Zaloguj się jednym kliknięciem Discorda poniżej."
 
@@ -1747,8 +1756,26 @@ msgstr "Regulamin"
 msgid "Already have an account?"
 msgstr "Masz już konto?"
 
+msgid "Please enter a valid email address."
+msgstr "Wprowadź poprawny adres e-mail."
+
+msgid "Please enter a username."
+msgstr "Wprowadź nazwę użytkownika."
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "Nazwa użytkownika musi mieć od 3 do 16 znaków (litery lub cyfry)."
+
+msgid "Password must be at least 8 characters long."
+msgstr "Hasło musi mieć co najmniej 8 znaków."
+
 msgid "Please enter your date of birth."
 msgstr "Proszę podać datę urodzenia."
+
+msgid "Please enter a valid date of birth."
+msgstr "Wprowadź poprawną datę urodzenia."
+
+msgid "You must be at least 13 years old to register."
+msgstr "Musisz mieć co najmniej 13 lat, aby się zarejestrować."
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "Potwierdź swoją prawdziwą datę urodzenia i zaakceptuj nasz Regulamin."
@@ -1779,6 +1806,15 @@ msgstr "Nie znaleziono dźwięku"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "Nie znaleziono dźwięku o tym ID. Sprawdź wprowadzone dane."
+
+msgid "Popular sounds"
+msgstr "Popularne dźwięki"
+
+msgid "plays"
+msgstr "Odtworzenia"
+
+msgid "downloads"
+msgstr "pobrań"
 
 msgid "Download"
 msgstr "Pobierz"
@@ -3384,9 +3420,6 @@ msgstr "Ulubione utwory"
 msgid "tracks"
 msgstr "utwory"
 
-msgid "plays"
-msgstr "Odtworzenia"
-
 msgid "likes"
 msgstr "polubień"
 
@@ -4129,4 +4162,3 @@ msgstr "[actor] polubił(a) Twój dźwięk [entity]."
 
 msgid "Anonymous"
 msgstr "Anonimowy"
-

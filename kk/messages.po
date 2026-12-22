@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1161,6 +1161,15 @@ msgstr "Кіру"
 msgid "OR"
 msgstr "НЕМЕСЕ"
 
+msgid "Account not found —"
+msgstr "Аккаунт табылмады —"
+
+msgid "Create one"
+msgstr "Жаңасын жасау"
+
+msgid "or Continue with Discord below."
+msgstr "немесе төмендегі Discord арқылы жалғастыру."
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "Discord арқылы толықталды? Төмен Discord арқылы бір қалапта кіріңіз."
 
@@ -1744,8 +1753,26 @@ msgstr "Пайдалану шарттары"
 msgid "Already have an account?"
 msgstr "Аккаунтыңыз бар ма?"
 
+msgid "Please enter a valid email address."
+msgstr "Өтініш, дұрыс электронды пошта енгізіңіз."
+
+msgid "Please enter a username."
+msgstr "Өтініш, пайдаланушы атын енгізіңіз."
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "Пайдаланушы аты 3–16 әріп немесе сан болуы керек."
+
+msgid "Password must be at least 8 characters long."
+msgstr "Құпия сөз кемінде 8 таңбадан тұруы керек."
+
 msgid "Please enter your date of birth."
 msgstr "Туған күніңізді енгізіңіз."
+
+msgid "Please enter a valid date of birth."
+msgstr "Өтініш, туған күніңізді дұрыс енгізіңіз."
+
+msgid "You must be at least 13 years old to register."
+msgstr "Тіркелу үшін жасыңыз кемінде 13-те болуы керек."
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "Туған күніңізді растап, Пайдалану шарттарын қабылдаңыз."
@@ -1776,6 +1803,15 @@ msgstr "Дыбыс табылмады"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "Бұл ID бар дыбыс табылмады. Енгізілген деректерді тексеріңіз."
+
+msgid "Popular sounds"
+msgstr "Танымал дыбыстар"
+
+msgid "plays"
+msgstr "Ойналулар"
+
+msgid "downloads"
+msgstr "жүктемелер"
 
 msgid "Download"
 msgstr "Жүктеу"
@@ -3381,9 +3417,6 @@ msgstr "Ұнатылған әндер"
 msgid "tracks"
 msgstr "тректер"
 
-msgid "plays"
-msgstr "Ойналулар"
-
 msgid "likes"
 msgstr "Күнімдер"
 
@@ -4126,4 +4159,3 @@ msgstr "[actor] сіздің дыбысыңызды [entity]-ні ұнатты."
 
 msgid "Anonymous"
 msgstr "Аноним"
-

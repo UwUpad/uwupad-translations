@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1164,6 +1164,15 @@ msgstr "ログイン"
 msgid "OR"
 msgstr "または"
 
+msgid "Account not found —"
+msgstr "アカウントが見つかりません —"
+
+msgid "Create one"
+msgstr "作成する"
+
+msgid "or Continue with Discord below."
+msgstr "または、以下のDiscordで続行してください。"
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "Discordで登録済みですか？下のDiscordボタンからワンクリックでログイン。"
 
@@ -1747,8 +1756,26 @@ msgstr "利用規約"
 msgid "Already have an account?"
 msgstr "すでにアカウントをお持ちですか？"
 
+msgid "Please enter a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+msgid "Please enter a username."
+msgstr "ユーザー名を入力してください。"
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "ユーザー名は3〜16文字の英数字で入力してください。"
+
+msgid "Password must be at least 8 characters long."
+msgstr "パスワードは8文字以上で入力してください。"
+
 msgid "Please enter your date of birth."
 msgstr "生年月日を入力してください。"
+
+msgid "Please enter a valid date of birth."
+msgstr "有効な生年月日を入力してください。"
+
+msgid "You must be at least 13 years old to register."
+msgstr "登録には13歳以上である必要があります。"
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "正確な生年月日を入力し、利用規約に同意してください。"
@@ -1779,6 +1806,15 @@ msgstr "サウンドが見つかりません"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "このIDのサウンドが見つかりません。入力データを確認してください。"
+
+msgid "Popular sounds"
+msgstr "人気のサウンド"
+
+msgid "plays"
+msgstr "再生回数"
+
+msgid "downloads"
+msgstr "ダウンロード数"
 
 msgid "Download"
 msgstr "ダウンロード"
@@ -3384,9 +3420,6 @@ msgstr "お気に入りの曲"
 msgid "tracks"
 msgstr "トラック"
 
-msgid "plays"
-msgstr "再生回数"
-
 msgid "likes"
 msgstr "いいね"
 
@@ -4129,4 +4162,3 @@ msgstr "[actor] があなたのサウンド [entity] をいいねしたぞ。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

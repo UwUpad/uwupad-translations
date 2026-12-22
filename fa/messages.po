@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1164,6 +1164,15 @@ msgstr "ورود"
 msgid "OR"
 msgstr "یا"
 
+msgid "Account not found —"
+msgstr "حساب کاربری یافت نشد —"
+
+msgid "Create one"
+msgstr "ایجاد حساب"
+
+msgid "or Continue with Discord below."
+msgstr "یا از طریق Discord در ادامه ادامه دهید."
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "از طریق دیسکورد ثبت‌نام کرده‌ید؟ با یک کلیک از طریق دیسکورد در پایین وارد شوید."
 
@@ -1747,8 +1756,26 @@ msgstr "شرایط استفاده"
 msgid "Already have an account?"
 msgstr "قبلاً حساب کاربری داشته‌اید؟"
 
+msgid "Please enter a valid email address."
+msgstr "لطفاً یک ایمیل معتبر وارد کنید."
+
+msgid "Please enter a username."
+msgstr "لطفاً یک نام کاربری وارد کنید."
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "نام کاربری باید بین ۳ تا ۱۶ حرف یا عدد باشد."
+
+msgid "Password must be at least 8 characters long."
+msgstr "رمز عبور باید حداقل ۸ کاراکتر باشد."
+
 msgid "Please enter your date of birth."
 msgstr "لطفاً تاریخ تولد خود را وارد کنید."
+
+msgid "Please enter a valid date of birth."
+msgstr "لطفاً تاریخ تولد معتبری وارد کنید."
+
+msgid "You must be at least 13 years old to register."
+msgstr "برای ثبت‌نام باید حداقل ۱۳ سال داشته باشید."
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "لطفاً صحت تاریخ تولد خود را تأیید و شرایط استفاده ما را بپذیرید."
@@ -1779,6 +1806,15 @@ msgstr "صدا یافت نشد"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "صدا با این شناسه یافت نشد. لطفاً داده‌های وارد شده را بررسی کنید."
+
+msgid "Popular sounds"
+msgstr "صداهای محبوب"
+
+msgid "plays"
+msgstr "پخش‌ها"
+
+msgid "downloads"
+msgstr "دانلودها"
 
 msgid "Download"
 msgstr "دانلود"
@@ -3384,9 +3420,6 @@ msgstr "آهنگ‌های لایک‌شده"
 msgid "tracks"
 msgstr "قطعات"
 
-msgid "plays"
-msgstr "پخش‌ها"
-
 msgid "likes"
 msgstr "لایک‌ها"
 
@@ -4129,4 +4162,3 @@ msgstr "[actor] صدای شما در [entity] را پسندید."
 
 msgid "Anonymous"
 msgstr "ناشناس"
-

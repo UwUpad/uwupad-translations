@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-20 04:00+0000\n"
+"POT-Creation-Date: 2026-12-22 01:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: pt\n"
 "Language-Team: pt <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -1157,6 +1157,15 @@ msgstr "Entrar"
 msgid "OR"
 msgstr "OU"
 
+msgid "Account not found —"
+msgstr "Conta não encontrada —"
+
+msgid "Create one"
+msgstr "Criar uma"
+
+msgid "or Continue with Discord below."
+msgstr "ou continuar com o Discord abaixo."
+
 msgid "Registered via Discord? Sign in with one click using Discord below."
 msgstr "Registrado via Discord? Entre com um clique usando o Discord abaixo."
 
@@ -1740,8 +1749,26 @@ msgstr "Termos de Uso"
 msgid "Already have an account?"
 msgstr "Já tem uma conta?"
 
+msgid "Please enter a valid email address."
+msgstr "Por favor, insira um e-mail válido."
+
+msgid "Please enter a username."
+msgstr "Por favor, insira um nome de usuário."
+
+msgid "Username must be 3–16 letters or numbers."
+msgstr "O nome de usuário deve ter de 3 a 16 letras ou números."
+
+msgid "Password must be at least 8 characters long."
+msgstr "A senha deve ter pelo menos 8 caracteres."
+
 msgid "Please enter your date of birth."
 msgstr "Por favor, insira sua data de nascimento."
+
+msgid "Please enter a valid date of birth."
+msgstr "Por favor, insira uma data de nascimento válida."
+
+msgid "You must be at least 13 years old to register."
+msgstr "Você deve ter pelo menos 13 anos para se registrar."
 
 msgid "Please confirm your honest date of birth and accept our Terms of Use."
 msgstr "Por favor, confirme sua data de nascimento real e aceite nossos Termos de Uso."
@@ -1772,6 +1799,15 @@ msgstr "Som não encontrado"
 
 msgid "Sound with this ID not found. Please check the entered data."
 msgstr "Som com este ID não encontrado. Por favor, verifique os dados inseridos."
+
+msgid "Popular sounds"
+msgstr "Sons populares"
+
+msgid "plays"
+msgstr "Reproduções"
+
+msgid "downloads"
+msgstr "downloads"
 
 msgid "Download"
 msgstr "Baixar"
@@ -3377,9 +3413,6 @@ msgstr "Músicas Curtidas"
 msgid "tracks"
 msgstr "faixas"
 
-msgid "plays"
-msgstr "Reproduções"
-
 msgid "likes"
 msgstr "curtidas"
 
@@ -4122,4 +4155,3 @@ msgstr "[actor] curtiu seu som [entity]."
 
 msgid "Anonymous"
 msgstr "Anônimo"
-
