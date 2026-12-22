@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 02:00+0000\n"
+"POT-Creation-Date: 2026-12-22 16:00+0000\n"
 "PO-Revision-Date: 2025-04-15 10:25+0200\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: it\n"
 "Language-Team: Italian <it@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2040,8 +2040,8 @@ msgstr "Usa audio ritagliato"
 msgid "Слишком длинный аудиофайл"
 msgstr "File audio troppo lungo"
 
-msgid "Этот файл длится больше 40 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
-msgstr "Questo file dura più di 40 secondi. Se stai cercando di caricare una canzone completa, un remix o un mix musicale, usa l'apposito caricatore musicale dedicato per una migliore promozione."
+msgid "Этот файл длится больше 60 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
+msgstr "Questo file dura più di 60 secondi. Se stai cercando di caricare una canzone completa, un remix o un mix musicale, usa l'uploader musicale dedicato per una migliore promozione."
 
 msgid "Перейти к Музыке"
 msgstr "Vai alla musica"
@@ -3719,6 +3719,9 @@ msgstr "Limite giornaliero raggiunto (2/2 importazioni gratuite). Aggiorna a VIP
 msgid "Failed to communicate with the media processing service."
 msgstr "Impossibile comunicare con il servizio di elaborazione multimediale."
 
+msgid "Sounds cannot be longer than 60 seconds. Use /music/upload for full tracks."
+msgstr "I suoni non possono superare i 60 secondi. Usa /music/upload per i brani completi."
+
 msgid "Authentication required"
 msgstr "Autenticazione richiesta"
 
@@ -4162,4 +4165,3 @@ msgstr "[actor] ha messo un like al tuo suono [entity]."
 
 msgid "Anonymous"
 msgstr "Anonimo"
-

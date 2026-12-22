@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 02:00+0000\n"
+"POT-Creation-Date: 2026-12-22 16:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2032,7 +2032,7 @@ msgstr ""
 msgid "Слишком длинный аудиофайл"
 msgstr ""
 
-msgid "Этот файл длится больше 40 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
+msgid "Этот файл длится больше 60 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
 msgstr ""
 
 msgid "Перейти к Музыке"
@@ -3709,6 +3709,9 @@ msgid "Daily limit reached (2/2 free imports). Upgrade to VIP for unlimited TikT
 msgstr ""
 
 msgid "Failed to communicate with the media processing service."
+msgstr ""
+
+msgid "Sounds cannot be longer than 60 seconds. Use /music/upload for full tracks."
 msgstr ""
 
 msgid "Authentication required"

@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 02:00+0000\n"
+"POT-Creation-Date: 2026-12-22 16:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2040,8 +2040,8 @@ msgstr "トリミング済みオーディオを使用"
 msgid "Слишком длинный аудиофайл"
 msgstr "長すぎるオーディオファイル"
 
-msgid "Этот файл длится больше 40 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
-msgstr "このファイルは40秒を超えています。本格的な曲・リミックス・音楽ミックスをアップロードしようとしている場合は、より良い宣伝のための専用の音楽アップローダーを使用してください。"
+msgid "Этот файл длится больше 60 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
+msgstr "このファイルは60秒を超えています。フル楽曲、リミックス、またはミュージックミックスをアップロードする場合は、より効果的なプロモーションのために専用のミュージックアップローダーを使用してください。"
 
 msgid "Перейти к Музыке"
 msgstr "音楽へ移動"
@@ -3719,6 +3719,9 @@ msgstr "1日の上限に達しました (無料インポート 2/2)。VIPにア�
 msgid "Failed to communicate with the media processing service."
 msgstr "メディア処理サービスと通信できなかったよ。"
 
+msgid "Sounds cannot be longer than 60 seconds. Use /music/upload for full tracks."
+msgstr "音声は60秒以内にしてください。フル楽曲は /music/upload を使用してください。"
+
 msgid "Authentication required"
 msgstr "認証が必要だよ。"
 
@@ -4162,4 +4165,3 @@ msgstr "[actor] があなたのサウンド [entity] をいいねしたぞ。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

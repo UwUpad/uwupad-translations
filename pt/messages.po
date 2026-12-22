@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 02:00+0000\n"
+"POT-Creation-Date: 2026-12-22 16:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: pt\n"
 "Language-Team: pt <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2033,8 +2033,8 @@ msgstr "Usar Áudio Cortado"
 msgid "Слишком длинный аудиофайл"
 msgstr "Arquivo de áudio muito longo"
 
-msgid "Этот файл длится больше 40 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
-msgstr "Este arquivo dura mais de 40 segundos. Se estiver tentando enviar uma música completa, remix ou mix — por favor utilize o carregador de música especial para melhor promoção."
+msgid "Этот файл длится больше 60 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
+msgstr "Este arquivo tem mais de 60 segundos. Se você estiver tentando enviar uma música completa, remix ou mixagem — por favor, use o carregador de música especial para uma melhor divulgação."
 
 msgid "Перейти к Музыке"
 msgstr "Ir para Música"
@@ -3712,6 +3712,9 @@ msgstr "Limite diário atingido (2/2 importações gratuitas). Assine o VIP para
 msgid "Failed to communicate with the media processing service."
 msgstr "Falha ao comunicar com o serviço de processamento de mídia."
 
+msgid "Sounds cannot be longer than 60 seconds. Use /music/upload for full tracks."
+msgstr "Sons não podem ter mais de 60 segundos. Use /music/upload para faixas completas."
+
 msgid "Authentication required"
 msgstr "Autenticação obrigatória"
 
@@ -4155,4 +4158,3 @@ msgstr "[actor] curtiu seu som [entity]."
 
 msgid "Anonymous"
 msgstr "Anônimo"
-

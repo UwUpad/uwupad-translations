@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 02:00+0000\n"
+"POT-Creation-Date: 2026-12-22 16:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: kk\n"
 "Language-Team: kk <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: kk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2037,8 +2037,8 @@ msgstr "Кесілген аудионы пайдалану"
 msgid "Слишком длинный аудиофайл"
 msgstr "Аудиофайл тым ұзақ"
 
-msgid "Этот файл длится больше 40 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
-msgstr "Бұл файл 40 секундтан ұзақ уақыт алады. Егер сіз толық әнді, ремиксті немесе музыкалық миксті жүктеп жатсаңыз — жақсырақ танымал ету үшін арнайы музыка жүктегішін пайдаланыңыз."
+msgid "Этот файл длится больше 60 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
+msgstr "Бұл файл 60 секундтан ұзақ. Егер сіз толық ән, ремикс немесе музыкалық микс жүктегіңіз келсе — жақсырақ нәтиже алу үшін арнайы музыка жүктеу құралын пайдаланыңыз."
 
 msgid "Перейти к Музыке"
 msgstr "Музыкаға өту"
@@ -3716,6 +3716,9 @@ msgstr "Күндік шекке жетті (2/2 тегін импорт). Шек
 msgid "Failed to communicate with the media processing service."
 msgstr "Медиа өңдеу қызметімен байланыс орнату мүмкін болмады."
 
+msgid "Sounds cannot be longer than 60 seconds. Use /music/upload for full tracks."
+msgstr "Дыбыстар 60 секундтан ұзақ болмауы керек. Толық тректер үшін /music/upload командасын қолданыңыз."
+
 msgid "Authentication required"
 msgstr "Аутентификация қажет"
 
@@ -4159,4 +4162,3 @@ msgstr "[actor] сіздің дыбысыңызды [entity]-ні ұнатты."
 
 msgid "Anonymous"
 msgstr "Аноним"
-

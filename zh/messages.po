@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 02:00+0000\n"
+"POT-Creation-Date: 2026-12-22 16:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2033,8 +2033,8 @@ msgstr "使用修剪后的音频"
 msgid "Слишком длинный аудиофайл"
 msgstr "音频文件太长了"
 
-msgid "Этот файл длится больше 40 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
-msgstr "该文件时长超过40秒。若要上传完整歌曲、混音或音乐混合，请使用专门的音乐上传器以获得更好的推广效果。"
+msgid "Этот файл длится больше 60 секунд. Если вы пытаетесь загрузить полноценную песню, ремикс или музыкальный микс — пожалуйста, используйте специальный загрузчик музыки для лучшего продвижения."
+msgstr "该文件时长超过 60 秒。如果您尝试上传完整的歌曲、混音或音乐集，请使用专门的音乐上传器以获得更好的推广效果。"
 
 msgid "Перейти к Музыке"
 msgstr "前往音乐"
@@ -3712,6 +3712,9 @@ msgstr "每日限额已达（2/2 免费导入）。升级 VIP 即可无限 TikTo
 msgid "Failed to communicate with the media processing service."
 msgstr "无法与媒体处理服务通信。"
 
+msgid "Sounds cannot be longer than 60 seconds. Use /music/upload for full tracks."
+msgstr "音频时长不能超过 60 秒。请使用 /music/upload 上传完整曲目。"
+
 msgid "Authentication required"
 msgstr "需要认证"
 
@@ -4155,4 +4158,3 @@ msgstr "[actor] 点赞了你的声音 [entity]。"
 
 msgid "Anonymous"
 msgstr "匿名"
-
