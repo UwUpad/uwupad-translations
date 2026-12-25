@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: zh\n"
 "Language-Team: zh <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2396,6 +2396,15 @@ msgstr "成功解封用户。"
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Download full Soundpad .ZIP packs in 1 click, get instant downloads with zero wait, unlimited FX exports, and 100% ad-free browsing."
+msgstr "1 点击下载完整的 Soundpad .ZIP 包，即时下载且零等待，无限 FX 导出，100% 无广告浏览。"
+
+msgid "UwUpad VIP — 1-Click .ZIP Packs & Instant Downloads"
+msgstr "UwUpad VIP — 1 点击 .ZIP 包 & 即时下载"
+
+msgid "Instant downloads, 1-click .ZIP packs for Soundpad, unlimited FX & TikTok imports, 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "即时下载，适用于 Soundpad 的 1 点击 .ZIP 包，无限 FX & TikTok 导入，100% 无广告。通过 Telegram Stars 或 CryptoBot 支付。"
+
 msgid "Back to main"
 msgstr "返回主页"
 
@@ -2405,11 +2414,11 @@ msgstr "欢迎，VIP Dominator！"
 msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
 msgstr "您的精英状态已激活。一键获取 .ZIP 包，零延迟、零广告。"
 
-msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
-msgstr "一键 .ZIP 包，专为 Soundpad 设计"
+msgid "1-Click .ZIP Packs for Soundpad"
+msgstr "适用于 Soundpad 的 1 点击 .ZIP 包"
 
-msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
-msgstr "将整个声音页面打包为一个 .ZIP 压缩包，即时下载，零延迟，无限 FX 导出且零广告。"
+msgid "Download entire sound pages as one .ZIP, zero delays, unlimited FX & 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "下载所有音效页面作为一个 .ZIP，零延迟，无限 FX & 100% 无广告。通过 Telegram Stars 或 CryptoBot 支付。"
 
 msgid "1-Click .ZIP Packs"
 msgstr "一键 .ZIP 包"
@@ -2444,17 +2453,8 @@ msgstr "升级终身版"
 msgid "You unlocked lifetime dominance."
 msgstr "您已解锁终身统治权。"
 
-msgid "INSTANT • NO SIGNUP"
-msgstr "即时 • 无需注册"
-
-msgid "Pay in 1 click from PC (QR) or mobile via"
-msgstr "从电脑（二维码）或手机一键支付，通过"
-
-msgid "or"
-msgstr "或"
-
-msgid "POPULAR"
-msgstr "热门"
+msgid "7 DAYS"
+msgstr "7 天"
 
 msgid "Weekly"
 msgstr "每周"
@@ -2468,8 +2468,8 @@ msgstr "7 天 • 约 10.7★/天"
 msgid "Get 7 Days"
 msgstr "获取 7 天"
 
-msgid "30 DAYS"
-msgstr "30天"
+msgid "POPULAR • BEST VALUE"
+msgstr "热门 • 最佳价值"
 
 msgid "Monthly"
 msgstr "按月订阅"
@@ -2537,11 +2537,11 @@ msgstr "一键下载完整 .ZIP 包"
 msgid "Instant Sound Downloads"
 msgstr "即时下载音频"
 
-msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
-msgstr "游客每日 3 次、登录用户每日 6 次后零倒计时延迟"
+msgid "Zero countdown delay after 4/day guests or 7/day signed-in"
+msgstr "4/天游客或 7/天已登录用户后，零倒计时延迟"
 
-msgid "Delay after 3–6/day"
-msgstr "每日 3-6 次后延迟"
+msgid "Delay after 4–7/day"
+msgstr "4–7/天后的延迟"
 
 msgid "Instant & Unlimited"
 msgstr "即时且无限制"
@@ -2611,6 +2611,9 @@ msgstr "延长 VIP 访问"
 
 msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
 msgstr "Telegram Stars ★ 或 CryptoBot (USDT, TON, BTC)"
+
+msgid "Get a shareable UWU-... promo code right after payment"
+msgstr "支付后立即获得可分享的 UWU-... 推广代码"
 
 msgid "Activation failed."
 msgstr "激活失败。"
@@ -2974,6 +2977,9 @@ msgstr "点击浏览器右上角的扩展图标（拼图形状）。"
 
 msgid "Find in the list"
 msgstr "在列表中找到"
+
+msgid "or"
+msgstr "或"
 
 msgid "Click on the extension and press"
 msgstr "点击该扩展并按下"
@@ -3697,6 +3703,9 @@ msgstr "1 点击激活VIP"
 msgid "Confirming payment & generating your VIP code..."
 msgstr "正在确认支付 & 生成您的 VIP 代码..."
 
+msgid "Open VIP Status"
+msgstr "打开 VIP 状态"
+
 msgid "Copied!"
 msgstr "已复制!"
 
@@ -4158,4 +4167,3 @@ msgstr "[actor] 点赞了你的声音 [entity]。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
 "PO-Revision-Date: 2025-04-15 13:00+0330\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: fa\n"
 "Language-Team: Persian <fa@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2403,6 +2403,15 @@ msgstr "کاربر با موفقیت از حالت مسدود خارج شد."
 msgid "UwUpad VIP"
 msgstr "VIP UwUpad"
 
+msgid "Download full Soundpad .ZIP packs in 1 click, get instant downloads with zero wait, unlimited FX exports, and 100% ad-free browsing."
+msgstr "دانلود تمام بسته‌های .ZIP برای Soundpad با یک کلیک، دانلود‌های فوری بدون تأخیر، صداداده‌سازی نامحدود FX و مرور 100% بدون تبلیغ."
+
+msgid "UwUpad VIP — 1-Click .ZIP Packs & Instant Downloads"
+msgstr "UwUpad VIP — بسته‌های .ZIP با یک کلیک و دانلود‌های فوری"
+
+msgid "Instant downloads, 1-click .ZIP packs for Soundpad, unlimited FX & TikTok imports, 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "دانلود‌های فوری، بسته‌های .ZIP با یک کلیک برای Soundpad، واردات نامحدود FX و TikTok، 100% بدون تبلیغ. با استفاده از Telegram Stars یا CryptoBot پرداخت کنید."
+
 msgid "Back to main"
 msgstr "بازگشت به صفحه اصلی"
 
@@ -2412,11 +2421,11 @@ msgstr "خوش آمدید، VIP Dominator!"
 msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
 msgstr "وضعیت ویژه شما فعال است. بسته‌های .ZIP را با یک کلیک، بدون تأخیر و بدون تبلیغات دریافت کنید."
 
-msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
-msgstr "بسته‌های .ZIP تک‌کلیکی برای ساوندپد"
+msgid "1-Click .ZIP Packs for Soundpad"
+msgstr "بسته‌های .ZIP با یک کلیک برای Soundpad"
 
-msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
-msgstr "تمام صفحات صدا را به صورت یک آرشیو .ZIP دریافت کنید، بلافاصله و بدون تأخیر دانلود کنید، خروجی‌های FX نامحدود و بدون تبلیغات داشته باشید."
+msgid "Download entire sound pages as one .ZIP, zero delays, unlimited FX & 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "دانلود تمام صفحات صوتی به صورت یک .ZIP، بدون تأخیر، FX نامحدود و 100% بدون تبلیغ. با استفاده از Telegram Stars یا CryptoBot پرداخت کنید."
 
 msgid "1-Click .ZIP Packs"
 msgstr "بسته‌های .ZIP تک‌کلیکی"
@@ -2451,17 +2460,8 @@ msgstr "ارتقا به مادام‌العمر"
 msgid "You unlocked lifetime dominance."
 msgstr "شما تسلط همیشگی را باز کردید."
 
-msgid "INSTANT • NO SIGNUP"
-msgstr "فوری • بدون ثبت‌نام"
-
-msgid "Pay in 1 click from PC (QR) or mobile via"
-msgstr "پرداخت با یک کلیک از کامپیوتر (QR) یا موبایل از طریق"
-
-msgid "or"
-msgstr "یا"
-
-msgid "POPULAR"
-msgstr "محبوب"
+msgid "7 DAYS"
+msgstr "۷ روز"
 
 msgid "Weekly"
 msgstr "هفتگی"
@@ -2475,8 +2475,8 @@ msgstr "۷ روز • ~۱۰.۷★ در روز"
 msgid "Get 7 Days"
 msgstr "۷ روز تهیه کنید"
 
-msgid "30 DAYS"
-msgstr "۳۰ روز"
+msgid "POPULAR • BEST VALUE"
+msgstr "محبوب • بهترین ارزش"
 
 msgid "Monthly"
 msgstr "ماهانه"
@@ -2544,11 +2544,11 @@ msgstr "دانلود کل پکیج .ZIP با یک کلیک"
 msgid "Instant Sound Downloads"
 msgstr "دانلود فوری صداها"
 
-msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
-msgstr "بدون انتظار پس از ۳ دانلود روزانه برای مهمان‌ها یا ۶ دانلود برای کاربران ثبت‌نام شده"
+msgid "Zero countdown delay after 4/day guests or 7/day signed-in"
+msgstr "بدون تأخیر شمارش معکوس پس از ۴/نفر مهمان یا ۷/نفر کاربر وارد شده"
 
-msgid "Delay after 3–6/day"
-msgstr "انتظار پس از ۳ تا ۶ دانلود در روز"
+msgid "Delay after 4–7/day"
+msgstr "تأخیر پس از ۴–۷ در روز"
 
 msgid "Instant & Unlimited"
 msgstr "فوری و نامحدود"
@@ -2618,6 +2618,9 @@ msgstr "تمدید دسترسی VIP"
 
 msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
 msgstr "Telegram Stars ★ یا CryptoBot (USDT, TON, BTC)"
+
+msgid "Get a shareable UWU-... promo code right after payment"
+msgstr "کد تبلیغاتی قابل اشتراک (UWU-...) را بلافاصله پس از پرداخت دریافت کنید"
 
 msgid "Activation failed."
 msgstr "فعال‌سازی ناموفق بود."
@@ -2981,6 +2984,9 @@ msgstr "در گوشه بالای سمت راست مرورگر، روی آیکو�
 
 msgid "Find in the list"
 msgstr "در فهرست پیدا کن"
+
+msgid "or"
+msgstr "یا"
 
 msgid "Click on the extension and press"
 msgstr "روی افزونه کلیک کن و گزینه را فشار بده"
@@ -3704,6 +3710,9 @@ msgstr "فعال‌سازی VIP با ۱ کلیک"
 msgid "Confirming payment & generating your VIP code..."
 msgstr "در حال تایید پرداخت و ساخت کد VIP شما..."
 
+msgid "Open VIP Status"
+msgstr "باز کردن وضعیت VIP"
+
 msgid "Copied!"
 msgstr "کپی شد!"
 
@@ -4165,4 +4174,3 @@ msgstr "[actor] صدای شما در [entity] را پسندید."
 
 msgid "Anonymous"
 msgstr "ناشناس"
-

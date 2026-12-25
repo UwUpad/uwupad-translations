@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
 "PO-Revision-Date: 2025-04-15 17:15+0900\n"
 "Last-Translator: AI Assistant <>\n"
-"Language: ja\n"
 "Language-Team: Japanese <ja@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2403,6 +2403,15 @@ msgstr "ユーザーのBANを解除しました。"
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP会員"
 
+msgid "Download full Soundpad .ZIP packs in 1 click, get instant downloads with zero wait, unlimited FX exports, and 100% ad-free browsing."
+msgstr "Soundpad の .ZIP パックを1クリックで全ダウンロード、待ち時間ゼロで即ダウンロード、FX エクスポート無制限、100% 広告なしで閲覧。"
+
+msgid "UwUpad VIP — 1-Click .ZIP Packs & Instant Downloads"
+msgstr "UwUpad VIP — 1クリック .ZIP パック & 即ダウンロード"
+
+msgid "Instant downloads, 1-click .ZIP packs for Soundpad, unlimited FX & TikTok imports, 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "即ダウンロード、Soundpad の .ZIP パックを1クリックで、FX & TikTok のインポート無制限、100% 広告なし。Telegram Stars または CryptoBot で支払う。"
+
 msgid "Back to main"
 msgstr "メインに戻る"
 
@@ -2412,11 +2421,11 @@ msgstr "ようこそ、VIP Dominator！"
 msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
 msgstr "エリートステータスが有効です。遅延なし・広告なしで、1クリックで .ZIP パックを入手しましょう。"
 
-msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
-msgstr "サウンドパッド用 1クリック .ZIP パック"
+msgid "1-Click .ZIP Packs for Soundpad"
+msgstr "Soundpad の .ZIP パックを1クリックで"
 
-msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
-msgstr "サウンドページ全体を1つの .ZIP アーカイブとして取得。遅延なしの即時ダウンロード、無制限の FX エクスポート、広告なしを実現。"
+msgid "Download entire sound pages as one .ZIP, zero delays, unlimited FX & 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "すべてのサウンドページを1つの .ZIP にまとめてダウンロード、待ち時間ゼロ、FX 無制限 & 100% 広告なし。Telegram Stars または CryptoBot で支払う。"
 
 msgid "1-Click .ZIP Packs"
 msgstr "1クリック .ZIP パック"
@@ -2451,17 +2460,8 @@ msgstr "ライフタイムにアップグレード"
 msgid "You unlocked lifetime dominance."
 msgstr "ライフタイム・ドミネーションをアンロックしました。"
 
-msgid "INSTANT • NO SIGNUP"
-msgstr "即時 • 登録不要"
-
-msgid "Pay in 1 click from PC (QR) or mobile via"
-msgstr "PC (QR) またはモバイルから 1クリックで支払い"
-
-msgid "or"
-msgstr "または"
-
-msgid "POPULAR"
-msgstr "人気"
+msgid "7 DAYS"
+msgstr "7日"
 
 msgid "Weekly"
 msgstr "ウィークリー"
@@ -2475,8 +2475,8 @@ msgstr "7日間 • 約 10.7★/日"
 msgid "Get 7 Days"
 msgstr "7日間プランを入手"
 
-msgid "30 DAYS"
-msgstr "30日間"
+msgid "POPULAR • BEST VALUE"
+msgstr "人気 • 最高バリュー"
 
 msgid "Monthly"
 msgstr "月額"
@@ -2544,11 +2544,11 @@ msgstr "1クリックで全パックを.ZIPで保存"
 msgid "Instant Sound Downloads"
 msgstr "サウンドの即時ダウンロード"
 
-msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
-msgstr "ゲストは1日3回、ログインユーザーは1日6回まで待ち時間なし"
+msgid "Zero countdown delay after 4/day guests or 7/day signed-in"
+msgstr "4/day のゲストまたは7/day のサインイン済み後、カウントダウン遅延なし"
 
-msgid "Delay after 3–6/day"
-msgstr "1日3〜6回後に待ち時間あり"
+msgid "Delay after 4–7/day"
+msgstr "4–7/day 後、遅延あり"
 
 msgid "Instant & Unlimited"
 msgstr "即時＆無制限"
@@ -2618,6 +2618,9 @@ msgstr "VIPアクセスを延長"
 
 msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
 msgstr "Telegram Stars ★ または CryptoBot (USDT, TON, BTC)"
+
+msgid "Get a shareable UWU-... promo code right after payment"
+msgstr "支払いのすぐ後に共有可能な UWU-... プロモコードを取得"
 
 msgid "Activation failed."
 msgstr "アクティベーションに失敗しました。"
@@ -2981,6 +2984,9 @@ msgstr "ブラウザの右上隅にある拡張機能アイコン（パズルの
 
 msgid "Find in the list"
 msgstr "リストの中から探す"
+
+msgid "or"
+msgstr "または"
 
 msgid "Click on the extension and press"
 msgstr "拡張機能をクリックして、次に押します"
@@ -3704,6 +3710,9 @@ msgstr "1クリックでVIPを有効化"
 msgid "Confirming payment & generating your VIP code..."
 msgstr "支払いを確定し、VIPコードを生成中..."
 
+msgid "Open VIP Status"
+msgstr "VIP ステータスを開く"
+
 msgid "Copied!"
 msgstr "コピーしました！"
 
@@ -4165,4 +4174,3 @@ msgstr "[actor] があなたのサウンド [entity] をいいねしたぞ。"
 
 msgid "Anonymous"
 msgstr "匿名"
-

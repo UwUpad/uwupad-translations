@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -2395,6 +2395,15 @@ msgstr ""
 msgid "UwUpad VIP"
 msgstr ""
 
+msgid "Download full Soundpad .ZIP packs in 1 click, get instant downloads with zero wait, unlimited FX exports, and 100% ad-free browsing."
+msgstr ""
+
+msgid "UwUpad VIP — 1-Click .ZIP Packs & Instant Downloads"
+msgstr ""
+
+msgid "Instant downloads, 1-click .ZIP packs for Soundpad, unlimited FX & TikTok imports, 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr ""
+
 msgid "Back to main"
 msgstr ""
 
@@ -2404,10 +2413,10 @@ msgstr ""
 msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
 msgstr ""
 
-msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
+msgid "1-Click .ZIP Packs for Soundpad"
 msgstr ""
 
-msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
+msgid "Download entire sound pages as one .ZIP, zero delays, unlimited FX & 100% ad-free. Pay via Telegram Stars or CryptoBot."
 msgstr ""
 
 msgid "1-Click .ZIP Packs"
@@ -2443,16 +2452,7 @@ msgstr ""
 msgid "You unlocked lifetime dominance."
 msgstr ""
 
-msgid "INSTANT • NO SIGNUP"
-msgstr ""
-
-msgid "Pay in 1 click from PC (QR) or mobile via"
-msgstr ""
-
-msgid "or"
-msgstr ""
-
-msgid "POPULAR"
+msgid "7 DAYS"
 msgstr ""
 
 msgid "Weekly"
@@ -2467,7 +2467,7 @@ msgstr ""
 msgid "Get 7 Days"
 msgstr ""
 
-msgid "30 DAYS"
+msgid "POPULAR • BEST VALUE"
 msgstr ""
 
 msgid "Monthly"
@@ -2536,10 +2536,10 @@ msgstr ""
 msgid "Instant Sound Downloads"
 msgstr ""
 
-msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
+msgid "Zero countdown delay after 4/day guests or 7/day signed-in"
 msgstr ""
 
-msgid "Delay after 3–6/day"
+msgid "Delay after 4–7/day"
 msgstr ""
 
 msgid "Instant & Unlimited"
@@ -2609,6 +2609,9 @@ msgid "Extend VIP Access"
 msgstr ""
 
 msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
+msgstr ""
+
+msgid "Get a shareable UWU-... promo code right after payment"
 msgstr ""
 
 msgid "Activation failed."
@@ -2972,6 +2975,9 @@ msgid "Click the extension icon (puzzle piece) in the top right corner of the br
 msgstr ""
 
 msgid "Find in the list"
+msgstr ""
+
+msgid "or"
 msgstr ""
 
 msgid "Click on the extension and press"
@@ -3694,6 +3700,9 @@ msgid "Activate VIP in 1 Click"
 msgstr ""
 
 msgid "Confirming payment & generating your VIP code..."
+msgstr ""
+
+msgid "Open VIP Status"
 msgstr ""
 
 msgid "Copied!"

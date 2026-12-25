@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
 "PO-Revision-Date: 2024-04-20 00:00+0000\n"
 "Last-Translator: Artem <artem.a.pukhov@gmail.com>\n"
-"Language: uk\n"
 "Language-Team: uk <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2396,6 +2396,15 @@ msgstr "Користувача успішно розбанено."
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Download full Soundpad .ZIP packs in 1 click, get instant downloads with zero wait, unlimited FX exports, and 100% ad-free browsing."
+msgstr "Завантажуйте повні пакети Soundpad .ZIP одним кліком, миттєві завантаження без очікування, необмежений експорт ефектів і перегляд без реклами на 100%."
+
+msgid "UwUpad VIP — 1-Click .ZIP Packs & Instant Downloads"
+msgstr "UwUpad VIP — пакети .ZIP одним кліком і миттєві завантаження"
+
+msgid "Instant downloads, 1-click .ZIP packs for Soundpad, unlimited FX & TikTok imports, 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "Миттєві завантаження, пакети .ZIP одним кліком для Soundpad, необмежений імпорт ефектів і TikTok, перегляд без реклами на 100%. Оплачуйте через Telegram Stars або CryptoBot."
+
 msgid "Back to main"
 msgstr "На головну"
 
@@ -2405,11 +2414,11 @@ msgstr "Вітаємо, VIP Dominator!"
 msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
 msgstr "Ваш елітний статус активний. Отримуйте 1-click .ZIP паків з нульовою затримкою та нульові реклами."
 
-msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
-msgstr "1-CLICK .ZIP ПАКИ ДЛЯ SOUNDPAD"
+msgid "1-Click .ZIP Packs for Soundpad"
+msgstr "Пакети .ZIP одним кліком для Soundpad"
 
-msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
-msgstr "Забережіть цілу сторінку звуків як один .ZIP архів,negaйно завантажте з нульовою затримкою, безлімітні експорти FX та нульові реклами."
+msgid "Download entire sound pages as one .ZIP, zero delays, unlimited FX & 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "Завантажуйте цілі сторінки звуків як один .ZIP, без затримок, необмежений експорт ефектів і перегляд без реклами на 100%. Оплачуйте через Telegram Stars або CryptoBot."
 
 msgid "1-Click .ZIP Packs"
 msgstr "1-Click .ZIP Packs"
@@ -2444,17 +2453,8 @@ msgstr "Отримати на завжди"
 msgid "You unlocked lifetime dominance."
 msgstr "Ви розблокували вічне домини."
 
-msgid "INSTANT • NO SIGNUP"
-msgstr "Мгновенно • Без реєстрації"
-
-msgid "Pay in 1 click from PC (QR) or mobile via"
-msgstr "Оплатити одним кліком з ПК (QR) або мобільного через"
-
-msgid "or"
-msgstr "або"
-
-msgid "POPULAR"
-msgstr "Популярне"
+msgid "7 DAYS"
+msgstr "7 ДНІВ"
 
 msgid "Weekly"
 msgstr "Щотижня"
@@ -2468,8 +2468,8 @@ msgstr "7 днів • ~10.7★/день"
 msgid "Get 7 Days"
 msgstr "Отримати 7 днів"
 
-msgid "30 DAYS"
-msgstr "30 ДНІВ"
+msgid "POPULAR • BEST VALUE"
+msgstr "ПОПУЛЯРНО • НАЙКРАЩЕ ЗА ГРОШІ"
 
 msgid "Monthly"
 msgstr "Щомісячно"
@@ -2537,11 +2537,11 @@ msgstr "Повний .ZIP‑пакет за 1 клік"
 msgid "Instant Sound Downloads"
 msgstr "Мгновенні завантаження звуку"
 
-msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
-msgstr "Без затримки після 3 днів гостей або 6 днів підписаних"
+msgid "Zero countdown delay after 4/day guests or 7/day signed-in"
+msgstr "Без затримки відліку після 4 на день для гостей або 7 на день для зареєстрованих користувачів"
 
-msgid "Delay after 3–6/day"
-msgstr "Затримка після 3–6 днів"
+msgid "Delay after 4–7/day"
+msgstr "Затримка після 4–7 на день"
 
 msgid "Instant & Unlimited"
 msgstr "Мгновенно та безмежно"
@@ -2611,6 +2611,9 @@ msgstr "Продлити VIP‑доступ"
 
 msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
 msgstr "Telegram Stars ★ або CryptoBot (USDT, TON, BTC)"
+
+msgid "Get a shareable UWU-... promo code right after payment"
+msgstr "Отримайте поширювальний промокод UWU-... відразу після оплати"
 
 msgid "Activation failed."
 msgstr "Активація не удалася."
@@ -2974,6 +2977,9 @@ msgstr "Натисніть на іконку розширень (пазл) у п
 
 msgid "Find in the list"
 msgstr "Знайдіть у списку"
+
+msgid "or"
+msgstr "або"
 
 msgid "Click on the extension and press"
 msgstr "Натисніть на розширення та оберіть"
@@ -3697,6 +3703,9 @@ msgstr "Активувати VIP в 1 клік"
 msgid "Confirming payment & generating your VIP code..."
 msgstr "Підтвердження платежу та генерація вашого VIP-коду..."
 
+msgid "Open VIP Status"
+msgstr "Відкрити статус VIP"
+
 msgid "Copied!"
 msgstr "Скопійовано!"
 
@@ -4158,4 +4167,3 @@ msgstr "[actor] вподобав ваш звук [entity]."
 
 msgid "Anonymous"
 msgstr "Анонім"
-

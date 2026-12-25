@@ -3,15 +3,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Content Blocker Instructions\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
 "PO-Revision-Date: 2026-01-23 00:00+0000\n"
 "Last-Translator: AI Translator\n"
-"Language: es\n"
 "Language-Team: es <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.18.0\n"
 
 msgid "Filters"
@@ -2396,6 +2396,15 @@ msgstr "Usuario desbaneado con éxito."
 msgid "UwUpad VIP"
 msgstr "UwUpad VIP"
 
+msgid "Download full Soundpad .ZIP packs in 1 click, get instant downloads with zero wait, unlimited FX exports, and 100% ad-free browsing."
+msgstr "Descarga paquetes completos .ZIP de Soundpad en 1 clic, descargas instantáneas sin espera, exportaciones ilimitadas de FX y navegación 100% libre de anuncios."
+
+msgid "UwUpad VIP — 1-Click .ZIP Packs & Instant Downloads"
+msgstr "UwUpad VIP — Paquetes .ZIP de 1 clic y descargas instantáneas"
+
+msgid "Instant downloads, 1-click .ZIP packs for Soundpad, unlimited FX & TikTok imports, 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "Descargas instantáneas, paquetes .ZIP de 1 clic para Soundpad, importaciones ilimitadas de FX y TikTok, 100% libre de anuncios. Paga vía Telegram Stars o CryptoBot."
+
 msgid "Back to main"
 msgstr "Volver al inicio"
 
@@ -2405,11 +2414,11 @@ msgstr "¡Bienvenido, VIP Dominator!"
 msgid "Your elite status is active. Grab 1-click .ZIP packs with zero delays and zero ads."
 msgstr "Tu estatus de élite está activo. Consigue packs .ZIP en 1 clic sin retrasos y sin anuncios."
 
-msgid "1-CLICK .ZIP PACKS FOR SOUNDPAD"
-msgstr "PACKS .ZIP EN 1 CLIC PARA SOUNDPAD"
+msgid "1-Click .ZIP Packs for Soundpad"
+msgstr "Paquetes .ZIP de 1 clic para Soundpad"
 
-msgid "Grab entire sound pages as one .ZIP archive, download instantly with zero delay, unlimited FX exports & zero ads."
-msgstr "Descarga páginas de sonidos completas como un solo archivo .ZIP, de forma instantánea, con exportaciones de FX ilimitadas y sin anuncios."
+msgid "Download entire sound pages as one .ZIP, zero delays, unlimited FX & 100% ad-free. Pay via Telegram Stars or CryptoBot."
+msgstr "Descarga páginas completas de sonido como un solo .ZIP, sin retrasos, exportaciones ilimitadas de FX y 100% libre de anuncios. Paga vía Telegram Stars o CryptoBot."
 
 msgid "1-Click .ZIP Packs"
 msgstr "Packs .ZIP en 1 clic"
@@ -2444,17 +2453,8 @@ msgstr "Mejorar a Lifetime"
 msgid "You unlocked lifetime dominance."
 msgstr "Has desbloqueado el dominio de por vida."
 
-msgid "INSTANT • NO SIGNUP"
-msgstr "INSTANTÁNEO • SIN REGISTRO"
-
-msgid "Pay in 1 click from PC (QR) or mobile via"
-msgstr "Paga en 1 clic desde PC (QR) o móvil vía"
-
-msgid "or"
-msgstr "o"
-
-msgid "POPULAR"
-msgstr "POPULAR"
+msgid "7 DAYS"
+msgstr "7 DÍAS"
 
 msgid "Weekly"
 msgstr "Semanal"
@@ -2468,8 +2468,8 @@ msgstr "7 días • ~10.7★/día"
 msgid "Get 7 Days"
 msgstr "Obtener 7 días"
 
-msgid "30 DAYS"
-msgstr "30 DÍAS"
+msgid "POPULAR • BEST VALUE"
+msgstr "POPULAR • MEJOR VALOR"
 
 msgid "Monthly"
 msgstr "Mensual"
@@ -2537,11 +2537,11 @@ msgstr "Paquete completo .ZIP en 1 clic"
 msgid "Instant Sound Downloads"
 msgstr "Descargas de sonido instantáneas"
 
-msgid "Zero countdown delay after 3/day guests or 6/day signed-in"
-msgstr "Sin cuenta atrás después de 3/día (invitados) o 6/día (registrados)"
+msgid "Zero countdown delay after 4/day guests or 7/day signed-in"
+msgstr "Sin retraso de cuenta atrás después de 4/día de invitados o 7/día de usuarios conectados"
 
-msgid "Delay after 3–6/day"
-msgstr "Espera después de 3–6/día"
+msgid "Delay after 4–7/day"
+msgstr "Retraso después de 4–7/día"
 
 msgid "Instant & Unlimited"
 msgstr "Instantáneo & ilimitado"
@@ -2611,6 +2611,9 @@ msgstr "Extender acceso VIP"
 
 msgid "Telegram Stars ★ or CryptoBot (USDT, TON, BTC)"
 msgstr "Telegram Stars ★ o CryptoBot (USDT, TON, BTC)"
+
+msgid "Get a shareable UWU-... promo code right after payment"
+msgstr "Obtén un código promocional compartible UWU-... justo después del pago"
 
 msgid "Activation failed."
 msgstr "Activación fallida."
@@ -2974,6 +2977,9 @@ msgstr "Clic en el icono de pieza de puzzle arriba a la derecha."
 
 msgid "Find in the list"
 msgstr "Buscar en la lista"
+
+msgid "or"
+msgstr "o"
 
 msgid "Click on the extension and press"
 msgstr "Pulsa en la extensión y dale a"
@@ -3697,6 +3703,9 @@ msgstr "Activar VIP en 1 clic"
 msgid "Confirming payment & generating your VIP code..."
 msgstr "Confirmando pago y generando tu código VIP..."
 
+msgid "Open VIP Status"
+msgstr "Abrir estado VIP"
+
 msgid "Copied!"
 msgstr "¡Copiado!"
 
@@ -4158,4 +4167,3 @@ msgstr "[actor] le dio like a tu sonido [entity]."
 
 msgid "Anonymous"
 msgstr "Anónimo"
-
